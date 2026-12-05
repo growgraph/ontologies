@@ -1,0 +1,650 @@
+[
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci-units#milliwattPerSquareCentimetre",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://qudt.org/schema/qudt/Unit",
+      "http://qudt.org/schema/qudt/DerivedUnit"
+    ],
+    "http://qudt.org/schema/qudt/applicableSystem": [
+      {
+        "@id": "http://qudt.org/vocab/sou/SI"
+      }
+    ],
+    "http://qudt.org/schema/qudt/conversionMultiplier": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "10.0"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasDimensionVector": [
+      {
+        "@id": "http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-3D0"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/PowerPerArea"
+      }
+    ],
+    "http://qudt.org/schema/qudt/prefix": [
+      {
+        "@id": "http://qudt.org/vocab/prefix/Milli"
+      }
+    ],
+    "http://qudt.org/schema/qudt/scalingOf": [
+      {
+        "@id": "http://qudt.org/vocab/unit/W-PER-CentiM2"
+      }
+    ],
+    "http://qudt.org/schema/qudt/symbol": [
+      {
+        "@value": "mW/cm²"
+      }
+    ],
+    "http://qudt.org/schema/qudt/ucumCode": [
+      {
+        "@type": "http://qudt.org/schema/qudt/UCUMcs",
+        "@value": "mW.cm-2"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unitForQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/PowerPerArea"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "One milliwatt per square centimetre, a unit of areal power density (irradiance)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "milliwatt per square centimetre"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "mW/cm²"
+      },
+      {
+        "@value": "mW/cm2"
+      },
+      {
+        "@value": "mW·cm⁻²"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Used for illumination intensity in photovoltaic characterization;\n        AM1.5G one-sun illumination is 100 mW/cm². QUDT defines W/cm² but no\n        milli-prefixed form."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci-units#sun",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://qudt.org/schema/qudt/Unit",
+      "http://qudt.org/schema/qudt/DerivedUnit"
+    ],
+    "http://qudt.org/schema/qudt/conversionMultiplier": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "1000.0"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasDimensionVector": [
+      {
+        "@id": "http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-3D0"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/PowerPerArea"
+      }
+    ],
+    "http://qudt.org/schema/qudt/symbol": [
+      {
+        "@value": "sun"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unitForQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/PowerPerArea"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A unit of irradiance equal to the AM1.5G one-sun reference\n        intensity: 1 sun = 100 mW/cm² = 1000 W/m²."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "sun"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "one-sun equivalent"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "sun"
+      },
+      {
+        "@value": "suns"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "A reporting convention rather than an SI unit: it presumes the AM1.5G\n        reference spectrum. Record the spectrum on the observation when the\n        source states one. Absent from QUDT."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci-units#milliamperePerSquareCentimetre",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://qudt.org/schema/qudt/Unit",
+      "http://qudt.org/schema/qudt/DerivedUnit"
+    ],
+    "http://qudt.org/schema/qudt/applicableSystem": [
+      {
+        "@id": "http://qudt.org/vocab/sou/SI"
+      }
+    ],
+    "http://qudt.org/schema/qudt/conversionMultiplier": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "10.0"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasDimensionVector": [
+      {
+        "@id": "http://qudt.org/vocab/dimensionvector/A0E1L-2I0M0H0T0D0"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/ElectricCurrentDensity"
+      }
+    ],
+    "http://qudt.org/schema/qudt/prefix": [
+      {
+        "@id": "http://qudt.org/vocab/prefix/Milli"
+      }
+    ],
+    "http://qudt.org/schema/qudt/scalingOf": [
+      {
+        "@id": "http://qudt.org/vocab/unit/A-PER-CentiM2"
+      }
+    ],
+    "http://qudt.org/schema/qudt/symbol": [
+      {
+        "@value": "mA/cm²"
+      }
+    ],
+    "http://qudt.org/schema/qudt/ucumCode": [
+      {
+        "@type": "http://qudt.org/schema/qudt/UCUMcs",
+        "@value": "mA.cm-2"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unitForQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/ElectricCurrentDensity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "One milliampere per square centimetre, a unit of areal current density."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "milliampere per square centimetre"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "mA/cm²"
+      },
+      {
+        "@value": "mA/cm2"
+      },
+      {
+        "@value": "mA·cm⁻²"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The unit of short-circuit current density (Jsc) in photovoltaic\n        device reporting. QUDT defines A/cm² but no milli-prefixed form."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci-units#millijoulePerSquareCentimetre",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://qudt.org/schema/qudt/Unit",
+      "http://qudt.org/schema/qudt/DerivedUnit"
+    ],
+    "http://qudt.org/schema/qudt/applicableSystem": [
+      {
+        "@id": "http://qudt.org/vocab/sou/SI"
+      }
+    ],
+    "http://qudt.org/schema/qudt/conversionMultiplier": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "10.0"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasDimensionVector": [
+      {
+        "@id": "http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-2D0"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/EnergyPerArea"
+      }
+    ],
+    "http://qudt.org/schema/qudt/prefix": [
+      {
+        "@id": "http://qudt.org/vocab/prefix/Milli"
+      }
+    ],
+    "http://qudt.org/schema/qudt/scalingOf": [
+      {
+        "@id": "http://qudt.org/vocab/unit/J-PER-CentiM2"
+      }
+    ],
+    "http://qudt.org/schema/qudt/symbol": [
+      {
+        "@value": "mJ/cm²"
+      }
+    ],
+    "http://qudt.org/schema/qudt/ucumCode": [
+      {
+        "@type": "http://qudt.org/schema/qudt/UCUMcs",
+        "@value": "mJ.cm-2"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unitForQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/EnergyPerArea"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "One millijoule per square centimetre, a unit of areal energy density (fluence)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "millijoule per square centimetre"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "mJ/cm²"
+      },
+      {
+        "@value": "mJ/cm2"
+      },
+      {
+        "@value": "mJ·cm⁻²"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Used for excitation fluence at the higher end of the pulsed-laser\n        range. QUDT defines J/cm² but no milli-prefixed form."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci-units#arbitraryUnit",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://qudt.org/schema/qudt/Unit"
+    ],
+    "http://qudt.org/schema/qudt/hasDimensionVector": [
+      {
+        "@id": "http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/DimensionlessRatio"
+      }
+    ],
+    "http://qudt.org/schema/qudt/symbol": [
+      {
+        "@value": "a.u."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Normalized intensity with no absolute scale, as spectra are routinely\n        plotted. Carries no conversion to SI."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "arbitrary unit"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "arbitrary units"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "a.u."
+      },
+      {
+        "@value": "arb. unit"
+      },
+      {
+        "@value": "arb. units"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Not interconvertible with any other unit: two a.u. values are\n        comparable only within the same figure or measurement. QUDT's\n        unit:UNITLESS is not a substitute -- it means dimensionless-but-absolute\n        and its symbol is the CJK ideograph U+4E00. Bare ratios and fractions\n        with no unit token in the source use matsciunits:unity instead."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci-units#unity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://qudt.org/schema/qudt/Unit"
+    ],
+    "http://qudt.org/schema/qudt/hasDimensionVector": [
+      {
+        "@id": "http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/DimensionlessRatio"
+      }
+    ],
+    "http://qudt.org/schema/qudt/symbol": [
+      {
+        "@value": "1"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Dimensionless absolute ratio or fraction when the source states no\n        unit token (occupancy 0.85, a decimal efficiency). Carries conversion\n        multiplier 1."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "unity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://qudt.org/vocab/unit/UNITLESS"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "dimensionless"
+      },
+      {
+        "@value": "unitless"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "For bare dimensionless ratios and fractions. Not for normalized\n        intensities (use matsciunits:arbitraryUnit) or explicit percentages\n        (use unit:PERCENT). rdfs:seeAlso unit:UNITLESS rather than owl:sameAs:\n        the terms coincide in meaning but not in surface form — QUDT's\n        unit:UNITLESS carries the CJK ideograph U+4E00 as its symbol."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci-units",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@value": "growgraph.dev"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Units this collection's corpus reports that QUDT does not define. QUDT\n        stays canonical: units it already covers are used under their own QUDT\n        IRIs, with no local alias and no owl:sameAs bridge."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "matsci-units (QUDT gap-fillers)"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#imports": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci-qudt-units"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionIRI": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci-units/3.2.0"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "3.2.0"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Each term here mirrors how QUDT mints the same family -- asserting\n        qudt:prefix or qudt:scalingOf, a conversion multiplier and a dimension\n        vector -- so it can be proposed upstream and retired if accepted. QUDT\n        mints prefixed units as individuals rather than deriving them\n        compositionally, which is why the milli/micro forms of its compound\n        units are absent and have to be held here.\n\n        The QUDT units this corpus does use are vendored in\n        matsci-qudt-units.ttl. That file is the dependency to load, not QUDT\n        itself: tooling that does not dereference owl:imports gets nothing from\n        the import above, which declares intent only.\n\n        Scoped to this collection deliberately. Which units are missing is a property of\n        what a corpus reports, so a sibling project covering different\n        measurements mints its own module rather than growing this one."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci-units#microjoulePerSquareCentimetre",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://qudt.org/schema/qudt/Unit",
+      "http://qudt.org/schema/qudt/DerivedUnit"
+    ],
+    "http://qudt.org/schema/qudt/applicableSystem": [
+      {
+        "@id": "http://qudt.org/vocab/sou/SI"
+      }
+    ],
+    "http://qudt.org/schema/qudt/conversionMultiplier": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "0.01"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasDimensionVector": [
+      {
+        "@id": "http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-2D0"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/EnergyPerArea"
+      }
+    ],
+    "http://qudt.org/schema/qudt/prefix": [
+      {
+        "@id": "http://qudt.org/vocab/prefix/Micro"
+      }
+    ],
+    "http://qudt.org/schema/qudt/scalingOf": [
+      {
+        "@id": "http://qudt.org/vocab/unit/J-PER-CentiM2"
+      }
+    ],
+    "http://qudt.org/schema/qudt/symbol": [
+      {
+        "@value": "µJ/cm²"
+      }
+    ],
+    "http://qudt.org/schema/qudt/ucumCode": [
+      {
+        "@type": "http://qudt.org/schema/qudt/UCUMcs",
+        "@value": "uJ.cm-2"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unitForQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/EnergyPerArea"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "One microjoule per square centimetre, a unit of areal energy density (fluence)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "microjoule per square centimetre"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "µJ/cm²"
+      },
+      {
+        "@value": "μJ/cm²"
+      },
+      {
+        "@value": "uJ/cm2"
+      },
+      {
+        "@value": "µJ·cm⁻²"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Used for excitation fluence in transient-absorption and\n        superfluorescence measurements. QUDT defines J/cm² but no\n        micro-prefixed form."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci-units#millielectronvolt",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "http://qudt.org/schema/qudt/Unit",
+      "http://qudt.org/schema/qudt/DerivedUnit"
+    ],
+    "http://qudt.org/schema/qudt/applicableSystem": [
+      {
+        "@id": "http://qudt.org/vocab/sou/SI"
+      }
+    ],
+    "http://qudt.org/schema/qudt/conversionMultiplier": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "0.0000000000000000000001602176634"
+      }
+    ],
+    "http://qudt.org/schema/qudt/conversionMultiplierSN": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#double",
+        "@value": 1.602176634e-22
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasDimensionVector": [
+      {
+        "@id": "http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-2D0"
+      }
+    ],
+    "http://qudt.org/schema/qudt/hasQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/Energy"
+      }
+    ],
+    "http://qudt.org/schema/qudt/prefix": [
+      {
+        "@id": "http://qudt.org/vocab/prefix/Milli"
+      }
+    ],
+    "http://qudt.org/schema/qudt/scalingOf": [
+      {
+        "@id": "http://qudt.org/vocab/unit/EV"
+      }
+    ],
+    "http://qudt.org/schema/qudt/symbol": [
+      {
+        "@value": "meV"
+      }
+    ],
+    "http://qudt.org/schema/qudt/ucumCode": [
+      {
+        "@type": "http://qudt.org/schema/qudt/UCUMcs",
+        "@value": "meV"
+      }
+    ],
+    "http://qudt.org/schema/qudt/unitForQuantityKind": [
+      {
+        "@id": "http://qudt.org/vocab/quantitykind/Energy"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "One thousandth of an electronvolt, a unit of energy."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "millielectronvolt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "meV"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "The working unit for exciton binding energies, Urbach energies and\n        band offsets. QUDT defines EV and its upward multiples only."
+      }
+    ]
+  }
+]

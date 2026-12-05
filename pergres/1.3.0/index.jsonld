@@ -1,0 +1,97 @@
+[
+  {
+    "@id": "https://growgraph.dev/ontologies/lifecycle#TimeQuantityValue",
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#QuantitativeObservation",
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:n75798c6059404864b0061581f8e24b25b1"
+      }
+    ]
+  },
+  {
+    "@id": "_:n75798c6059404864b0061581f8e24b25b1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/hasResult"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#someValuesFrom": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/pergres",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@value": "growgraph.dev"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Bridge module asserting the cross-module policy that quantitative\n        observation results and temporal quantity values are\n        qqval-qualified."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "pergres"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#imports": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      },
+      {
+        "@id": "https://growgraph.dev/ontologies/observation"
+      },
+      {
+        "@id": "https://growgraph.dev/ontologies/lifecycle"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionIRI": [
+      {
+        "@id": "https://growgraph.dev/ontologies/pergres/1.3.0"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "1.3.0"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Keeps qqval, observation and lifecycle free of mutual coupling.\n\n        Declares no terms of its own -- it asserts three axioms over terms\n        defined elsewhere: obs:hasQuantityResult has range\n        qqval:QualifiedQuantityValue; obs:QuantitativeObservation requires some\n        sosa:hasResult that is a qqval:QualifiedQuantityValue; and\n        life:TimeQuantityValue is a subclass of\n        qqval:QualifiedQuantityValue.\n\n        Nothing in this collection imports it. Load it alongside observation\n        and lifecycle to require qqval-qualified results; omit it to keep bare\n        qudt:QuantityValue results."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#hasQuantityResult",
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ]
+  }
+]

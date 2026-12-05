@@ -1,0 +1,1311 @@
+[
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#EpistemicQualifier",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Encodes whether a reported numeric value is exact or approximate.\n        A closed vocabulary of two individuals: Exact and Approximate."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Epistemic qualifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "measurement qualifier"
+      },
+      {
+        "@language": "en",
+        "@value": "numeric qualifier"
+      },
+      {
+        "@language": "en",
+        "@value": "value qualifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Numeric form and uncertainty are not part of this vocabulary -- they\n        follow from which properties are populated on the\n        QualifiedQuantityValue. No individual here means \"not reported\" or\n        \"unknown\"; that is expressed by omitting the result triple."
+      }
+    ]
+  },
+  {
+    "@id": "http://qudt.org/schema/qudt/unit",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a quantity value to its unit of measure individual (QUDT)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://qudt.org/schema/qudt/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "unit"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#Unspecified",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/qqval#DistributionAssumption"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The distribution underlying a reported uncertainty is not stated by\n        the source and could not be determined."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "unspecified"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Prefer omitting qqval:distributionAssumption entirely over asserting\n        this individual, unless a pipeline needs an explicit marker that the\n        question was considered and left unresolved."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#upperBoundInclusive",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Whether qqval:numericUpperBound is inclusive (≤) or exclusive (<).\n        Defaults to true (inclusive) when absent. Declared\n        owl:FunctionalProperty."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "upper bound inclusive"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ]
+  },
+  {
+    "@id": "http://qudt.org/schema/qudt/numericValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The canonical scalar carrier on a quantity value (QUDT). qqval's\n        exact-scalar encoding is qudt:numericValue plus qqval:epistemicQualifier\n        qqval:Exact; never encode a scalar as an equal lower/upper bound\n        pair."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://qudt.org/schema/qudt/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "numeric value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#Approximate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/qqval#EpistemicQualifier"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The reported value is a central estimate, not exact.\n        Expressed in source text as ∼, ~, ≈, ca., about or roughly."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "approximate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "∼"
+      },
+      {
+        "@language": "en",
+        "@value": "~"
+      },
+      {
+        "@language": "en",
+        "@value": "≈"
+      },
+      {
+        "@language": "en",
+        "@value": "ca."
+      },
+      {
+        "@language": "en",
+        "@value": "about"
+      },
+      {
+        "@language": "en",
+        "@value": "roughly"
+      },
+      {
+        "@language": "en",
+        "@value": "approximately"
+      },
+      {
+        "@language": "en",
+        "@value": "around"
+      },
+      {
+        "@language": "en",
+        "@value": "near"
+      },
+      {
+        "@language": "en",
+        "@value": "approximate value"
+      },
+      {
+        "@language": "en",
+        "@value": "order of magnitude"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#Gaussian",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/qqval#DistributionAssumption"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The reported uncertainty assumes a normal distribution, so a ± value\n        is read as one standard deviation unless a confidence level says\n        otherwise."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Gaussian"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "normal distribution"
+      },
+      {
+        "@language": "en",
+        "@value": "1-sigma Gaussian"
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AllDifferent"
+    ],
+    "http://www.w3.org/2002/07/owl#distinctMembers": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/qqval#Exact"
+          },
+          {
+            "@id": "https://growgraph.dev/ontologies/qqval#Approximate"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#distributionAssumption",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a QualifiedQuantityValue to the distribution assumption behind\n        its reported uncertainty, such as qqval:Gaussian."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has distribution assumption"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#DistributionAssumption"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Optional. Absence means the distribution is unstated and must never\n        be read as an implicit Gaussian assumption."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#epistemicQualifier",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a QualifiedQuantityValue to exactly one EpistemicQualifier\n        (Exact or Approximate). Declared owl:FunctionalProperty."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has epistemic qualifier"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#EpistemicQualifier"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#hasLowerBound",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a QuantityRange to a qudt:QuantityValue representing the\n        lower bound. Prefer qqval:numericLowerBound on\n        QualifiedQuantityValue when all bounds share one unit."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QuantityRange"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has lower bound"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#numericLowerBound"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#DistributionAssumption",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An assumption about the statistical distribution underlying a\n        reported uncertainty."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Distribution assumption"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Linking a value via qqval:distributionAssumption is optional;\n        absence means the distribution is not stated, not that it is\n        Gaussian."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#hasUpperBound",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a QuantityRange to a qudt:QuantityValue representing the\n        upper bound. Prefer qqval:numericUpperBound on\n        QualifiedQuantityValue when all bounds share one unit."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QuantityRange"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has upper bound"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#numericUpperBound"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#numericLowerBound",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The lower bound of a range or at-least measurement, a plain decimal\n        sharing the unit of the parent QualifiedQuantityValue."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "numeric lower bound"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#hasLowerBound"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "lower bound"
+      },
+      {
+        "@language": "en",
+        "@value": "minimum value"
+      },
+      {
+        "@language": "en",
+        "@value": "range minimum"
+      },
+      {
+        "@language": "en",
+        "@value": "lower limit"
+      },
+      {
+        "@language": "en",
+        "@value": "from value"
+      },
+      {
+        "@language": "en",
+        "@value": "range start"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Pair with qqval:numericUpperBound for an X-Y range, or use alone for\n        a lower-bound-only value. Inclusivity defaults to inclusive; see\n        qqval:lowerBoundInclusive. Declared owl:FunctionalProperty."
+      }
+    ]
+  },
+  {
+    "@id": "http://qudt.org/schema/qudt/QuantityValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A numeric value paired with a unit of measure (QUDT)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://qudt.org/schema/qudt/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "quantity value"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@value": "growgraph.dev"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Reusable vocabulary for quantitative values whose numeric component\n        carries an epistemic qualifier (exact or approximate) and may be a\n        scalar, a range, a one-sided bound, or a value with explicit\n        uncertainty."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://www.ontology-of-units-of-measure.org/resource/om-2/"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#imports": [
+      {
+        "@id": "http://qudt.org/3.1.4/schema/facade/qudt"
+      },
+      {
+        "@id": "http://qudt.org/3.1.4/vocab/unit"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionIRI": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval/2.3.1"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "2.3.1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Numeric form (scalar / range / at-least / at-most) and uncertainty\n        presence are inferred from which properties are populated -- see\n        QualifiedQuantityValue.\n\n        Extraction convention: \"not extracted from source\" is expressed by\n        omitting the result triple entirely, never by asserting a placeholder\n        QualifiedQuantityValue.\n\n        Extension contract: qqval:EpistemicQualifier is closed (Exact,\n        Approximate only). qqval:DistributionAssumption is open.\n        qqval:QualifiedQuantityValue and qqval:QuantityRange are the extension\n        points for domain-typed quantity values."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#numericUncertainty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The absolute symmetric uncertainty (± value) of a measurement, a\n        plain decimal sharing the unit of the parent\n        QualifiedQuantityValue."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "numeric uncertainty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://www.ontology-of-units-of-measure.org/resource/om-2/hasUncertainty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "absolute uncertainty"
+      },
+      {
+        "@language": "en",
+        "@value": "± value"
+      },
+      {
+        "@language": "en",
+        "@value": "plus or minus"
+      },
+      {
+        "@language": "en",
+        "@value": "standard deviation"
+      },
+      {
+        "@language": "en",
+        "@value": "error bar"
+      },
+      {
+        "@language": "en",
+        "@value": "measurement error"
+      },
+      {
+        "@language": "en",
+        "@value": "experimental uncertainty"
+      },
+      {
+        "@language": "en",
+        "@value": "standard error"
+      },
+      {
+        "@language": "en",
+        "@value": "confidence interval half-width"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Corresponds to the ± notation: \"8.5 ± 0.5 nm\" gives\n        qudt:numericValue 8.5 and numericUncertainty 0.5. Use\n        qqval:numericRelativeUncertainty for percentage uncertainty. Which\n        statistic the ± value is (standard deviation, standard error, interval\n        half-width) is stated by qqval:distributionAssumption and\n        qqval:confidenceLevel, not by this property. Declared\n        owl:FunctionalProperty."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#Exact",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/qqval#EpistemicQualifier"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The reported value is considered exact or nominal within the\n        precision of the source. No approximation marker is applied."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "exact"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "nominal"
+      },
+      {
+        "@language": "en",
+        "@value": "precise"
+      },
+      {
+        "@language": "en",
+        "@value": "exact value"
+      },
+      {
+        "@language": "en",
+        "@value": "nominal value"
+      },
+      {
+        "@language": "en",
+        "@value": "definite"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#confidenceLevel",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The confidence level in percent that the source explicitly attaches\n        to a reported uncertainty -- 68.0 for 1-sigma, 95.0 for\n        2-sigma."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "confidence level"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#distributionAssumption"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "coverage probability"
+      },
+      {
+        "@language": "en",
+        "@value": "sigma level"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Optional and independent of qqval:distributionAssumption. Absence\n        must not be read as any particular confidence level. Declared\n        owl:FunctionalProperty."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#numericRelativeUncertainty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The relative (percentage) uncertainty of a measurement, a plain\n        decimal in percent -- 5.0 means 5 %."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "numeric relative uncertainty"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#numericUncertainty"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "relative uncertainty"
+      },
+      {
+        "@language": "en",
+        "@value": "percentage uncertainty"
+      },
+      {
+        "@language": "en",
+        "@value": "percent error"
+      },
+      {
+        "@language": "en",
+        "@value": "relative error"
+      },
+      {
+        "@language": "en",
+        "@value": "coefficient of variation"
+      },
+      {
+        "@language": "en",
+        "@value": "RSD"
+      },
+      {
+        "@language": "en",
+        "@value": "relative standard deviation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Use when the source reports uncertainty as a fraction of the nominal\n        value: \"8.5 nm ± 6 %\" gives numericRelativeUncertainty 6.0. Exactly one\n        of numericUncertainty or numericRelativeUncertainty should be present\n        when uncertainty is asserted. Declared owl:FunctionalProperty."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#QuantityRange",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A quantitative interval whose lower and upper bounds are independent\n        qudt:QuantityValue nodes, each able to carry its own unit and\n        provenance."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Quantity range"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b10"
+      },
+      {
+        "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b11"
+      },
+      {
+        "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b12"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "At least one bound must be present. Use qqval:QualifiedQuantityValue\n        instead for compact, unit-homogeneous ranges, where bounds are plain\n        decimals on a single node."
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b10",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxQualifiedCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "1"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onClass": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#hasLowerBound"
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b11",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxQualifiedCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "1"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onClass": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#hasUpperBound"
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b12",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#unionOf": [
+      {
+        "@list": [
+          {
+            "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b13"
+          },
+          {
+            "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b13",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#hasLowerBound"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#someValuesFrom": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b14",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#hasUpperBound"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#someValuesFrom": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A qudt:QuantityValue carrying an epistemic qualifier (exact or\n        approximate), holding a scalar, a range, a one-sided bound, or a value\n        with explicit uncertainty as plain decimals under one shared\n        unit."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Qualified quantity value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://www.ontology-of-units-of-measure.org/resource/om-2/Measure"
+      },
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      },
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QuantityRange"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      },
+      {
+        "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b4"
+      },
+      {
+        "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b5"
+      },
+      {
+        "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b6"
+      },
+      {
+        "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b7"
+      },
+      {
+        "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b8"
+      },
+      {
+        "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b9"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "bounded quantity value"
+      },
+      {
+        "@language": "en",
+        "@value": "measured quantity with uncertainty"
+      },
+      {
+        "@language": "en",
+        "@value": "qualified measurement"
+      },
+      {
+        "@language": "en",
+        "@value": "value with error bar"
+      },
+      {
+        "@language": "en",
+        "@value": "value with qualifier"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Numeric components are xsd:decimal literals sharing the unit\n        declared via qudt:unit on this node: qudt:numericValue (central),\n        qqval:numericLowerBound, qqval:numericUpperBound,\n        qqval:numericUncertainty (absolute), qqval:numericRelativeUncertainty\n        (percent).\n\n        Numeric form follows from which properties are populated:\n          scalar          -> qudt:numericValue only\n          range           -> numericLowerBound + numericUpperBound\n          at-least        -> numericLowerBound only\n          at-most         -> numericUpperBound only\n          with uncertainty-> qudt:numericValue + numericUncertainty\n                             or numericRelativeUncertainty\n\n        Bound inclusivity defaults to inclusive; set qqval:lowerBoundInclusive\n        or qqval:upperBoundInclusive to false for strict bounds.\n\n        Prefer this over qqval:QuantityRange unless bounds carry independent\n        units or provenance. Uncertainty implies no distribution unless\n        qqval:distributionAssumption states one; use qqval:confidenceLevel when\n        the source states a confidence level."
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b4",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#cardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "1"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#epistemicQualifier"
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b5",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#minCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "1"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "http://qudt.org/schema/qudt/unit"
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b6",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "1"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#numericLowerBound"
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b7",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "1"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#numericUpperBound"
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b8",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "1"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#numericUncertainty"
+      }
+    ]
+  },
+  {
+    "@id": "_:n3abba6603f4f4263bae69c4ab78d4808b9",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#maxCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "1"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#numericRelativeUncertainty"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#lowerBoundInclusive",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Whether qqval:numericLowerBound is inclusive (≥) or exclusive (>).\n        Defaults to true (inclusive) when absent. Declared\n        owl:FunctionalProperty."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "lower bound inclusive"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#boolean"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/qqval#numericUpperBound",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "http://www.w3.org/2002/07/owl#FunctionalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The upper bound of a range or at-most measurement, a plain decimal\n        sharing the unit of the parent QualifiedQuantityValue."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "numeric upper bound"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#decimal"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#hasUpperBound"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "upper bound"
+      },
+      {
+        "@language": "en",
+        "@value": "maximum value"
+      },
+      {
+        "@language": "en",
+        "@value": "range maximum"
+      },
+      {
+        "@language": "en",
+        "@value": "upper limit"
+      },
+      {
+        "@language": "en",
+        "@value": "to value"
+      },
+      {
+        "@language": "en",
+        "@value": "range end"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Pair with qqval:numericLowerBound for an X-Y range, or use alone for\n        an upper-bound-only value. Inclusivity defaults to inclusive; see\n        qqval:upperBoundInclusive. Declared owl:FunctionalProperty."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1570 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:qudt="http://qudt.org/schema/qudt/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/HR">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Hour</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3600.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Time"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/SEC"/>
+    <qudt:symbol>h</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">h</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/PER-CentiM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Reciprocal CentiMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">Reciprocal CentiMeter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/InverseLength"/>
+    <qudt:symbol>/cm</qudt:symbol>
+    <qudt:symbol>1/cm</qudt:symbol>
+    <qudt:symbol>cm⁻¹</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">/cm</qudt:ucumCode>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">cm-1</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>1/cm</skos:notation>
+    <skos:notation>cm⁻¹</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MilliJ">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MilliJoule</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Energy"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/J"/>
+    <qudt:symbol>mJ</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mJ</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Length">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">length</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L1I0M0H0T0D0"/>
+    <qudt:symbol>l</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/DAY">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Day</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">86400.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/BiodegredationHalfLife"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/FishBiotransformationHalfLife"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Time"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/SEC"/>
+    <qudt:symbol>d</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">d</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/MolarEnergy">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Molar Energy</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A-1E0L2I0M1H0T-2D0"/>
+    <qudt:symbol>U_M</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Resistivity">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Resistivity</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E-2L3I0M1H0T-3D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/GM-PER-CentiM3">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Gram per Cubic CentiMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">Gram per Cubic CentiMeter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-3I0M1H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Density"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/MassDensity"/>
+    <qudt:symbol>g/cm3</qudt:symbol>
+    <qudt:symbol>g/cm³</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">g.cm-3</qudt:ucumCode>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">g/cm3</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>g/cm3</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/GM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Gram</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Mass"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/KiloGM"/>
+    <qudt:symbol>g</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">g</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MilliM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MilliMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">MilliMeter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.001</qudt:conversionMultiplier>
+    <qudt:expression rdf:datatype="http://qudt.org/schema/qudt/LatexString">$mm$</qudt:expression>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L1I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Length"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/M"/>
+    <qudt:symbol>mm</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mm</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/W-PER-CentiM2">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Watt per Square CentiMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">Watt per Square CentiMeter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10000.0</qudt:conversionMultiplier>
+    <qudt:expression rdf:datatype="http://qudt.org/schema/qudt/LatexString">$W/ft^{2}$</qudt:expression>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-3D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/PowerPerArea"/>
+    <qudt:symbol>W/cm2</qudt:symbol>
+    <qudt:symbol>W/cm²</qudt:symbol>
+    <qudt:symbol>W·cm⁻²</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">W.cm-2</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>W/cm2</skos:notation>
+    <skos:notation>W·cm⁻²</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/J-PER-CentiM2">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Joule per Square CentiMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">Joule per Square CentiMeter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/EnergyPerArea"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/StrainEnergyReleaseRate"/>
+    <qudt:symbol>J/cm2</qudt:symbol>
+    <qudt:symbol>J/cm²</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">J.cm-2</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>J/cm2</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/L">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Litre</rdfs:label>
+    <rdfs:label xml:lang="en-US">Liter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L3I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/LiquidVolume"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Volume"/>
+    <qudt:symbol>L</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">L</qudt:ucumCode>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">l</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/OHM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Ohm</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E-2L2I0M1H0T-3D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Impedance"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ModulusOfImpedance"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Reactance"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Resistance"/>
+    <qudt:symbol>Ohm</qudt:symbol>
+    <qudt:symbol>ohm</qudt:symbol>
+    <qudt:symbol>Ω</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">Ohm</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>Ohm</skos:notation>
+    <skos:notation>ohm</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MilliW">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MilliW</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-3D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricPower"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Power"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/W"/>
+    <qudt:symbol>mW</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mW</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Angle">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Angle</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+    <skos:broader rdf:resource="http://qudt.org/vocab/quantitykind/DimensionlessRatio"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/PA">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Pascal</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/BulkModulus"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ForcePerArea"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Fugacity"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ModulusOfElasticity"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ShearModulus"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/VaporPressure"/>
+    <qudt:symbol>Pa</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">Pa</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/NUM-PER-SEC">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Counts per Second</rdfs:label>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T-1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/CountRate"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Frequency"/>
+    <qudt:symbol>#/s</qudt:symbol>
+    <qudt:symbol>counts/s</qudt:symbol>
+    <qudt:symbol>cps</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">/s</qudt:ucumCode>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">{#}.s-1</qudt:ucumCode>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">{#}/s</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>counts/s</skos:notation>
+    <skos:notation>cps</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/A-PER-CentiM2">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Ampere per Square CentiMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">Ampere per Square CentiMeter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E1L-2I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricCurrentDensity"/>
+    <qudt:symbol>A/cm2</qudt:symbol>
+    <qudt:symbol>A/cm²</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">A.cm-2</qudt:ucumCode>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">A/cm2</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>A/cm2</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/ANGSTROM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Angstrom</rdfs:label>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0000000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L1I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Length"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/M"/>
+    <qudt:symbol>Angstrom</qudt:symbol>
+    <qudt:symbol>angstrom</qudt:symbol>
+    <qudt:symbol>Å</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">Ao</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>Angstrom</skos:notation>
+    <skos:notation>angstrom</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MicroW">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MicroWatt</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-3D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricPower"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Power"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Micro"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/W"/>
+    <qudt:symbol>uW</qudt:symbol>
+    <qudt:symbol>µW</qudt:symbol>
+    <qudt:symbol>μW</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">uW</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>uW</skos:notation>
+    <skos:notation>µW</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/T">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Tesla</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E-1L0I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/MagneticField"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/MagneticFluxDensity"/>
+    <qudt:symbol>T</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">T</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/SR">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Steradian</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/SolidAngle"/>
+    <qudt:symbol>sr</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">sr</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/OHM-CentiM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Ohm CentiMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">Ohm CentiMeter</rdfs:label>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.01</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E-2L3I0M1H0T-3D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Resistivity"/>
+    <qudt:symbol>Ohm·cm</qudt:symbol>
+    <qudt:symbol>Ω·cm</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">Ohm.cm</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>Ohm·cm</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/CentiM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">CentiMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">CentiMeter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.01</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L1I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Length"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Centi"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/M"/>
+    <qudt:symbol>cm</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">cm</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MilliGM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MilliGram</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Mass"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/GM"/>
+    <qudt:symbol>mg</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mg</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/RAD">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Radian</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Angle"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/PlaneAngle"/>
+    <qudt:symbol>rad</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">rad</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/HZ">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Hertz</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T-1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Frequency"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/RotationalFrequency"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/RotationalVelocity"/>
+    <qudt:symbol>Hz</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">Hz</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MOL-PER-L">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Mole per Litre</rdfs:label>
+    <rdfs:label xml:lang="en-US">Mole per Liter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A1E0L-3I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Concentration"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/WaterSolubility"/>
+    <qudt:symbol>mol/L</qudt:symbol>
+    <qudt:symbol>molar</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mol.L-1</qudt:ucumCode>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mol/L</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>molar</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/GigaHZ">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">GigaHertz</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000000000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T-1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Frequency"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Giga"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/HZ"/>
+    <qudt:symbol>GHz</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">GHz</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/GigaPA">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">GigaPascal</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000000000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ForcePerArea"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ModulusOfElasticity"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ShearModulus"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/VaporPressure"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Giga"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/PA"/>
+    <qudt:symbol>GPa</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">GPa</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MicroSEC">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MicroSecond</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Time"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Micro"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/SEC"/>
+    <qudt:symbol>us</qudt:symbol>
+    <qudt:symbol>µs</qudt:symbol>
+    <qudt:symbol>μs</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">us</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>us</skos:notation>
+    <skos:notation>µs</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MicroJ">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Micro Joule</rdfs:label>
+    <rdfs:label xml:lang="en-US">Micro Joule</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000001</qudt:conversionMultiplier>
+    <qudt:conversionOffset rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</qudt:conversionOffset>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Energy"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Micro"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/J"/>
+    <qudt:symbol>uJ</qudt:symbol>
+    <qudt:symbol>µJ</qudt:symbol>
+    <qudt:symbol>μJ</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>uJ</skos:notation>
+    <skos:notation>µJ</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Resistance">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Resistance</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E-2L2I0M1H0T-3D0"/>
+    <qudt:symbol>R</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/MagneticFluxDensity">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">magnetic flux density</rdfs:label>
+    <rdfs:label xml:lang="en-US">magnetic flux density</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E-1L0I0M1H0T-2D0"/>
+    <qudt:symbol>B</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/KiloPA">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">KiloPascal</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ForcePerArea"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ModulusOfElasticity"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ShearModulus"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/VaporPressure"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Kilo"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/PA"/>
+    <qudt:symbol>kPa</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">kPa</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/PERCENT">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Percent</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/ASU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-ESU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.01</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/DimensionlessRatio"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/DutyCycle"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Emissivity"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/LengthRatio"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/LuminousFluxRatio"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/OpeningRatio"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/PressureRatio"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Prevalence"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Reflectance"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/RelativeHumidity"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/RelativePartialPressure"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ResistanceRatio"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ServiceFactor"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/StateOfCharge"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/TimeRatio"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/VoltageRatio"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/NUM"/>
+    <qudt:symbol>%</qudt:symbol>
+    <qudt:symbol>pct</qudt:symbol>
+    <qudt:symbol>percent</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">%</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>pct</skos:notation>
+    <skos:notation>percent</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/J">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Joule</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Energy"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ExchangeIntegral"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/HamiltonFunction"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/LagrangeFunction"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/LevelWidth"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ThermalEnergy"/>
+    <qudt:symbol>J</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">J</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/CentiM2-PER-V-SEC">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Square CentiMetre per Volt Second</rdfs:label>
+    <rdfs:label xml:lang="en-US">Square CentiMeter per Volt Second</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0001</qudt:conversionMultiplier>
+    <qudt:expression rdf:datatype="http://qudt.org/schema/qudt/LatexString">$cm^2/V-s$</qudt:expression>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E1L0I0M-1H0T2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Mobility"/>
+    <qudt:symbol>cm2/(V·s)</qudt:symbol>
+    <qudt:symbol>cm²/(V·s)</qudt:symbol>
+    <qudt:symbol>cm²V⁻¹s⁻¹</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">cm2.V-1.s-1</qudt:ucumCode>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">cm2/(V.s)</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>cm2/(V·s)</skos:notation>
+    <skos:notation>cm²V⁻¹s⁻¹</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MicroM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MicroMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">MicroMeter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L1I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Length"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Micro"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/M"/>
+    <qudt:symbol>micron</qudt:symbol>
+    <qudt:symbol>microns</qudt:symbol>
+    <qudt:symbol>µm</qudt:symbol>
+    <qudt:symbol>μm</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">um</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>micron</skos:notation>
+    <skos:notation>microns</skos:notation>
+    <skos:notation>µm</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MegaEV">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Mega Electron Volt</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0000000000001602176634</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Energy"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Mega"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/EV"/>
+    <qudt:symbol>MeV</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">MeV</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/PlaneAngle">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">plane angle</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/KiloJ-PER-MOL">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">KiloJoule per Mole</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A-1E0L2I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/MolarEnergy"/>
+    <qudt:symbol>kJ/mol</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">kJ.mol-1</qudt:ucumCode>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">kJ/mol</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MicroGM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MicroGram</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Mass"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Micro"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/GM"/>
+    <qudt:symbol>ug</qudt:symbol>
+    <qudt:symbol>µg</qudt:symbol>
+    <qudt:symbol>μg</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">ug</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>ug</skos:notation>
+    <skos:notation>µg</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/ATM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Standard Atmosphere</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">101325.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ForcePerArea"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/VaporPressure"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/PA"/>
+    <qudt:symbol>atm</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">atm</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MicroA">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MicroAmpere</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E1L0I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricCurrent"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Micro"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/A"/>
+    <qudt:symbol>uA</qudt:symbol>
+    <qudt:symbol>µA</qudt:symbol>
+    <qudt:symbol>μA</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">uA</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>uA</skos:notation>
+    <skos:notation>µA</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/DEG_C">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Degree Celsius</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:conversionOffset rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">273.15</qudt:conversionOffset>
+    <qudt:expression rdf:datatype="http://qudt.org/schema/qudt/LatexString">$degC$</qudt:expression>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H1T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/BoilingPoint"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/FlashPoint"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/MeltingPoint"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Temperature"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/K"/>
+    <qudt:symbol>Celsius</qudt:symbol>
+    <qudt:symbol>deg C</qudt:symbol>
+    <qudt:symbol>degC</qudt:symbol>
+    <qudt:symbol>°C</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">Cel</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>Celsius</skos:notation>
+    <skos:notation>deg C</skos:notation>
+    <skos:notation>degC</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MilliSEC">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MilliSecond</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Time"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/SEC"/>
+    <qudt:symbol>ms</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">ms</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/KiloGM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">KiloGram</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/CO2Equivalent"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Mass"/>
+    <qudt:symbol>kg</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">kg</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MegaHZ">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MegaHertz</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T-1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Frequency"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Mega"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/HZ"/>
+    <qudt:symbol>MHz</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">MHz</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/KiloV">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">KiloVolt</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E-1L2I0M1H0T-3D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricPotential"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricPotentialDifference"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/EnergyPerElectricCharge"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Voltage"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Kilo"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/V"/>
+    <qudt:symbol>kV</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">kV</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Voltage">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Voltage</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E-1L2I0M1H0T-3D0"/>
+    <qudt:symbol>U</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/A">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Ampere</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E1L0I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/CurrentLinkage"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/DisplacementCurrent"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricCurrent"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricCurrentPhasor"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/MagneticTension"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/MagnetomotiveForce"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/TotalCurrent"/>
+    <qudt:symbol>A</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">A</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/BAR">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Bar</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ForcePerArea"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/VaporPressure"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/PA"/>
+    <qudt:symbol>bar</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">bar</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/SEC">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Second</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Period"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Time"/>
+    <qudt:symbol>s</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">s</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/TORR">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Torr</rdfs:label>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">133.322</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ForcePerArea"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/VaporPressure"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/PA"/>
+    <qudt:symbol>Torr</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/KiloEV">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Kilo Electron Volt</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0000000000000001602176634</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Energy"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Kilo"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/EV"/>
+    <qudt:symbol>keV</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">keV</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MicroL">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MicroLitre</rdfs:label>
+    <rdfs:label xml:lang="en-US">MicroLitre</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L3I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Volume"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Micro"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/L"/>
+    <qudt:symbol>uL</qudt:symbol>
+    <qudt:symbol>µL</qudt:symbol>
+    <qudt:symbol>μL</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">uL</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>uL</skos:notation>
+    <skos:notation>µL</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MegaPA">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MegaPascal</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ForcePerArea"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ModulusOfElasticity"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ShearModulus"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/VaporPressure"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Mega"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/PA"/>
+    <qudt:symbol>MPa</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">MPa</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/ForcePerArea">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Force Per Area</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M1H0T-2D0"/>
+    <qudt:symbol>p</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/N">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Newton</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L1I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Force"/>
+    <qudt:symbol>N</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">N</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/FemtoSEC">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">FemtoSecond</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000000000000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Time"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Femto"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/SEC"/>
+    <qudt:symbol>fs</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">fs</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/KiloHZ">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">KiloHertz</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T-1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Frequency"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Kilo"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/HZ"/>
+    <qudt:symbol>kHz</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">kHz</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/PicoM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">PicoMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">PicoMeter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000000000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L1I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Length"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Pico"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/M"/>
+    <qudt:symbol>pm</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">pm</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/EV">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Electron Volt</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0000000000000000001602176634</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Energy"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/J"/>
+    <qudt:symbol>eV</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">eV</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MIN">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Minute</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Time"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/SEC"/>
+    <qudt:symbol>min</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">min</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MilliMOL-PER-L">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MilliMoles per Litre</rdfs:label>
+    <rdfs:label xml:lang="en-US">MilliMoles per Litre</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:expression rdf:datatype="http://qudt.org/schema/qudt/LatexString">$mmo/L$</qudt:expression>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A1E0L-3I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/BloodGlucoseLevel"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Concentration"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/WaterSolubility"/>
+    <qudt:symbol>mM</qudt:symbol>
+    <qudt:symbol>mmol/L</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mmol.L-1</qudt:ucumCode>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mmol/L</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>mM</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Concentration">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Concentration</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A1E0L-3I0M0H0T0D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/DEG">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Degree</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/ASU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-ESU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0174532925</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Angle"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/PlaneAngle"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/RAD"/>
+    <qudt:symbol>deg</qudt:symbol>
+    <qudt:symbol>°</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">deg</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>deg</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MOL">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Mole</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A1E0L0I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/AmountOfSubstance"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ExtentOfReaction"/>
+    <qudt:symbol>mol</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mol</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MilliBAR">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MilliBar</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M1H0T-2D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ForcePerArea"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/VaporPressure"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/BAR"/>
+    <qudt:symbol>mbar</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mbar</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/M">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Metre</rdfs:label>
+    <rdfs:label xml:lang="en-US">Meter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L1I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElevationRelativeToNAP"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Length"/>
+    <qudt:symbol>m</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">m</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MilliA">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MilliAmpere</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E1L0I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricCurrent"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/A"/>
+    <qudt:symbol>mA</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mA</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/K">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Kelvin</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H1T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/BoilingPoint"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/CorrelatedColorTemperature"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/FlashPoint"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/MeltingPoint"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Temperature"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"/>
+    <qudt:symbol>K</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">K</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/NanoM">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">NanoMetre</rdfs:label>
+    <rdfs:label xml:lang="en-US">NanoMeter</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L1I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Length"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Nano"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/M"/>
+    <qudt:symbol>nm</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">nm</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/ElectricCurrentDensity">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">electric current density</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E1L-2I0M0H0T0D0"/>
+    <qudt:symbol>J</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/W">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Watt</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-3D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricPower"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Power"/>
+    <qudt:symbol>W</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">W</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MilliL">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MilliLitre</rdfs:label>
+    <rdfs:label xml:lang="en-US">MilliLitre</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L3I0M0H0T0D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Volume"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/L"/>
+    <qudt:symbol>mL</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mL</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/MilliV">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">MilliVolt</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E-1L2I0M1H0T-3D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricPotential"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricPotentialDifference"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/EnergyPerElectricCharge"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Voltage"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/V"/>
+    <qudt:symbol>mV</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mV</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/CountRate">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">CountRate</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T-1D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+    <skos:broader rdf:resource="http://qudt.org/vocab/quantitykind/Frequency"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/TeraHZ">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">TeraHertz</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000000000000.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T-1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Frequency"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Tera"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/HZ"/>
+    <qudt:symbol>THz</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">THz</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/MassDensity">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">mass density</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-3I0M1H0T0D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/NanoSEC">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">NanoSecond</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Time"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Nano"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/SEC"/>
+    <qudt:symbol>ns</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">ns</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Energy">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">energy</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-2D0"/>
+    <qudt:symbol>E</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Temperature">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Temperature</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H1T0D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/V">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Volt</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/PLANCK"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.0</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E-1L2I0M1H0T-3D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricPotential"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricPotentialDifference"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/EnergyPerElectricCharge"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Voltage"/>
+    <qudt:symbol>V</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">V</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/ThermodynamicTemperature">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">thermodynamic temperature</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H1T0D0"/>
+    <qudt:symbol>T</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+    <skos:broader rdf:resource="http://qudt.org/vocab/quantitykind/Temperature"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Mobility">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">mobility</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E1L0I0M-1H0T2D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Power">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">power</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-3D0"/>
+    <qudt:symbol>P</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/SolidAngle">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">solid angle</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+    <skos:broader rdf:resource="http://qudt.org/vocab/quantitykind/AreaRatio"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/REV-PER-MIN">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">Revolution per Minute</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1047197551666666666666666666666667</qudt:conversionMultiplier>
+    <qudt:expression rdf:datatype="http://qudt.org/schema/qudt/LatexString">$rev/min$</qudt:expression>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T-1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/RotationalFrequency"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/RotationalVelocity"/>
+    <qudt:symbol>rev/min</qudt:symbol>
+    <qudt:symbol>rpm</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">{#}.min-1</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+    <skos:notation>rpm</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Force">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">force</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L1I0M1H0T-2D0"/>
+    <qudt:symbol>F</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Mass">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">mass</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T0D0"/>
+    <qudt:symbol>m</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Frequency">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">frequency</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T-1D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+    <skos:broader rdf:resource="http://qudt.org/vocab/quantitykind/InverseTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Density">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Density</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-3I0M1H0T0D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci-qudt-units">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">matsci-qudt-units (QUDT projection)</rdfs:label>
+    <dcterms:creator>growgraph.dev</dcterms:creator>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:source rdf:resource="https://qudt.org/3.1.4/vocab/unit"/>
+    <rdfs:comment xml:lang="en">A projection of QUDT: the units this collection's corpus reports, vendored so they have real, retrievable identifiers.</rdfs:comment>
+    <owl:versionIRI rdf:resource="https://growgraph.dev/ontologies/matsci-qudt-units/1.1.1"/>
+    <owl:versionInfo>1.1.1</owl:versionInfo>
+    <skos:scopeNote xml:lang="en">Tooling that does not dereference owl:imports gets no terms from a declared
+dependency on QUDT: without this file the extraction pipeline is asked to cite
+QUDT unit IRIs it has never seen, and invents them. Only units this corpus
+reports are vendored, together with the quantity kinds they belong to -- the
+full vocabulary would swamp the atom and induced-subgraph budgets.
+
+Canonical, not authored: every term keeps its QUDT IRI and QUDT definition.
+Nothing is aliased, renamed or re-minted. The one addition is extra lexical
+surface forms, because QUDT's spellings do not match paper text -- QUDT writes
+micro as U+03BC (GREEK SMALL LETTER MU) where papers use U+00B5 (MICRO SIGN),
+and writes wavenumber as "/cm" where papers write cm with a superscript minus
+one. Those are extra qudt:symbol / skos:notation literals on the QUDT IRI
+itself, never a competing individual.
+
+Units genuinely absent from QUDT are minted locally in matsci-units.ttl.
+
+Which units belong here is a property of what this collection's corpus reports, so
+the module is project-scoped by name: another project vendors its own projection
+instead of widening this one.
+
+Generated by scripts/build_qudt_subset.py; edit that script, not this file.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/RotationalFrequency">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">RotationalFrequency</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T-1D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/DimensionlessRatio">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Dimensionless Ratio</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+    <skos:broader rdf:resource="http://qudt.org/vocab/quantitykind/Dimensionless"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/InverseLength">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Inverse Length</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L-1I0M0H0T0D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/AmountOfSubstance">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">amount of substance</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A1E0L0I0M0H0T0D0"/>
+    <qudt:symbol>n</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/EnergyPerArea">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Energy per Area</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-2D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/ElectricCurrent">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">electric current</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E1L0I0M0H0T0D0"/>
+    <qudt:symbol>I</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Volume">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Volume</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L3I0M0H0T0D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/unit/PicoSEC">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">PicoSecond</rdfs:label>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-EMU"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/CGS-GAUSS"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/IMPERIAL"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/USCS"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000000000001</qudt:conversionMultiplier>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T1D0"/>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Time"/>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Pico"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/SEC"/>
+    <qudt:symbol>ps</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">ps</qudt:ucumCode>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/unit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/Time">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">time</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T1D0"/>
+    <qudt:symbol>t</qudt:symbol>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://qudt.org/vocab/quantitykind/PowerPerArea">
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+    <rdfs:label xml:lang="en">Power Per Area</rdfs:label>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-3D0"/>
+    <rdfs:isDefinedBy rdf:resource="http://qudt.org/3.1.4/vocab/quantitykind"/>
+  </rdf:Description>
+</rdf:RDF>

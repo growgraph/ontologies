@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#StorageProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Storage process</rdfs:label>
+    <rdfs:comment xml:lang="en">A post-creation process in which an entity is kept under specified conditions for a specified duration.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#PostCreationProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#ExposureProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Exposure process</rdfs:label>
+    <rdfs:comment xml:lang="en">A process in which an entity is subjected to a specified factor for a specified duration.</rdfs:comment>
+    <skos:example xml:lang="en">environmental factor</skos:example>
+    <skos:example xml:lang="en">optical factor</skos:example>
+    <skos:example xml:lang="en">thermal factor</skos:example>
+    <skos:example xml:lang="en">chemical factor</skos:example>
+    <skos:example xml:lang="en">mechanical factor</skos:example>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#LifecycleProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#OperationProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Operation process</rdfs:label>
+    <rdfs:comment xml:lang="en">A process in which an entity is used under functional working conditions.</rdfs:comment>
+    <skos:example xml:lang="en">illumination</skos:example>
+    <skos:example xml:lang="en">biasing</skos:example>
+    <skos:example xml:lang="en">cycling</skos:example>
+    <skos:example xml:lang="en">charging</skos:example>
+    <skos:example xml:lang="en">discharging</skos:example>
+    <skos:example xml:lang="en">device operation</skos:example>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#LifecycleProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#hasDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has duration</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a process to a time quantity value representing its duration.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">The route for the stated extent of a process: "stirred for 2 h",
+        "annealed 30 min", "stored 4-15 days". A duration is never a reified
+        obs:Condition.
+
+        Use life:hasEntityAge for an entity's age, life:hasObservationDelay for
+        the delay at which an observation was taken, and
+        life:hasTemporalQuantityResult when the time is a measured result
+        (carrier lifetime, decay constant) rather than a stated protocol
+        parameter.</skos:scopeNote>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeQuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#freshEntityState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#EntityLifecycleState"/>
+    <rdfs:label xml:lang="en">fresh</rdfs:label>
+    <skos:altLabel xml:lang="en">day 0</skos:altLabel>
+    <skos:altLabel xml:lang="en">pristine</skos:altLabel>
+    <skos:altLabel xml:lang="en">as-synthesized</skos:altLabel>
+    <rdfs:comment xml:lang="en">The state of an entity measured immediately after it was made, before any storage or aging.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#ExposureAgingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Exposure aging process</rdfs:label>
+    <rdfs:comment xml:lang="en">An aging process in which an entity evolves over time while being exposed to an external factor.</rdfs:comment>
+    <skos:example xml:lang="en">environmental exposure</skos:example>
+    <skos:example xml:lang="en">optical exposure</skos:example>
+    <skos:example xml:lang="en">thermal exposure</skos:example>
+    <skos:example xml:lang="en">chemical exposure</skos:example>
+    <skos:example xml:lang="en">mechanical exposure</skos:example>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#AgingProcess"/>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#ExposureProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#StorageAgingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Storage aging process</rdfs:label>
+    <rdfs:comment xml:lang="en">An aging process in which an entity evolves over time while being stored under specified conditions.</rdfs:comment>
+    <skos:example xml:lang="en">atmosphere</skos:example>
+    <skos:example xml:lang="en">humidity</skos:example>
+    <skos:example xml:lang="en">temperature</skos:example>
+    <skos:example xml:lang="en">pressure</skos:example>
+    <skos:scopeNote xml:lang="en">The storage duration is not one of these conditions: attach it with
+        life:hasDuration on the process itself. The examples list the factors
+        that are genuinely imposed during storage.</skos:scopeNote>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#AgingProcess"/>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#StorageProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observable transient temporal property</rdfs:label>
+    <rdfs:comment xml:lang="en">A temporal property characterizing an event-triggered, finely time-resolved transient response of a process or system, independent of measurement technique.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTemporalProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#TemporalObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Temporal observation</rdfs:label>
+    <rdfs:comment xml:lang="en">A quantitative observation whose observed property is temporal and whose result is represented as a time quantity value.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#QuantitativeObservation"/>
+    <rdfs:subClassOf rdf:nodeID="nba7b89294a954e74ad933bb7f9718874b1"/>
+    <rdfs:subClassOf rdf:nodeID="nba7b89294a954e74ad933bb7f9718874b2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#hasElapsedTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has elapsed time</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an entity, process, or observation to the time elapsed since a
+        relevant reference event.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Carries no rdfs:domain: domain propagates through
+        rdfs:subPropertyOf, and a domain here would conflict with
+        life:hasObservationDelay, whose domain is obs:Observation.</skos:scopeNote>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeQuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#hasTemporalQuantityResult">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has temporal quantity result</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a temporal observation to a time quantity value.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">For a measured temporal quantity -- carrier lifetime, decay
+        constant, relaxation or coherence time, energy-transfer time -- where
+        the time is the outcome of the measurement. A stated protocol
+        parameter ("stirred 2 h", "aged 4-15 days") is not a measurement: use
+        life:hasDuration, life:hasEntityAge or life:hasObservationDelay.
+
+        The subject is a life:TemporalObservation carrying a
+        sosa:observedProperty, per the domain above.</skos:scopeNote>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/lifecycle#TemporalObservation"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeQuantityValue"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/observation#hasQuantityResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#OperationalAgingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Operational aging process</rdfs:label>
+    <rdfs:comment xml:lang="en">An aging process in which an entity evolves over time during operation or use.</rdfs:comment>
+    <skos:example xml:lang="en">cycling</skos:example>
+    <skos:example xml:lang="en">illumination</skos:example>
+    <skos:example xml:lang="en">biasing</skos:example>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#AgingProcess"/>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#OperationProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#LifecycleProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Lifecycle process</rdfs:label>
+    <rdfs:comment xml:lang="en">A process in an entity's post-creation lifecycle (storage,
+        exposure, aging, operation, …). Duration, elapsed time, and
+        temporal order are typically relevant, but the defining scope is
+        the lifecycle context rather than time measurement alone.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#hasStorageCondition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has storage condition</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a storage process, including storage aging, to a reified condition imposed on the stored entity, such as atmosphere, humidity or temperature.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Conditions only -- factors imposed on the entity while it is stored.
+        The storage duration is not a condition: attach it to the process with
+        life:hasDuration. A temporal factor on this property is rejected by
+        observation-shapes.ttl.</skos:scopeNote>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/lifecycle#StorageProcess"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Condition"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/observation#hasProcessCondition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#precedes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label xml:lang="en">precedes</rdfs:label>
+    <rdfs:comment xml:lang="en">States that one process temporally precedes another, ending at or
+        before the other begins.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Minimal by design: process order without an OWL-Time import.
+        rdfs:seeAlso is the alignment hook.</skos:scopeNote>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <owl:inverseOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#follows"/>
+    <rdfs:seeAlso rdf:resource="http://www.w3.org/2006/time#before"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#hasEntityAge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has entity age</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a concrete entity (sosa:FeatureOfInterest) to a time quantity value representing the time elapsed since its synthesis, fabrication, deposition, or another stated reference event.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">The route for a stated entity age: "measured 3 days after
+        synthesis", "2-week-old film". Never a reified obs:Condition. Use
+        life:hasDuration when the time is the extent of a named process rather
+        than the age of an entity; name the reference event with
+        life:hasTemporalReferenceProcess.</skos:scopeNote>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/FeatureOfInterest"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeQuantityValue"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#hasElapsedTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#hasObservationDelay">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has observation delay</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an observation to a time quantity value representing the relative delay at which the observation result was recorded (e.g. 5 ps after excitation). Always a relative elapsed time, never an absolute wall-clock timestamp.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">The route for a stated measurement delay, including pump-probe
+        delay. Never a reified obs:Condition, and never a
+        life:TemporalObservation of a "delay time" property: the delay is the
+        coordinate at which the result was taken, not the result. What was
+        measured at that delay is the observation's own
+        obs:hasQuantityResult.</skos:scopeNote>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Observation"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeQuantityValue"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#hasElapsedTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">lifecycle</rdfs:label>
+    <dcterms:creator>growgraph.dev</dcterms:creator>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:comment xml:lang="en">Domain-independent module covering two orthogonal concerns: temporal
+        quantities (duration, elapsed time, delay, process ordering, transient
+        response) and entity lifecycle (storage, exposure, operation, aging and
+        categorical entity state).</rdfs:comment>
+    <skos:scopeNote xml:lang="en">The prefix life: names the module, not every term's semantic
+        category. Lifecycle processes use temporal quantities; that does not
+        make every temporal class a lifecycle class. Specializes observation's
+        Process / Observation / Phenomenon / QualitativeResult / Condition
+        model; life:TimeQuantityValue is a qudt:QuantityValue.
+
+        Observed-property scope (process- vs entity-scoped) and result kind
+        (quantitative vs qualitative) are independent axes.
+
+        Extension contract: life:LifecycleProcess, life:TimeDependentEffect and
+        life:ObservableTemporalProperty are the primary extension points.
+        life:EntityLifecycleState is an open vocabulary -- the fresh/aged/stored
+        trio is universal and domain ontologies add siblings.
+
+        Temporal routes. A temporal fact takes exactly one route, determined by
+        what the fact is:
+
+          - stated extent of a process        -&gt; life:hasDuration
+          - stated age of an entity           -&gt; life:hasEntityAge
+          - stated delay of an observation    -&gt; life:hasObservationDelay
+          - temporal instrument setting       -&gt; obs:InstrumentConfiguration
+                                                 + obs:hasSetting
+          - measured temporal quantity        -&gt; life:TemporalObservation
+                                                 + life:hasTemporalQuantityResult
+
+        A temporal fact is never a process condition: a duration is
+        constitutive of a process, not a condition imposed on it.
+        observation-shapes.ttl enforces this.</skos:scopeNote>
+    <owl:versionIRI rdf:resource="https://growgraph.dev/ontologies/lifecycle/7.0.1"/>
+    <owl:imports rdf:resource="https://growgraph.dev/ontologies/observation"/>
+    <owl:imports rdf:resource="https://www.w3.org/ns/sosa/sosa.ttl"/>
+    <owl:imports rdf:resource="http://qudt.org/3.1.4/schema/facade/qudt"/>
+    <owl:versionInfo>7.0.1</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#QualitativeEntityLifecycleObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Qualitative entity lifecycle observation</rdfs:label>
+    <rdfs:comment xml:lang="en">A qualitative observation of an entity-scoped temporal property whose
+        result is a categorical lifecycle state such as fresh, aged or
+        stored.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Quantitative entity-scoped temporal observations (numeric entity age,
+        say) are typed life:TemporalObservation instead. Observed-property scope
+        (entity vs process) and result kind (quantitative vs qualitative) are
+        independent axes, not one pair.</skos:scopeNote>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeObservation"/>
+    <rdfs:subClassOf rdf:nodeID="nba7b89294a954e74ad933bb7f9718874b3"/>
+    <rdfs:subClassOf rdf:nodeID="nba7b89294a954e74ad933bb7f9718874b4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#PostCreationProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Post-creation process</rdfs:label>
+    <rdfs:comment xml:lang="en">A process performed on an entity after it comes into existence, including storage, exposure, aging, and post-creation treatment.</rdfs:comment>
+    <skos:example xml:lang="en">synthesis</skos:example>
+    <skos:example xml:lang="en">fabrication</skos:example>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#LifecycleProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#ObservableEntityTemporalProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observable entity temporal property</rdfs:label>
+    <rdfs:comment xml:lang="en">A temporal property describing the age, temporal status, or
+        time-dependent condition of an entity.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Entity-scoping and result kind are independent axes, so this class
+        spans both. Its one individual, entityLifecycleStateProperty, is
+        qualitative; a measured entity age may be minted here. A stated entity
+        age is not an observation -- use life:hasEntityAge.</skos:scopeNote>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTemporalProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nba7b89294a954e74ad933bb7f9718874b4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/lifecycle#hasEntityLifecycleStateResult"/>
+    <owl:someValuesFrom rdf:resource="https://growgraph.dev/ontologies/lifecycle#EntityLifecycleState"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#TimeConditionValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Time condition value</rdfs:label>
+    <rdfs:comment xml:lang="en">A quantitative condition value carrying a time, used for temporal instrument settings such as pulse width or temporal resolution. It is also a time quantity value.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">For temporal instrument settings, reached via
+        obs:InstrumentConfiguration and obs:hasSetting. Storage duration,
+        aging time, exposure duration, measurement delay and entity age are not
+        conditions -- see life:hasDuration, life:hasObservationDelay and
+        life:hasEntityAge.</skos:scopeNote>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#QuantitativeConditionValue"/>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeQuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#AgingEffect">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Aging effect</rdfs:label>
+    <rdfs:comment xml:lang="en">A time-dependent effect produced or observed after entity aging.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeDependentEffect"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#ObservableTemporalProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observable temporal property</rdfs:label>
+    <rdfs:comment xml:lang="en">An observable property whose value is a time, duration, elapsed time, delay, lifetime, rate-related time scale, or entity age.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#EntityLifecycleState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Entity lifecycle state</rdfs:label>
+    <rdfs:comment xml:lang="en">A qualitative result describing the lifecycle status of an entity. Open vocabulary: domain ontologies add domain-specific states as siblings of the universal fresh/aged/stored trio defined here.</rdfs:comment>
+    <skos:example xml:lang="en">fresh</skos:example>
+    <skos:example xml:lang="en">aged</skos:example>
+    <skos:example xml:lang="en">stored</skos:example>
+    <skos:example xml:lang="en">condition-specific aged</skos:example>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#AgingProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Aging process</rdfs:label>
+    <rdfs:comment xml:lang="en">A time-dependent post-creation process in which an entity evolves during storage, exposure, or operation, potentially changing its state.</rdfs:comment>
+    <skos:example xml:lang="en">composition</skos:example>
+    <skos:example xml:lang="en">morphology</skos:example>
+    <skos:example xml:lang="en">structure</skos:example>
+    <skos:example xml:lang="en">optical properties</skos:example>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#PostCreationProcess"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#hasEntityLifecycleStateResult">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has entity lifecycle state result</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an entity lifecycle state observation to its entity lifecycle state result.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/lifecycle#QualitativeEntityLifecycleObservation"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/lifecycle#EntityLifecycleState"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/observation#hasQualitativeResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#storedEntityState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#EntityLifecycleState"/>
+    <rdfs:label xml:lang="en">stored</rdfs:label>
+    <rdfs:comment xml:lang="en">The state of an entity that has been kept under storage conditions, without a claim that it has aged.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#ObservableProcessTemporalProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observable process temporal property</rdfs:label>
+    <rdfs:comment xml:lang="en">A temporal property describing the duration or elapsed time of a process or process step.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">For a process time that is measured -- in-situ monitoring of how
+        long a reaction took. A duration stated as a protocol parameter
+        ("stirred for 2 h") is not an observation: attach it with
+        life:hasDuration. An extension point; the collection declares no
+        individuals of this class.</skos:scopeNote>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTemporalProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#affectsObservableProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">affects observable property</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a time-dependent effect to the observable property whose value or qualitative state changes.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeDependentEffect"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nba7b89294a954e74ad933bb7f9718874b2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/lifecycle#hasTemporalQuantityResult"/>
+    <owl:someValuesFrom rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeQuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#entityLifecycleStateProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableEntityTemporalProperty"/>
+    <rdfs:label xml:lang="en">observed entity lifecycle state</rdfs:label>
+    <rdfs:comment xml:lang="en">The observable property whose result is an entity's lifecycle state, such as fresh, stored or aged.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#TimeQuantityValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Time quantity value</rdfs:label>
+    <rdfs:comment xml:lang="en">A quantity value representing a time, duration, elapsed time,
+        delay, lifetime, time scale, or entity age.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#StorageEffect">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Storage effect</rdfs:label>
+    <rdfs:comment xml:lang="en">A time-dependent effect associated with keeping an entity under specified storage conditions.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeDependentEffect"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#TimeDependentEffect">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Time-dependent effect</rdfs:label>
+    <rdfs:comment xml:lang="en">An effect associated with elapsed time during synthesis, storage, aging, exposure, or characterization.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#Phenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#follows">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label xml:lang="en">follows</rdfs:label>
+    <rdfs:comment xml:lang="en">States that one process temporally follows another (begins at or after the other ends). Inverse of life:precedes.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:seeAlso rdf:resource="http://www.w3.org/2006/time#after"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#hasTemporalReferenceProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has temporal reference process</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a temporal value, observation, entity, or process to the process used as the reference point for elapsed time, such as synthesis, deposition, storage start, aging start, excitation, or measurement start.</rdfs:comment>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#hasTimeDependentEffect">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has time-dependent effect</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a lifecycle process to an effect associated with elapsed time.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/lifecycle#LifecycleProcess"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/lifecycle#TimeDependentEffect"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nba7b89294a954e74ad933bb7f9718874b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/observedProperty"/>
+    <owl:someValuesFrom rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableEntityTemporalProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/lifecycle#agedEntityState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#EntityLifecycleState"/>
+    <rdfs:label xml:lang="en">aged</rdfs:label>
+    <rdfs:comment xml:lang="en">The state of an entity after an aging process, whatever the conditions it aged under.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="nba7b89294a954e74ad933bb7f9718874b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/observedProperty"/>
+    <owl:someValuesFrom rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTemporalProperty"/>
+  </rdf:Description>
+</rdf:RDF>

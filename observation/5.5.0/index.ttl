@@ -1,0 +1,382 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obs:     <https://growgraph.dev/ontologies/observation#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix qudt:    <http://qudt.org/schema/qudt/> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix sosa:    <http://www.w3.org/ns/sosa/> .
+@prefix obo:     <http://purl.obolibrary.org/obo/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+
+<https://growgraph.dev/ontologies/observation> a owl:Ontology ;
+    rdfs:label "observation"@en ;
+    dcterms:creator "growgraph.dev" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment
+        """Domain-independent scaffolding for processes, observations,
+        phenomena and conditions, grounded in SOSA and BFO. Quantitative
+        results are qudt:QuantityValue."""@en ;
+    skos:scopeNote
+        """Extraction convention: a result not extracted from source is expressed
+        by omitting the hasQuantityResult / hasQualitativeResult triple, never
+        by asserting a placeholder value.
+
+        Provenance: link an observation to its source document via
+        dcterms:source. Full-PROV consumers may additionally use
+        prov:wasDerivedFrom.
+
+        Extension contract: obs:Process and obs:Phenomenon are the primary
+        extension points. obs:ConditionFactor and obs:QualitativeConditionValue
+        are open vocabularies. hasInputEntity, hasOutputEntity, hasObservation,
+        producedByProcess, hasQuantityResult and hasQualitativeResult are meant
+        to be subpropertied by domain ontologies wanting a narrower name."""@en ;
+    owl:versionIRI <https://growgraph.dev/ontologies/observation/5.5.0> ;
+    owl:imports
+        <https://www.w3.org/ns/sosa/sosa.ttl> ,
+        <http://qudt.org/3.1.4/schema/facade/qudt> ,
+        <http://purl.obolibrary.org/obo/bfo.owl> ;
+    owl:versionInfo "5.5.0" ;
+    rdfs:seeAlso
+        <http://www.w3.org/ns/prov#wasDerivedFrom> ,
+        <http://purl.org/dc/terms/source> .
+
+#################################################################
+# Process execution layer
+#################################################################
+
+obs:Process a owl:Class ;
+    rdfs:label "Process"@en ;
+    rdfs:subClassOf obo:BFO_0000015 ;
+    rdfs:comment
+        """A concrete process carried out in time (BFO process/occurrent).
+        Not disjoint with obs:Phenomenon: an individual may be both when
+        a phenomenon is itself process-like in BFO terms."""@en .
+
+#################################################################
+# Phenomena
+#################################################################
+
+obs:Phenomenon a owl:Class ;
+    rdfs:label "Phenomenon"@en ;
+    rdfs:comment
+        """Any observable occurrence, state, or effect exhibited by a feature of
+        interest, physical or otherwise."""@en ;
+    skos:scopeNote
+        """Subclasses may be disposition-, quality- or process-typed, and this
+        class is not disjoint with obs:Process. See obs:PhysicalPhenomenon for
+        the physically-anchored specialization."""@en .
+
+obs:PhysicalPhenomenon a owl:Class ;
+    rdfs:label "Physical phenomenon"@en ;
+    rdfs:comment
+        """Physically-anchored specialization of obs:Phenomenon, for phenomena
+        that are physical rather than informational."""@en ;
+    skos:scopeNote
+        """Use obs:Phenomenon when the occurrence need not be physical, as with
+        time-dependent effects in lifecycle. Subclasses are semantically
+        heterogeneous (disposition, quality, process) and should be anchored
+        individually in BFO rather than anchoring this superclass."""@en ;
+    rdfs:subClassOf obs:Phenomenon .
+
+#################################################################
+# Qualitative results
+#################################################################
+
+obs:QualitativeResult a owl:Class ;
+    rdfs:label "Qualitative result"@en ;
+    rdfs:comment "Superclass for categorical observation results."@en ;
+    rdfs:subClassOf sosa:Result .
+
+#################################################################
+# Observation model
+#################################################################
+
+obs:Observation a owl:Class ;
+    rdfs:label "Observation"@en ;
+    rdfs:comment "A generic observation in the SOSA sense."@en ;
+    rdfs:subClassOf sosa:Observation .
+
+obs:QuantitativeObservation a owl:Class ;
+    rdfs:label "Quantitative observation"@en ;
+    rdfs:comment
+        """An observation whose result is a numeric quantity with a unit, such
+        as a measured temperature, wavelength or lifetime."""@en ;
+    rdfs:subClassOf
+        obs:Observation ,
+        [ a owl:Restriction ;
+            owl:onProperty sosa:hasResult ;
+            owl:someValuesFrom qudt:QuantityValue
+        ] ,
+        [ a owl:Restriction ;
+            owl:onProperty sosa:hasResult ;
+            owl:allValuesFrom qudt:QuantityValue
+        ] .
+
+obs:QualitativeObservation a owl:Class ;
+    rdfs:label "Qualitative observation"@en ;
+    rdfs:comment
+        """An observation whose result is a categorical value from a controlled
+        vocabulary, such as a shape, phase or state, rather than a number."""@en ;
+    rdfs:subClassOf
+        obs:Observation ,
+        [ a owl:Restriction ;
+            owl:onProperty sosa:hasResult ;
+            owl:someValuesFrom obs:QualitativeResult
+        ] ,
+        [ a owl:Restriction ;
+            owl:onProperty sosa:hasResult ;
+            owl:allValuesFrom obs:QualitativeResult
+        ] .
+
+obs:QuantitativeObservation owl:disjointWith obs:QualitativeObservation .
+
+#################################################################
+# Conditions
+#################################################################
+
+obs:ConditionValue a owl:Class ;
+    rdfs:label "Condition value"@en ;
+    rdfs:comment
+        "Superclass for values used in conditions, including quantitative and qualitative values."@en .
+
+obs:QualitativeConditionValue a owl:Class ;
+    rdfs:label "Qualitative condition value"@en ;
+    rdfs:comment "A non-numeric categorical value used in a condition."@en ;
+    rdfs:subClassOf obs:ConditionValue .
+
+obs:QuantitativeConditionValue a owl:Class ;
+    rdfs:label "Quantitative condition value"@en ;
+    rdfs:comment "A quantitative value used in a condition."@en ;
+    rdfs:subClassOf obs:ConditionValue, qudt:QuantityValue .
+
+obs:Condition a owl:Class ;
+    rdfs:label "Condition"@en ;
+    rdfs:comment "Reified condition linking a condition factor to a value."@en ;
+    rdfs:subClassOf
+        [ a owl:Restriction ;
+            owl:onProperty obs:conditionFactor ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass obs:ConditionFactor
+        ] ,
+        [ a owl:Restriction ;
+            owl:onProperty obs:conditionValue ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass obs:ConditionValue
+        ] .
+
+obs:ConditionFactor a owl:Class ;
+    rdfs:label "Condition factor"@en ;
+    rdfs:comment
+        "A dimension or aspect of a process's or observation's context being specified. Open vocabulary: domain ontologies mint further individuals as siblings; use skos:broader to relate a narrower factor to a broader one."@en ;
+    skos:example
+        "atmosphere"@en , "humidity"@en , "temperature"@en , "pressure"@en ;
+    skos:scopeNote
+        """A factor is imposed on a process or observation from outside. A
+        duration, elapsed time, delay or age is not a condition: it is a
+        property of the process, entity or observation it belongs to. The one
+        temporal factor is an instrument setting -- see obs:time."""@en .
+
+#################################################################
+# Object properties
+#################################################################
+
+obs:hasObservation a owl:ObjectProperty ;
+    rdfs:label "has observation"@en ;
+    rdfs:comment
+        "Links a feature of interest to an observation about it.  Use sosa:hasFeatureOfInterest in the opposite direction."@en ;
+    rdfs:domain sosa:FeatureOfInterest ;
+    rdfs:range obs:Observation ;
+    rdfs:subPropertyOf sosa:isFeatureOfInterestOf ;
+    owl:inverseOf sosa:hasFeatureOfInterest .
+
+obs:hasQuantityResult a owl:ObjectProperty ;
+    rdfs:label "has quantity result"@en ;
+    rdfs:comment
+        """Links a quantitative observation to its numeric result, a
+        qudt:QuantityValue carrying a value and a unit."""@en ;
+    rdfs:domain obs:QuantitativeObservation ;
+    rdfs:range qudt:QuantityValue ;
+    rdfs:subPropertyOf sosa:hasResult .
+
+obs:hasQualitativeResult a owl:ObjectProperty ;
+    rdfs:label "has qualitative result"@en ;
+    rdfs:comment "Links an observation to a qualitative categorical result."@en ;
+    rdfs:domain obs:QualitativeObservation ;
+    rdfs:range obs:QualitativeResult ;
+    rdfs:subPropertyOf sosa:hasResult .
+
+obs:hasObservationCondition a owl:ObjectProperty ;
+    rdfs:label "has observation condition"@en ;
+    rdfs:comment "Links an observation to a reified condition instance."@en ;
+    rdfs:domain obs:Observation ;
+    rdfs:range obs:Condition .
+
+obs:hasProcessCondition a owl:ObjectProperty ;
+    rdfs:label "has process condition"@en ;
+    rdfs:comment "Links a concrete process to a reified condition instance."@en ;
+    rdfs:domain obs:Process ;
+    rdfs:range obs:Condition .
+
+obs:conditionFactor a owl:ObjectProperty ;
+    rdfs:label "has condition factor"@en ;
+    rdfs:comment
+        "Links a reified condition to the factor it sets, such as temperature or atmosphere."@en ;
+    rdfs:domain obs:Condition ;
+    rdfs:range obs:ConditionFactor .
+
+obs:conditionValue a owl:ObjectProperty ;
+    rdfs:label "has condition value"@en ;
+    rdfs:comment
+        "Links a reified condition to the value its factor takes, quantitative or categorical."@en ;
+    rdfs:domain obs:Condition ;
+    rdfs:range obs:ConditionValue .
+
+obs:usesMethod a owl:ObjectProperty ;
+    rdfs:label "uses method"@en ;
+    rdfs:comment "Links a concrete process to the procedure type it follows."@en ;
+    rdfs:domain obs:Process ;
+    rdfs:subPropertyOf sosa:usedProcedure ;
+    rdfs:range sosa:Procedure .
+
+obs:hasInputEntity a owl:ObjectProperty ;
+    rdfs:label "has input entity"@en ;
+    rdfs:comment
+        """Links a process to a concrete feature of interest (sosa:FeatureOfInterest)
+        used as input. Domain-specific ontologies may declare rdfs:subPropertyOf
+        descendants with a narrower range and/or a parallel property for the
+        abstract kind consumed."""@en ;
+    rdfs:domain obs:Process ;
+    rdfs:range sosa:FeatureOfInterest .
+
+obs:hasOutputEntity a owl:ObjectProperty ;
+    rdfs:label "has output entity"@en ;
+    rdfs:comment
+        """Links a process to the concrete feature of interest (sosa:FeatureOfInterest)
+        it produced. Domain-specific ontologies may declare rdfs:subPropertyOf
+        descendants with a narrower range and/or a parallel property for the
+        abstract kind targeted."""@en ;
+    rdfs:domain obs:Process ;
+    rdfs:range sosa:FeatureOfInterest .
+
+obs:producedByProcess a owl:ObjectProperty ;
+    rdfs:label "produced by process"@en ;
+    rdfs:comment
+        "Links a concrete feature of interest to the process that produced it; inverse of obs:hasOutputEntity."@en ;
+    rdfs:domain sosa:FeatureOfInterest ;
+    rdfs:range obs:Process ;
+    owl:inverseOf obs:hasOutputEntity .
+
+#################################################################
+# Generic condition factors
+#
+# Ambient factors that apply in any domain. Their values are domain
+# vocabulary: a domain ontology mints the qualitative values it needs
+# (which atmospheres, for instance) and adds sibling or narrower factors
+# with skos:broader.
+#################################################################
+
+obs:temperature a owl:NamedIndividual, obs:ConditionFactor ;
+    rdfs:label "temperature"@en ;
+    rdfs:comment
+        "The temperature imposed on a process or observation, such as a reaction, annealing, storage or measurement temperature."@en .
+
+obs:humidity a owl:NamedIndividual, obs:ConditionFactor ;
+    rdfs:label "humidity"@en ;
+    rdfs:comment
+        "The water-vapour content of the surrounding gas, usually stated as relative humidity in percent."@en .
+
+obs:atmosphere a owl:NamedIndividual, obs:ConditionFactor ;
+    rdfs:label "atmosphere"@en ;
+    rdfs:comment
+        "The gas environment surrounding a sample or process; its value is categorical, minted by the domain ontology."@en .
+
+#################################################################
+# Instrument configuration
+#
+# Instrument settings stated in methods sections (excitation wavelength,
+# repetition rate, numerical aperture, spectral resolution, accelerating
+# voltage, ...). Settings reuse the generic condition reification; the
+# configuration node bundles them per instrument so multi-instrument
+# processes stay unambiguous.
+#################################################################
+
+obs:InstrumentSettingFactor a owl:Class ;
+    rdfs:label "Instrument setting factor"@en ;
+    rdfs:comment
+        """A configurable parameter of the equipment used in a process or
+        observation, as opposed to an ambient condition of the sample or
+        environment. Open vocabulary: domain ontologies mint individuals."""@en ;
+    skos:example
+        "excitation wavelength"@en , "repetition rate"@en ,
+        "numerical aperture"@en , "spectral resolution"@en ,
+        "accelerating voltage"@en ;
+    rdfs:subClassOf obs:ConditionFactor .
+
+obs:time a owl:NamedIndividual, obs:InstrumentSettingFactor ;
+    rdfs:label "temporal instrument setting"@en ;
+    skos:altLabel "time setting"@en ;
+    rdfs:comment
+        "A temporal setting of an instrument, such as pulse width or temporal resolution; the broader factor for every temporal instrument setting."@en ;
+    skos:scopeNote
+        """Reached via obs:InstrumentConfiguration and obs:hasSetting. A
+        duration, elapsed time, delay or age is never a condition.
+        obs:NoTemporalProcessConditionConstraint rejects a condition on
+        obs:hasProcessCondition or obs:hasObservationCondition whose factor is
+        skos:broader* obs:time; narrower factors inherit that restriction."""@en .
+
+obs:InstrumentConfiguration a owl:Class ;
+    rdfs:label "Instrument configuration"@en ;
+    rdfs:comment
+        """Reified configuration of one piece of equipment as used in a
+        specific process: the bundle of instrument-setting conditions stated
+        for it (each an obs:Condition whose factor is an
+        obs:InstrumentSettingFactor)."""@en .
+
+obs:hasInstrumentConfiguration a owl:ObjectProperty ;
+    rdfs:label "has instrument configuration"@en ;
+    rdfs:comment
+        "Links a concrete process to the configuration of one instrument used in it."@en ;
+    rdfs:domain obs:Process ;
+    rdfs:range obs:InstrumentConfiguration .
+
+obs:configuredEquipment a owl:ObjectProperty ;
+    rdfs:label "configured equipment"@en ;
+    rdfs:comment
+        """The equipment this configuration applies to (an ssn:System,
+        sosa:Platform, or domain equipment individual). Range is left open;
+        domain layers narrow it."""@en ;
+    rdfs:domain obs:InstrumentConfiguration .
+
+obs:hasSetting a owl:ObjectProperty ;
+    rdfs:label "has setting"@en ;
+    rdfs:comment
+        "One setting of the configuration: a reified condition whose factor is an instrument-setting factor."@en ;
+    rdfs:domain obs:InstrumentConfiguration ;
+    rdfs:range obs:Condition .
+
+#################################################################
+# Reported (literature) values
+#
+# Values a document cites from prior literature must stay distinct from
+# this-work measurements; pairs with citation-metadata extraction of the
+# reference list.
+#################################################################
+
+obs:ReportedObservation a owl:Class ;
+    rdfs:label "Reported observation"@en ;
+    rdfs:comment
+        """An observation whose result is cited from prior literature or
+        another external source rather than measured in the work the document
+        describes. Type literature values as this class so they never blend
+        with this-work measurements."""@en ;
+    rdfs:subClassOf obs:Observation .
+
+obs:reportedIn a owl:ObjectProperty ;
+    rdfs:label "reported in"@en ;
+    rdfs:comment
+        """Links a reported observation to the bibliographic entity it is
+        taken from (e.g. a schema.org ScholarlyArticle citation node minted
+        from the reference list). Range is left open to avoid importing
+        bibliographic vocabularies here."""@en ;
+    rdfs:domain obs:ReportedObservation .

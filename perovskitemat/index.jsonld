@@ -1,0 +1,1693 @@
+[
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#MixedHalidePerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite containing two or more halide X-site components."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Mixed-halide perovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b24"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b24",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#intersectionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+          },
+          {
+            "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b25"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b25",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#minQualifiedCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "2"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onClass": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#HalideComponent"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#hasXSiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#BetaPhase",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A lower-symmetry perovskite phase, typically tetragonal, reached from the alpha phase on cooling."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "beta phase"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "β-phase"
+      },
+      {
+        "@language": "en",
+        "@value": "β phase"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A material with the ABX3 perovskite structure -- corner-sharing BX6\n        octahedra with A cations in the cavities -- or a lower-dimensional\n        framework derived from it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Perovskite"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#OrganicASiteComponent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Organic component that occupies the A-site in a perovskite."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Organic A-site component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#ASiteComponent"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#InorganicASiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#FA",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#OrganicASiteComponent"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The formamidinium cation, CH(NH2)2+, as an organic A-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "formamidinium"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "formamidinium cation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "FA"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#TwoDimensionalPerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite whose octahedra form layers separated by large organic cations, as in Ruddlesden-Popper phases. Framework dimensionality, independent of particle morphology."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Two-dimensional perovskite"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#FAPbI3",
+    "@type": [
+      "https://growgraph.dev/ontologies/perovskitemat#HybridOrganicInorganicPerovskite",
+      "https://growgraph.dev/ontologies/perovskitemat#FormamidiniumPerovskite",
+      "https://growgraph.dev/ontologies/perovskitemat#LeadHalidePerovskite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Formamidinium lead iodide, a hybrid organic-inorganic lead halide perovskite."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "FAPbI3"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "formamidinium lead iodide"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "FAPbI3"
+      }
+    ],
+    "https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#FA"
+      }
+    ],
+    "https://growgraph.dev/ontologies/perovskitemat#hasBSiteComponent": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Pb"
+      }
+    ],
+    "https://growgraph.dev/ontologies/perovskitemat#hasXSiteComponent": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#I"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#Br",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#HalideComponent"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The bromide anion as an X-site halide component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "bromide"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "bromine"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "Br"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@value": "growgraph.dev"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite-specific ontology: composition sites, halide\n        perovskites, named compounds."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "perovskitemat"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#imports": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci"
+      },
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      },
+      {
+        "@id": "https://www.w3.org/ns/sosa/sosa.ttl"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionIRI": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat/2.0.0"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "2.0.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#HybridOrganicInorganicPerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite containing an organic A-site component together with inorganic framework components."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Hybrid organic-inorganic perovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b9"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b9",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#intersectionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+          },
+          {
+            "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b10",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#someValuesFrom": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#OrganicASiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#MethylammoniumPerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite with methylammonium as an A-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Methylammonium perovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b32"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b32",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#intersectionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+          },
+          {
+            "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b33"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b33",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#hasValue": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#MA"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b40",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AllDisjointClasses"
+    ],
+    "http://www.w3.org/2002/07/owl#members": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#ThreeDimensionalPerovskite"
+          },
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#TwoDimensionalPerovskite"
+          },
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#OneDimensionalPerovskite"
+          },
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#ZeroDimensionalPerovskite"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#LeadFreePerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite that does not use lead as a B-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Lead-free perovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b19"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b19",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#intersectionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+          },
+          {
+            "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b20",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#complementOf": [
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b21"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b21",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#hasValue": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Pb"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#hasBSiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#MA",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#OrganicASiteComponent"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The methylammonium cation, CH3NH3+, as an organic A-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "methylammonium"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "methylammonium cation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "MA"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#BSiteComponent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Material component occupying the B-site in a perovskite-related composition model."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "B-site component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#GammaPhase",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A lower-symmetry perovskite phase, typically orthorhombic, reached from the beta phase on cooling."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "gamma phase"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "γ-phase"
+      },
+      {
+        "@language": "en",
+        "@value": "γ phase"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#Sn",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#BSiteComponent"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Divalent tin as a B-site component, the usual replacement for lead."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "tin"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "tin(II)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "Sn"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#hasSiteOccupancy",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a perovskite material to a reified site-occupancy assignment."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has site occupancy"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#SiteOccupancy"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#FormamidiniumPerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite with formamidinium as an A-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Formamidinium perovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b36"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b36",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#intersectionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+          },
+          {
+            "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b37"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b37",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#hasValue": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#FA"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#occupancyFraction",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The fraction of a site occupied by its component, a dimensionless\n        value in [0, 1]."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#SiteOccupancy"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "occupancy fraction"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Express the fraction with qqval:QualifiedQuantityValue, qualified\n        qqval:Exact or qqval:Approximate as the source states. Ranges and\n        approximations are carried by that value, not by this property."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#InorganicASiteComponent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Inorganic component that occupies the A-site in a perovskite."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Inorganic A-site component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#ASiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#AlphaPhase",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The high-temperature phase of a perovskite compound, typically cubic; for FAPbI3 and CsPbI3 the black, photoactive phase."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "alpha phase"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "α-phase"
+      },
+      {
+        "@language": "en",
+        "@value": "α phase"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#LeadHalidePerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite with Pb at the B-site and a halide at the X-site."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Lead halide perovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#LeadFreePerovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b13"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b13",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#intersectionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+          },
+          {
+            "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b14"
+          },
+          {
+            "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b15"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b14",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#hasValue": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Pb"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#hasBSiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b15",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#hasXSiteComponent"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#someValuesFrom": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#HalideComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#CsPbBr3",
+    "@type": [
+      "https://growgraph.dev/ontologies/perovskitemat#AllInorganicPerovskite",
+      "https://growgraph.dev/ontologies/perovskitemat#CesiumPerovskite",
+      "https://growgraph.dev/ontologies/perovskitemat#LeadHalidePerovskite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Caesium lead bromide, an all-inorganic lead halide perovskite."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "CsPbBr3"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "cesium lead bromide"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "CsPbBr3"
+      }
+    ],
+    "https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Cs"
+      }
+    ],
+    "https://growgraph.dev/ontologies/perovskitemat#hasBSiteComponent": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Pb"
+      }
+    ],
+    "https://growgraph.dev/ontologies/perovskitemat#hasXSiteComponent": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Br"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#SiteOccupancy",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Reified assignment of a fractional occupancy to a perovskite site\n        component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Site occupancy"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "site substitution"
+      },
+      {
+        "@language": "en",
+        "@value": "stoichiometric occupancy"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Use for mixed-halide compositions, partial A/B/X-site substitution,\n        and other stoichiometry series where the fraction is reported as an\n        exact value, a range, or an approximate quantity."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#I",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#HalideComponent"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The iodide anion as an X-site halide component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "iodide"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "iodine"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#hasPhase",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a perovskite material to a perovskite phase."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has phase"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#PerovskiteSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A concrete sample describing a perovskite material."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Perovskite sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      },
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b1"
+      },
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b2"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#describesMaterial"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#someValuesFrom": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b2",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#allValuesFrom": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#describesMaterial"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#HalideComponent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Halide component occupying the X-site in a halide perovskite."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Halide component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#XSiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#hasXSiteComponent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a perovskite material to an X-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has X-site component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#XSiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#ThreeDimensionalPerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite whose corner-sharing BX6 octahedra extend in three dimensions. Framework dimensionality, independent of particle morphology."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Three-dimensional perovskite"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#hasBSiteComponent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a perovskite material to a B-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has B-site component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#BSiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#occupancyComponent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a site occupancy to the occupied site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#SiteOccupancy"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "occupancy component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#ZeroDimensionalPerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite-related material of isolated BX6 octahedra, as in Cs4PbBr6. Framework dimensionality, independent of particle morphology."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Zero-dimensional perovskite"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a perovskite material to an A-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has A-site component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#ASiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#ASiteComponent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Material component occupying the A-site in a perovskite-related composition model."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "A-site component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#Cs",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#InorganicASiteComponent"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The caesium cation as an inorganic A-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "caesium"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "cesium"
+      },
+      {
+        "@language": "en",
+        "@value": "caesium cation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "Cs"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#AllInorganicPerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite whose A-site is occupied exclusively by an inorganic component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "All-inorganic perovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#HybridOrganicInorganicPerovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b3"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Defined by an all-values restriction, so under the open-world\n        assumption a reasoner never infers membership from component\n        assertions: state it. A mixed organic/inorganic A-site is hybrid."
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b3",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#intersectionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+          },
+          {
+            "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b4"
+          },
+          {
+            "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b4",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#someValuesFrom": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#InorganicASiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b5",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#allValuesFrom": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#InorganicASiteComponent"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#Cl",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#HalideComponent"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The chloride anion as an X-site halide component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "chloride"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "chlorine"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "Cl"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A crystallographic phase of a perovskite-forming compound, named by\n        a Greek letter. Which structure a letter denotes depends on the\n        compound, so a phase is read together with its material."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Perovskite phase"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#Pb",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#BSiteComponent"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Divalent lead as a B-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "lead"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "lead(II)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "Pb"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#DeltaPhase",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A non-perovskite polymorph of a perovskite-forming compound, such as yellow hexagonal FAPbI3 or orthorhombic CsPbI3; it is not photoactive."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "delta phase"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "δ-phase"
+      },
+      {
+        "@language": "en",
+        "@value": "δ phase"
+      },
+      {
+        "@language": "en",
+        "@value": "yellow phase"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#MAPbCl3",
+    "@type": [
+      "https://growgraph.dev/ontologies/perovskitemat#HybridOrganicInorganicPerovskite",
+      "https://growgraph.dev/ontologies/perovskitemat#MethylammoniumPerovskite",
+      "https://growgraph.dev/ontologies/perovskitemat#LeadHalidePerovskite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Methylammonium lead chloride, a hybrid organic-inorganic lead halide perovskite."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "MAPbCl3"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "methylammonium lead chloride"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "MAPbCl3"
+      }
+    ],
+    "https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#MA"
+      }
+    ],
+    "https://growgraph.dev/ontologies/perovskitemat#hasBSiteComponent": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Pb"
+      }
+    ],
+    "https://growgraph.dev/ontologies/perovskitemat#hasXSiteComponent": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Cl"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#OneDimensionalPerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite whose octahedra form chains. Framework dimensionality, independent of particle morphology."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "One-dimensional perovskite"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#CesiumPerovskite",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Perovskite with Cs as an A-site component."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Cesium perovskite"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#equivalentClass": [
+      {
+        "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b28"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b28",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2002/07/owl#intersectionOf": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#Perovskite"
+          },
+          {
+            "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b29"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b29",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#hasValue": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#Cs"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/perovskitemat#XSiteComponent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Material component occupying the X-site in a perovskite-related composition model."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "X-site component"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "_:n15cb8bde5a564c4098ef5b25d7312419b45",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#AllDifferent"
+    ],
+    "http://www.w3.org/2002/07/owl#distinctMembers": [
+      {
+        "@list": [
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#Br"
+          },
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#I"
+          },
+          {
+            "@id": "https://growgraph.dev/ontologies/perovskitemat#Cl"
+          }
+        ]
+      }
+    ]
+  }
+]

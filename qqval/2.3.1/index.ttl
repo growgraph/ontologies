@@ -1,0 +1,484 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix qqval:   <https://growgraph.dev/ontologies/qqval#> .
+@prefix qudt:    <http://qudt.org/schema/qudt/> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix om:      <http://www.ontology-of-units-of-measure.org/resource/om-2/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+# Ontology header
+#################################################################
+
+<https://growgraph.dev/ontologies/qqval> a owl:Ontology ;
+    rdfs:label "qqval"@en ;
+    dcterms:creator "growgraph.dev" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment
+        """Reusable vocabulary for quantitative values whose numeric component
+        carries an epistemic qualifier (exact or approximate) and may be a
+        scalar, a range, a one-sided bound, or a value with explicit
+        uncertainty."""@en ;
+    skos:scopeNote
+        """Numeric form (scalar / range / at-least / at-most) and uncertainty
+        presence are inferred from which properties are populated -- see
+        QualifiedQuantityValue.
+
+        Extraction convention: "not extracted from source" is expressed by
+        omitting the result triple entirely, never by asserting a placeholder
+        QualifiedQuantityValue.
+
+        Extension contract: qqval:EpistemicQualifier is closed (Exact,
+        Approximate only). qqval:DistributionAssumption is open.
+        qqval:QualifiedQuantityValue and qqval:QuantityRange are the extension
+        points for domain-typed quantity values."""@en ;
+    owl:versionIRI <https://growgraph.dev/ontologies/qqval/2.3.1> ;
+    owl:imports
+        <http://qudt.org/3.1.4/schema/facade/qudt> ,
+        <http://qudt.org/3.1.4/vocab/unit> ;
+    owl:versionInfo "2.3.1" ;
+    rdfs:seeAlso
+        <http://www.ontology-of-units-of-measure.org/resource/om-2/> .
+
+
+#################################################################
+# EpistemicQualifier — class and named individuals
+#################################################################
+
+qqval:EpistemicQualifier a owl:Class ;
+    rdfs:label "Epistemic qualifier"@en ;
+    rdfs:comment
+        """Encodes whether a reported numeric value is exact or approximate.
+        A closed vocabulary of two individuals: Exact and Approximate."""@en ;
+    skos:scopeNote
+        """Numeric form and uncertainty are not part of this vocabulary -- they
+        follow from which properties are populated on the
+        QualifiedQuantityValue. No individual here means "not reported" or
+        "unknown"; that is expressed by omitting the result triple."""@en ;
+    skos:altLabel
+        "measurement qualifier"@en ,
+        "numeric qualifier"@en ,
+        "value qualifier"@en ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:Exact a owl:NamedIndividual , qqval:EpistemicQualifier ;
+    rdfs:label "exact"@en ;
+    rdfs:comment
+        """The reported value is considered exact or nominal within the
+        precision of the source. No approximation marker is applied."""@en ;
+    skos:altLabel
+        "nominal"@en , "precise"@en , "exact value"@en ,
+        "nominal value"@en , "definite"@en ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:Approximate a owl:NamedIndividual , qqval:EpistemicQualifier ;
+    rdfs:label "approximate"@en ;
+    rdfs:comment
+        """The reported value is a central estimate, not exact.
+        Expressed in source text as ∼, ~, ≈, ca., about or roughly."""@en ;
+    skos:altLabel
+        "∼"@en , "~"@en , "≈"@en ,
+        "ca."@en , "about"@en , "roughly"@en ,
+        "approximately"@en , "around"@en , "near"@en ,
+        "approximate value"@en , "order of magnitude"@en ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers (
+        qqval:Exact
+        qqval:Approximate
+    ) .
+
+
+#################################################################
+# DistributionAssumption — class and named individuals
+#
+# Open vocabulary: consumers may add further distributions as siblings.
+#################################################################
+
+qqval:DistributionAssumption a owl:Class ;
+    rdfs:label "Distribution assumption"@en ;
+    rdfs:comment
+        """An assumption about the statistical distribution underlying a
+        reported uncertainty."""@en ;
+    skos:scopeNote
+        """Linking a value via qqval:distributionAssumption is optional;
+        absence means the distribution is not stated, not that it is
+        Gaussian."""@en ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:Gaussian a owl:NamedIndividual, qqval:DistributionAssumption ;
+    rdfs:label "Gaussian"@en ;
+    rdfs:comment
+        """The reported uncertainty assumes a normal distribution, so a ± value
+        is read as one standard deviation unless a confidence level says
+        otherwise."""@en ;
+    skos:altLabel "normal distribution"@en , "1-sigma Gaussian"@en ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:Unspecified a owl:NamedIndividual, qqval:DistributionAssumption ;
+    rdfs:label "unspecified"@en ;
+    rdfs:comment
+        """The distribution underlying a reported uncertainty is not stated by
+        the source and could not be determined."""@en ;
+    skos:scopeNote
+        """Prefer omitting qqval:distributionAssumption entirely over asserting
+        this individual, unless a pipeline needs an explicit marker that the
+        question was considered and left unresolved."""@en ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+
+#################################################################
+# QualifiedQuantityValue — class
+#
+# Pattern: compact flat representation of a qualified scalar or
+# range, all values sharing one unit attached to this node.
+#################################################################
+
+qqval:QualifiedQuantityValue a owl:Class ;
+    rdfs:label "Qualified quantity value"@en ;
+    rdfs:comment
+        """A qudt:QuantityValue carrying an epistemic qualifier (exact or
+        approximate), holding a scalar, a range, a one-sided bound, or a value
+        with explicit uncertainty as plain decimals under one shared
+        unit."""@en ;
+    skos:scopeNote
+        """Numeric components are xsd:decimal literals sharing the unit
+        declared via qudt:unit on this node: qudt:numericValue (central),
+        qqval:numericLowerBound, qqval:numericUpperBound,
+        qqval:numericUncertainty (absolute), qqval:numericRelativeUncertainty
+        (percent).
+
+        Numeric form follows from which properties are populated:
+          scalar          -> qudt:numericValue only
+          range           -> numericLowerBound + numericUpperBound
+          at-least        -> numericLowerBound only
+          at-most         -> numericUpperBound only
+          with uncertainty-> qudt:numericValue + numericUncertainty
+                             or numericRelativeUncertainty
+
+        Bound inclusivity defaults to inclusive; set qqval:lowerBoundInclusive
+        or qqval:upperBoundInclusive to false for strict bounds.
+
+        Prefer this over qqval:QuantityRange unless bounds carry independent
+        units or provenance. Uncertainty implies no distribution unless
+        qqval:distributionAssumption states one; use qqval:confidenceLevel when
+        the source states a confidence level."""@en ;
+    rdfs:subClassOf qudt:QuantityValue ;
+    skos:altLabel
+        "bounded quantity value"@en ,
+        "measured quantity with uncertainty"@en ,
+        "qualified measurement"@en ,
+        "value with error bar"@en ,
+        "value with qualifier"@en ;
+    rdfs:seeAlso
+        om:Measure ,
+        qudt:QuantityValue ,
+        qqval:QuantityRange ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> ;
+    # Exactly one epistemic qualifier
+    rdfs:subClassOf
+        [ a owl:Restriction ;
+            owl:onProperty qqval:epistemicQualifier ;
+            owl:cardinality "1"^^xsd:nonNegativeInteger
+        ] ;
+    # A unit is required
+    rdfs:subClassOf
+        [ a owl:Restriction ;
+            owl:onProperty qudt:unit ;
+            owl:minCardinality "1"^^xsd:nonNegativeInteger
+        ] ;
+    # At most one lower bound
+    rdfs:subClassOf
+        [ a owl:Restriction ;
+            owl:onProperty qqval:numericLowerBound ;
+            owl:maxCardinality "1"^^xsd:nonNegativeInteger
+        ] ;
+    # At most one upper bound
+    rdfs:subClassOf
+        [ a owl:Restriction ;
+            owl:onProperty qqval:numericUpperBound ;
+            owl:maxCardinality "1"^^xsd:nonNegativeInteger
+        ] ;
+    # At most one absolute uncertainty
+    rdfs:subClassOf
+        [ a owl:Restriction ;
+            owl:onProperty qqval:numericUncertainty ;
+            owl:maxCardinality "1"^^xsd:nonNegativeInteger
+        ] ;
+    # At most one relative uncertainty
+    rdfs:subClassOf
+        [ a owl:Restriction ;
+            owl:onProperty qqval:numericRelativeUncertainty ;
+            owl:maxCardinality "1"^^xsd:nonNegativeInteger
+        ] .
+
+
+#################################################################
+# QuantityRange — class
+#
+# Pattern: bounds represented as independent qudt:QuantityValue
+# object nodes (may carry their own units and provenance).
+#################################################################
+
+qqval:QuantityRange a owl:Class ;
+    rdfs:label "Quantity range"@en ;
+    rdfs:comment
+        """A quantitative interval whose lower and upper bounds are independent
+        qudt:QuantityValue nodes, each able to carry its own unit and
+        provenance."""@en ;
+    skos:scopeNote
+        """At least one bound must be present. Use qqval:QualifiedQuantityValue
+        instead for compact, unit-homogeneous ranges, where bounds are plain
+        decimals on a single node."""@en ;
+    rdfs:seeAlso qqval:QualifiedQuantityValue ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> ;
+    # At most one lower bound node
+    rdfs:subClassOf
+        [ a owl:Restriction ;
+            owl:onProperty qqval:hasLowerBound ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass qudt:QuantityValue
+        ] ;
+    # At most one upper bound node
+    rdfs:subClassOf
+        [ a owl:Restriction ;
+            owl:onProperty qqval:hasUpperBound ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass qudt:QuantityValue
+        ] ;
+    # At least one bound must be present (lower OR upper)
+    rdfs:subClassOf
+        [ a owl:Class ;
+            owl:unionOf (
+                [ a owl:Restriction ;
+                    owl:onProperty qqval:hasLowerBound ;
+                    owl:someValuesFrom qudt:QuantityValue ]
+                [ a owl:Restriction ;
+                    owl:onProperty qqval:hasUpperBound ;
+                    owl:someValuesFrom qudt:QuantityValue ]
+            )
+        ] .
+
+
+#################################################################
+# Object properties
+#################################################################
+
+qqval:epistemicQualifier a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "has epistemic qualifier"@en ;
+    rdfs:comment
+        """Links a QualifiedQuantityValue to exactly one EpistemicQualifier
+        (Exact or Approximate). Declared owl:FunctionalProperty."""@en ;
+    rdfs:domain qqval:QualifiedQuantityValue ;
+    rdfs:range  qqval:EpistemicQualifier ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:hasLowerBound a owl:ObjectProperty ;
+    rdfs:label "has lower bound"@en ;
+    rdfs:comment
+        """Links a QuantityRange to a qudt:QuantityValue representing the
+        lower bound. Prefer qqval:numericLowerBound on
+        QualifiedQuantityValue when all bounds share one unit."""@en ;
+    rdfs:domain qqval:QuantityRange ;
+    rdfs:range  qudt:QuantityValue ;
+    rdfs:seeAlso qqval:numericLowerBound ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:hasUpperBound a owl:ObjectProperty ;
+    rdfs:label "has upper bound"@en ;
+    rdfs:comment
+        """Links a QuantityRange to a qudt:QuantityValue representing the
+        upper bound. Prefer qqval:numericUpperBound on
+        QualifiedQuantityValue when all bounds share one unit."""@en ;
+    rdfs:domain qqval:QuantityRange ;
+    rdfs:range  qudt:QuantityValue ;
+    rdfs:seeAlso qqval:numericUpperBound ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:distributionAssumption a owl:ObjectProperty ;
+    rdfs:label "has distribution assumption"@en ;
+    rdfs:comment
+        """Links a QualifiedQuantityValue to the distribution assumption behind
+        its reported uncertainty, such as qqval:Gaussian."""@en ;
+    skos:scopeNote
+        """Optional. Absence means the distribution is unstated and must never
+        be read as an implicit Gaussian assumption."""@en ;
+    rdfs:domain qqval:QualifiedQuantityValue ;
+    rdfs:range  qqval:DistributionAssumption ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+
+#################################################################
+# Datatype properties
+#################################################################
+
+qqval:numericLowerBound a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "numeric lower bound"@en ;
+    rdfs:comment
+        """The lower bound of a range or at-least measurement, a plain decimal
+        sharing the unit of the parent QualifiedQuantityValue."""@en ;
+    skos:scopeNote
+        """Pair with qqval:numericUpperBound for an X-Y range, or use alone for
+        a lower-bound-only value. Inclusivity defaults to inclusive; see
+        qqval:lowerBoundInclusive. Declared owl:FunctionalProperty."""@en ;
+    skos:altLabel
+        "lower bound"@en ,
+        "minimum value"@en ,
+        "range minimum"@en ,
+        "lower limit"@en ,
+        "from value"@en ,
+        "range start"@en ;
+    rdfs:domain qqval:QualifiedQuantityValue ;
+    rdfs:range  xsd:decimal ;
+    rdfs:seeAlso qqval:hasLowerBound ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:numericUpperBound a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "numeric upper bound"@en ;
+    rdfs:comment
+        """The upper bound of a range or at-most measurement, a plain decimal
+        sharing the unit of the parent QualifiedQuantityValue."""@en ;
+    skos:scopeNote
+        """Pair with qqval:numericLowerBound for an X-Y range, or use alone for
+        an upper-bound-only value. Inclusivity defaults to inclusive; see
+        qqval:upperBoundInclusive. Declared owl:FunctionalProperty."""@en ;
+    skos:altLabel
+        "upper bound"@en ,
+        "maximum value"@en ,
+        "range maximum"@en ,
+        "upper limit"@en ,
+        "to value"@en ,
+        "range end"@en ;
+    rdfs:domain qqval:QualifiedQuantityValue ;
+    rdfs:range  xsd:decimal ;
+    rdfs:seeAlso qqval:hasUpperBound ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:lowerBoundInclusive a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "lower bound inclusive"@en ;
+    rdfs:comment
+        """Whether qqval:numericLowerBound is inclusive (≥) or exclusive (>).
+        Defaults to true (inclusive) when absent. Declared
+        owl:FunctionalProperty."""@en ;
+    rdfs:domain qqval:QualifiedQuantityValue ;
+    rdfs:range  xsd:boolean ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:upperBoundInclusive a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "upper bound inclusive"@en ;
+    rdfs:comment
+        """Whether qqval:numericUpperBound is inclusive (≤) or exclusive (<).
+        Defaults to true (inclusive) when absent. Declared
+        owl:FunctionalProperty."""@en ;
+    rdfs:domain qqval:QualifiedQuantityValue ;
+    rdfs:range  xsd:boolean ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:numericUncertainty a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "numeric uncertainty"@en ;
+    rdfs:comment
+        """The absolute symmetric uncertainty (± value) of a measurement, a
+        plain decimal sharing the unit of the parent
+        QualifiedQuantityValue."""@en ;
+    skos:scopeNote
+        """Corresponds to the ± notation: "8.5 ± 0.5 nm" gives
+        qudt:numericValue 8.5 and numericUncertainty 0.5. Use
+        qqval:numericRelativeUncertainty for percentage uncertainty. Which
+        statistic the ± value is (standard deviation, standard error, interval
+        half-width) is stated by qqval:distributionAssumption and
+        qqval:confidenceLevel, not by this property. Declared
+        owl:FunctionalProperty."""@en ;
+    skos:altLabel
+        "absolute uncertainty"@en ,
+        "± value"@en ,
+        "plus or minus"@en ,
+        "standard deviation"@en ,
+        "error bar"@en ,
+        "measurement error"@en ,
+        "experimental uncertainty"@en ,
+        "standard error"@en ,
+        "confidence interval half-width"@en ;
+    rdfs:domain qqval:QualifiedQuantityValue ;
+    rdfs:range  xsd:decimal ;
+    rdfs:seeAlso om:hasUncertainty ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:numericRelativeUncertainty a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "numeric relative uncertainty"@en ;
+    rdfs:comment
+        """The relative (percentage) uncertainty of a measurement, a plain
+        decimal in percent -- 5.0 means 5 %."""@en ;
+    skos:scopeNote
+        """Use when the source reports uncertainty as a fraction of the nominal
+        value: "8.5 nm ± 6 %" gives numericRelativeUncertainty 6.0. Exactly one
+        of numericUncertainty or numericRelativeUncertainty should be present
+        when uncertainty is asserted. Declared owl:FunctionalProperty."""@en ;
+    skos:altLabel
+        "relative uncertainty"@en ,
+        "percentage uncertainty"@en ,
+        "percent error"@en ,
+        "relative error"@en ,
+        "coefficient of variation"@en ,
+        "RSD"@en ,
+        "relative standard deviation"@en ;
+    rdfs:domain qqval:QualifiedQuantityValue ;
+    rdfs:range  xsd:decimal ;
+    rdfs:seeAlso qqval:numericUncertainty ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+qqval:confidenceLevel a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:label "confidence level"@en ;
+    rdfs:comment
+        """The confidence level in percent that the source explicitly attaches
+        to a reported uncertainty -- 68.0 for 1-sigma, 95.0 for
+        2-sigma."""@en ;
+    skos:scopeNote
+        """Optional and independent of qqval:distributionAssumption. Absence
+        must not be read as any particular confidence level. Declared
+        owl:FunctionalProperty."""@en ;
+    skos:altLabel
+        "coverage probability"@en ,
+        "sigma level"@en ;
+    rdfs:domain qqval:QualifiedQuantityValue ;
+    rdfs:range  xsd:decimal ;
+    rdfs:seeAlso qqval:distributionAssumption ;
+    rdfs:isDefinedBy <https://growgraph.dev/ontologies/qqval> .
+
+#################################################################
+# External term declarations (QUDT)
+#
+# qqval builds on QUDT: QualifiedQuantityValue subclasses
+# qudt:QuantityValue, restrictions reference qudt:unit, and the
+# documented scalar encoding is qudt:numericValue. Declaring the
+# borrowed terms here — subject-position, not merely referenced —
+# makes them first-class catalog terms: term validators know they
+# exist, and the rdfs:range on qudt:numericValue grounds literal
+# retyping. Definitions are qudt's; these declarations only mirror
+# them (see rdfs:isDefinedBy).
+#################################################################
+
+qudt:QuantityValue a owl:Class ;
+    rdfs:label "quantity value"@en ;
+    rdfs:comment
+        "A numeric value paired with a unit of measure (QUDT)."@en ;
+    rdfs:isDefinedBy <http://qudt.org/schema/qudt/> .
+
+qudt:numericValue a owl:DatatypeProperty ;
+    rdfs:label "numeric value"@en ;
+    rdfs:comment
+        """The canonical scalar carrier on a quantity value (QUDT). qqval's
+        exact-scalar encoding is qudt:numericValue plus qqval:epistemicQualifier
+        qqval:Exact; never encode a scalar as an equal lower/upper bound
+        pair."""@en ;
+    rdfs:domain qudt:QuantityValue ;
+    rdfs:range  xsd:decimal ;
+    rdfs:isDefinedBy <http://qudt.org/schema/qudt/> .
+
+qudt:unit a owl:ObjectProperty ;
+    rdfs:label "unit"@en ;
+    rdfs:comment
+        "Links a quantity value to its unit of measure individual (QUDT)."@en ;
+    rdfs:domain qudt:QuantityValue ;
+    rdfs:isDefinedBy <http://qudt.org/schema/qudt/> .

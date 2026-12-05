@@ -1,0 +1,460 @@
+@prefix dcterms:  <http://purl.org/dc/terms/> .
+@prefix matsci:   <https://growgraph.dev/ontologies/matsci#> .
+@prefix owl:      <http://www.w3.org/2002/07/owl#> .
+@prefix perovmat: <https://growgraph.dev/ontologies/perovskitemat#> .
+@prefix qqval:    <https://growgraph.dev/ontologies/qqval#> .
+@prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:     <http://www.w3.org/2004/02/skos/core#> .
+@prefix sosa:     <http://www.w3.org/ns/sosa/> .
+@prefix xsd:      <http://www.w3.org/2001/XMLSchema#> .
+
+<https://growgraph.dev/ontologies/perovskitemat> a owl:Ontology ;
+    rdfs:label "perovskitemat"@en ;
+    dcterms:creator "growgraph.dev" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment
+        """Perovskite-specific ontology: composition sites, halide
+        perovskites, named compounds."""@en ;
+    owl:versionIRI <https://growgraph.dev/ontologies/perovskitemat/2.0.0> ;
+    owl:imports
+        <https://growgraph.dev/ontologies/matsci> ,
+        <https://growgraph.dev/ontologies/qqval> ,
+        <https://www.w3.org/ns/sosa/sosa.ttl> ;
+    owl:versionInfo "2.0.0" .
+
+#################################################################
+# Perovskite core
+#################################################################
+
+perovmat:Perovskite a owl:Class ;
+    rdfs:label "Perovskite"@en ;
+    rdfs:comment
+        """A material with the ABX3 perovskite structure -- corner-sharing BX6
+        octahedra with A cations in the cavities -- or a lower-dimensional
+        framework derived from it."""@en ;
+    rdfs:subClassOf matsci:Material .
+
+
+perovmat:PerovskiteSample a owl:Class ;
+    rdfs:label "Perovskite sample"@en ;
+    rdfs:comment "A concrete sample describing a perovskite material."@en ;
+    rdfs:subClassOf sosa:Sample ,
+        [ a owl:Restriction ;
+            owl:onProperty matsci:describesMaterial ;
+            owl:someValuesFrom perovmat:Perovskite
+        ] ,
+        [ a owl:Restriction ;
+            owl:onProperty matsci:describesMaterial ;
+            owl:allValuesFrom perovmat:Perovskite
+        ] .
+
+#################################################################
+# Perovskite component classes
+#################################################################
+
+perovmat:ASiteComponent a owl:Class ;
+    rdfs:label "A-site component"@en ;
+    rdfs:comment "Material component occupying the A-site in a perovskite-related composition model."@en ;
+    rdfs:subClassOf matsci:Material .
+
+perovmat:BSiteComponent a owl:Class ;
+    rdfs:label "B-site component"@en ;
+    rdfs:comment "Material component occupying the B-site in a perovskite-related composition model."@en ;
+    rdfs:subClassOf matsci:Material .
+
+perovmat:XSiteComponent a owl:Class ;
+    rdfs:label "X-site component"@en ;
+    rdfs:comment "Material component occupying the X-site in a perovskite-related composition model."@en ;
+    rdfs:subClassOf matsci:Material .
+
+perovmat:OrganicASiteComponent a owl:Class ;
+    rdfs:label "Organic A-site component"@en ;
+    rdfs:comment "Organic component that occupies the A-site in a perovskite."@en ;
+    rdfs:subClassOf perovmat:ASiteComponent .
+
+perovmat:InorganicASiteComponent a owl:Class ;
+    rdfs:label "Inorganic A-site component"@en ;
+    rdfs:comment "Inorganic component that occupies the A-site in a perovskite."@en ;
+    rdfs:subClassOf perovmat:ASiteComponent .
+
+perovmat:OrganicASiteComponent owl:disjointWith perovmat:InorganicASiteComponent .
+
+perovmat:HalideComponent a owl:Class ;
+    rdfs:label "Halide component"@en ;
+    rdfs:comment "Halide component occupying the X-site in a halide perovskite."@en ;
+    rdfs:subClassOf perovmat:XSiteComponent .
+
+perovmat:SiteOccupancy a owl:Class ;
+    rdfs:label "Site occupancy"@en ;
+    rdfs:comment
+        """Reified assignment of a fractional occupancy to a perovskite site
+        component."""@en ;
+    skos:altLabel "site substitution"@en, "stoichiometric occupancy"@en ;
+    skos:scopeNote
+        """Use for mixed-halide compositions, partial A/B/X-site substitution,
+        and other stoichiometry series where the fraction is reported as an
+        exact value, a range, or an approximate quantity."""@en .
+
+#################################################################
+# Perovskite object properties
+#################################################################
+
+perovmat:hasASiteComponent a owl:ObjectProperty ;
+    rdfs:label "has A-site component"@en ;
+    rdfs:comment "Links a perovskite material to an A-site component."@en ;
+    rdfs:domain perovmat:Perovskite ;
+    rdfs:range perovmat:ASiteComponent .
+
+perovmat:hasBSiteComponent a owl:ObjectProperty ;
+    rdfs:label "has B-site component"@en ;
+    rdfs:comment "Links a perovskite material to a B-site component."@en ;
+    rdfs:domain perovmat:Perovskite ;
+    rdfs:range perovmat:BSiteComponent .
+
+perovmat:hasXSiteComponent a owl:ObjectProperty ;
+    rdfs:label "has X-site component"@en ;
+    rdfs:comment "Links a perovskite material to an X-site component."@en ;
+    rdfs:domain perovmat:Perovskite ;
+    rdfs:range perovmat:XSiteComponent .
+
+perovmat:hasPhase a owl:ObjectProperty ;
+    rdfs:label "has phase"@en ;
+    rdfs:comment "Links a perovskite material to a perovskite phase."@en ;
+    rdfs:domain perovmat:Perovskite ;
+    rdfs:range perovmat:PerovskitePhase .
+
+perovmat:hasSiteOccupancy a owl:ObjectProperty ;
+    rdfs:label "has site occupancy"@en ;
+    rdfs:comment
+        "Links a perovskite material to a reified site-occupancy assignment."@en ;
+    rdfs:domain perovmat:Perovskite ;
+    rdfs:range perovmat:SiteOccupancy .
+
+perovmat:occupancyComponent a owl:ObjectProperty ;
+    rdfs:label "occupancy component"@en ;
+    rdfs:comment "Links a site occupancy to the occupied site component."@en ;
+    rdfs:domain perovmat:SiteOccupancy ;
+    rdfs:range matsci:Material .
+
+perovmat:occupancyFraction a owl:ObjectProperty ;
+    rdfs:label "occupancy fraction"@en ;
+    rdfs:comment
+        """The fraction of a site occupied by its component, a dimensionless
+        value in [0, 1]."""@en ;
+    skos:scopeNote
+        """Express the fraction with qqval:QualifiedQuantityValue, qualified
+        qqval:Exact or qqval:Approximate as the source states. Ranges and
+        approximations are carried by that value, not by this property."""@en ;
+    rdfs:domain perovmat:SiteOccupancy ;
+    rdfs:range qqval:QualifiedQuantityValue .
+
+#################################################################
+# Perovskite family classes
+# All carry formal owl:equivalentClass definitions.
+# The rdfs:subClassOf perovmat:Perovskite is not stated explicitly
+# where it is already entailed by the equivalentClass intersection.
+#################################################################
+
+perovmat:AllInorganicPerovskite a owl:Class ;
+    rdfs:label "All-inorganic perovskite"@en ;
+    rdfs:comment "Perovskite whose A-site is occupied exclusively by an inorganic component."@en ;
+    skos:scopeNote
+        """Defined by an all-values restriction, so under the open-world
+        assumption a reasoner never infers membership from component
+        assertions: state it. A mixed organic/inorganic A-site is hybrid."""@en ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            perovmat:Perovskite
+            [ a owl:Restriction ;
+                owl:onProperty perovmat:hasASiteComponent ;
+                owl:someValuesFrom perovmat:InorganicASiteComponent
+            ]
+            [ a owl:Restriction ;
+                owl:onProperty perovmat:hasASiteComponent ;
+                owl:allValuesFrom perovmat:InorganicASiteComponent
+            ]
+        )
+    ] .
+
+perovmat:HybridOrganicInorganicPerovskite a owl:Class ;
+    rdfs:label "Hybrid organic-inorganic perovskite"@en ;
+    rdfs:comment "Perovskite containing an organic A-site component together with inorganic framework components."@en ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            perovmat:Perovskite
+            [ a owl:Restriction ;
+                owl:onProperty perovmat:hasASiteComponent ;
+                owl:someValuesFrom perovmat:OrganicASiteComponent
+            ]
+        )
+    ] .
+
+perovmat:AllInorganicPerovskite owl:disjointWith perovmat:HybridOrganicInorganicPerovskite .
+
+perovmat:LeadHalidePerovskite a owl:Class ;
+    rdfs:label "Lead halide perovskite"@en ;
+    rdfs:comment "Perovskite with Pb at the B-site and a halide at the X-site."@en ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            perovmat:Perovskite
+            [ a owl:Restriction ;
+                owl:onProperty perovmat:hasBSiteComponent ;
+                owl:hasValue perovmat:Pb
+            ]
+            [ a owl:Restriction ;
+                owl:onProperty perovmat:hasXSiteComponent ;
+                owl:someValuesFrom perovmat:HalideComponent
+            ]
+        )
+    ] .
+
+# Defined as the complement of having Pb as a B-site component.
+# A reasoner will classify any perovskite with only non-Pb B-site
+# components as LeadFree and will detect any overlap with LeadHalide.
+perovmat:LeadFreePerovskite a owl:Class ;
+    rdfs:label "Lead-free perovskite"@en ;
+    rdfs:comment "Perovskite that does not use lead as a B-site component."@en ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            perovmat:Perovskite
+            [ a owl:Class ;
+                owl:complementOf [
+                    a owl:Restriction ;
+                    owl:onProperty perovmat:hasBSiteComponent ;
+                    owl:hasValue perovmat:Pb
+                ]
+            ]
+        )
+    ] .
+
+perovmat:LeadHalidePerovskite owl:disjointWith perovmat:LeadFreePerovskite .
+
+perovmat:MixedHalidePerovskite a owl:Class ;
+    rdfs:label "Mixed-halide perovskite"@en ;
+    rdfs:comment "Perovskite containing two or more halide X-site components."@en ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            perovmat:Perovskite
+            [ a owl:Restriction ;
+                owl:onProperty perovmat:hasXSiteComponent ;
+                owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+                owl:onClass perovmat:HalideComponent
+            ]
+        )
+    ] .
+
+perovmat:CesiumPerovskite a owl:Class ;
+    rdfs:label "Cesium perovskite"@en ;
+    rdfs:comment "Perovskite with Cs as an A-site component."@en ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            perovmat:Perovskite
+            [ a owl:Restriction ;
+                owl:onProperty perovmat:hasASiteComponent ;
+                owl:hasValue perovmat:Cs
+            ]
+        )
+    ] .
+
+perovmat:MethylammoniumPerovskite a owl:Class ;
+    rdfs:label "Methylammonium perovskite"@en ;
+    rdfs:comment "Perovskite with methylammonium as an A-site component."@en ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            perovmat:Perovskite
+            [ a owl:Restriction ;
+                owl:onProperty perovmat:hasASiteComponent ;
+                owl:hasValue perovmat:MA
+            ]
+        )
+    ] .
+
+perovmat:FormamidiniumPerovskite a owl:Class ;
+    rdfs:label "Formamidinium perovskite"@en ;
+    rdfs:comment "Perovskite with formamidinium as an A-site component."@en ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            perovmat:Perovskite
+            [ a owl:Restriction ;
+                owl:onProperty perovmat:hasASiteComponent ;
+                owl:hasValue perovmat:FA
+            ]
+        )
+    ] .
+
+#################################################################
+# Dimensional perovskite classes
+# Mutually disjoint: a perovskite cannot simultaneously belong to
+# two different dimensionality classes.
+#################################################################
+
+perovmat:ThreeDimensionalPerovskite a owl:Class ;
+    rdfs:label "Three-dimensional perovskite"@en ;
+    rdfs:comment "Perovskite whose corner-sharing BX6 octahedra extend in three dimensions. Framework dimensionality, independent of particle morphology."@en ;
+    rdfs:subClassOf perovmat:Perovskite .
+
+perovmat:TwoDimensionalPerovskite a owl:Class ;
+    rdfs:label "Two-dimensional perovskite"@en ;
+    rdfs:comment "Perovskite whose octahedra form layers separated by large organic cations, as in Ruddlesden-Popper phases. Framework dimensionality, independent of particle morphology."@en ;
+    rdfs:subClassOf perovmat:Perovskite .
+
+perovmat:OneDimensionalPerovskite a owl:Class ;
+    rdfs:label "One-dimensional perovskite"@en ;
+    rdfs:comment "Perovskite whose octahedra form chains. Framework dimensionality, independent of particle morphology."@en ;
+    rdfs:subClassOf perovmat:Perovskite .
+
+perovmat:ZeroDimensionalPerovskite a owl:Class ;
+    rdfs:label "Zero-dimensional perovskite"@en ;
+    rdfs:comment "Perovskite-related material of isolated BX6 octahedra, as in Cs4PbBr6. Framework dimensionality, independent of particle morphology."@en ;
+    rdfs:subClassOf perovmat:Perovskite .
+
+[] a owl:AllDisjointClasses ;
+    owl:members (
+        perovmat:ThreeDimensionalPerovskite
+        perovmat:TwoDimensionalPerovskite
+        perovmat:OneDimensionalPerovskite
+        perovmat:ZeroDimensionalPerovskite
+    ) .
+
+#################################################################
+# Perovskite phases
+#################################################################
+
+perovmat:PerovskitePhase a owl:Class ;
+    rdfs:label "Perovskite phase"@en ;
+    rdfs:comment
+        """A crystallographic phase of a perovskite-forming compound, named by
+        a Greek letter. Which structure a letter denotes depends on the
+        compound, so a phase is read together with its material."""@en .
+
+perovmat:AlphaPhase a owl:NamedIndividual, perovmat:PerovskitePhase ;
+    rdfs:label "alpha phase"@en ;
+    skos:altLabel "α-phase"@en, "α phase"@en ;
+    rdfs:comment
+        "The high-temperature phase of a perovskite compound, typically cubic; for FAPbI3 and CsPbI3 the black, photoactive phase."@en .
+
+perovmat:BetaPhase a owl:NamedIndividual, perovmat:PerovskitePhase ;
+    rdfs:label "beta phase"@en ;
+    skos:altLabel "β-phase"@en, "β phase"@en ;
+    rdfs:comment
+        "A lower-symmetry perovskite phase, typically tetragonal, reached from the alpha phase on cooling."@en .
+
+perovmat:GammaPhase a owl:NamedIndividual, perovmat:PerovskitePhase ;
+    rdfs:label "gamma phase"@en ;
+    skos:altLabel "γ-phase"@en, "γ phase"@en ;
+    rdfs:comment
+        "A lower-symmetry perovskite phase, typically orthorhombic, reached from the beta phase on cooling."@en .
+
+perovmat:DeltaPhase a owl:NamedIndividual, perovmat:PerovskitePhase ;
+    rdfs:label "delta phase"@en ;
+    skos:altLabel "δ-phase"@en, "δ phase"@en, "yellow phase"@en ;
+    rdfs:comment
+        "A non-perovskite polymorph of a perovskite-forming compound, such as yellow hexagonal FAPbI3 or orthorhombic CsPbI3; it is not photoactive."@en .
+
+#################################################################
+# Perovskite component individuals
+#################################################################
+
+perovmat:Cs a owl:NamedIndividual, perovmat:InorganicASiteComponent ;
+    rdfs:label "caesium"@en ;
+    skos:altLabel "cesium"@en, "caesium cation"@en ;
+    rdfs:comment "The caesium cation as an inorganic A-site component."@en ;
+    skos:notation "Cs" .
+
+perovmat:FA a owl:NamedIndividual, perovmat:OrganicASiteComponent ;
+    rdfs:label "formamidinium"@en ;
+    skos:altLabel "formamidinium cation"@en ;
+    rdfs:comment "The formamidinium cation, CH(NH2)2+, as an organic A-site component."@en ;
+    skos:notation "FA" .
+
+perovmat:MA a owl:NamedIndividual, perovmat:OrganicASiteComponent ;
+    rdfs:label "methylammonium"@en ;
+    skos:altLabel "methylammonium cation"@en ;
+    rdfs:comment "The methylammonium cation, CH3NH3+, as an organic A-site component."@en ;
+    skos:notation "MA" .
+
+perovmat:Pb a owl:NamedIndividual, perovmat:BSiteComponent ;
+    rdfs:label "lead"@en ;
+    skos:altLabel "lead(II)"@en ;
+    rdfs:comment "Divalent lead as a B-site component."@en ;
+    skos:notation "Pb" .
+
+perovmat:Sn a owl:NamedIndividual, perovmat:BSiteComponent ;
+    rdfs:label "tin"@en ;
+    skos:altLabel "tin(II)"@en ;
+    rdfs:comment "Divalent tin as a B-site component, the usual replacement for lead."@en ;
+    skos:notation "Sn" .
+
+perovmat:Br a owl:NamedIndividual, perovmat:HalideComponent ;
+    rdfs:label "bromide"@en ;
+    skos:altLabel "bromine"@en ;
+    rdfs:comment "The bromide anion as an X-site halide component."@en ;
+    skos:notation "Br" .
+
+perovmat:I a owl:NamedIndividual, perovmat:HalideComponent ;
+    rdfs:label "iodide"@en ;
+    skos:altLabel "iodine"@en ;
+    rdfs:comment "The iodide anion as an X-site halide component."@en .
+
+perovmat:Cl a owl:NamedIndividual, perovmat:HalideComponent ;
+    rdfs:label "chloride"@en ;
+    skos:altLabel "chlorine"@en ;
+    rdfs:comment "The chloride anion as an X-site halide component."@en ;
+    skos:notation "Cl" .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( perovmat:Br perovmat:I perovmat:Cl ) .
+
+#################################################################
+# Example material individuals
+# CsPbBr3, MAPbCl3, and FAPbI3 are typed with their applicable
+# family classes. A reasoner infers the existential families (hybrid,
+# lead halide, caesium, ...) from the component assertions; all-inorganic
+# is stated, since an all-values restriction is never inferred under the
+# open-world assumption.
+#################################################################
+
+perovmat:CsPbBr3 a
+        perovmat:AllInorganicPerovskite ,
+        perovmat:CesiumPerovskite ,
+        perovmat:LeadHalidePerovskite ;
+    rdfs:label "CsPbBr3"@en ;
+    skos:altLabel "cesium lead bromide"@en ;
+    skos:notation "CsPbBr3" ;
+    rdfs:comment "Caesium lead bromide, an all-inorganic lead halide perovskite."@en ;
+    perovmat:hasASiteComponent perovmat:Cs ;
+    perovmat:hasBSiteComponent perovmat:Pb ;
+    perovmat:hasXSiteComponent perovmat:Br .
+
+perovmat:MAPbCl3 a
+        perovmat:HybridOrganicInorganicPerovskite ,
+        perovmat:MethylammoniumPerovskite ,
+        perovmat:LeadHalidePerovskite ;
+    rdfs:label "MAPbCl3"@en ;
+    skos:altLabel "methylammonium lead chloride"@en ;
+    skos:notation "MAPbCl3" ;
+    rdfs:comment "Methylammonium lead chloride, a hybrid organic-inorganic lead halide perovskite."@en ;
+    perovmat:hasASiteComponent perovmat:MA ;
+    perovmat:hasBSiteComponent perovmat:Pb ;
+    perovmat:hasXSiteComponent perovmat:Cl .
+
+perovmat:FAPbI3 a
+        perovmat:HybridOrganicInorganicPerovskite ,
+        perovmat:FormamidiniumPerovskite ,
+        perovmat:LeadHalidePerovskite ;
+    rdfs:label "FAPbI3"@en ;
+    skos:altLabel "formamidinium lead iodide"@en ;
+    skos:notation "FAPbI3" ;
+    rdfs:comment "Formamidinium lead iodide, a hybrid organic-inorganic lead halide perovskite."@en ;
+    perovmat:hasASiteComponent perovmat:FA ;
+    perovmat:hasBSiteComponent perovmat:Pb ;
+    perovmat:hasXSiteComponent perovmat:I .
+

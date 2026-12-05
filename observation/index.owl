@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#hasInputEntity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has input entity</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a process to a concrete feature of interest (sosa:FeatureOfInterest)
+        used as input. Domain-specific ontologies may declare rdfs:subPropertyOf
+        descendants with a narrower range and/or a parallel property for the
+        abstract kind consumed.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/FeatureOfInterest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#hasQuantityResult">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has quantity result</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a quantitative observation to its numeric result, a
+        qudt:QuantityValue carrying a value and a unit.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#QuantitativeObservation"/>
+    <rdfs:range rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/sosa/hasResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/hasResult"/>
+    <owl:allValuesFrom rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#hasObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has observation</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a feature of interest to an observation about it.  Use sosa:hasFeatureOfInterest in the opposite direction.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/FeatureOfInterest"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Observation"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/sosa/isFeatureOfInterestOf"/>
+    <owl:inverseOf rdf:resource="http://www.w3.org/ns/sosa/hasFeatureOfInterest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#Process">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Process</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
+    <rdfs:comment xml:lang="en">A concrete process carried out in time (BFO process/occurrent).
+        Not disjoint with obs:Phenomenon: an individual may be both when
+        a phenomenon is itself process-like in BFO terms.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#hasOutputEntity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has output entity</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a process to the concrete feature of interest (sosa:FeatureOfInterest)
+        it produced. Domain-specific ontologies may declare rdfs:subPropertyOf
+        descendants with a narrower range and/or a parallel property for the
+        abstract kind targeted.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/FeatureOfInterest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#InstrumentSettingFactor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Instrument setting factor</rdfs:label>
+    <rdfs:comment xml:lang="en">A configurable parameter of the equipment used in a process or
+        observation, as opposed to an ambient condition of the sample or
+        environment. Open vocabulary: domain ontologies mint individuals.</rdfs:comment>
+    <skos:example xml:lang="en">excitation wavelength</skos:example>
+    <skos:example xml:lang="en">repetition rate</skos:example>
+    <skos:example xml:lang="en">numerical aperture</skos:example>
+    <skos:example xml:lang="en">spectral resolution</skos:example>
+    <skos:example xml:lang="en">accelerating voltage</skos:example>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#ConditionFactor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#humidity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#ConditionFactor"/>
+    <rdfs:label xml:lang="en">humidity</rdfs:label>
+    <rdfs:comment xml:lang="en">The water-vapour content of the surrounding gas, usually stated as relative humidity in percent.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#Condition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Condition</rdfs:label>
+    <rdfs:comment xml:lang="en">Reified condition linking a condition factor to a value.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b5"/>
+    <rdfs:subClassOf rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#time">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"/>
+    <rdfs:label xml:lang="en">temporal instrument setting</rdfs:label>
+    <skos:altLabel xml:lang="en">time setting</skos:altLabel>
+    <rdfs:comment xml:lang="en">A temporal setting of an instrument, such as pulse width or temporal resolution; the broader factor for every temporal instrument setting.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Reached via obs:InstrumentConfiguration and obs:hasSetting. A
+        duration, elapsed time, delay or age is never a condition.
+        obs:NoTemporalProcessConditionConstraint rejects a condition on
+        obs:hasProcessCondition or obs:hasObservationCondition whose factor is
+        skos:broader* obs:time; narrower factors inherit that restriction.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#hasProcessCondition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has process condition</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a concrete process to a reified condition instance.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Condition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#hasSetting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has setting</rdfs:label>
+    <rdfs:comment xml:lang="en">One setting of the configuration: a reified condition whose factor is an instrument-setting factor.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentConfiguration"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Condition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#hasQualitativeResult">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has qualitative result</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an observation to a qualitative categorical result.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeObservation"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeResult"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/sosa/hasResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#ConditionFactor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Condition factor</rdfs:label>
+    <rdfs:comment xml:lang="en">A dimension or aspect of a process's or observation's context being specified. Open vocabulary: domain ontologies mint further individuals as siblings; use skos:broader to relate a narrower factor to a broader one.</rdfs:comment>
+    <skos:example xml:lang="en">atmosphere</skos:example>
+    <skos:example xml:lang="en">humidity</skos:example>
+    <skos:example xml:lang="en">temperature</skos:example>
+    <skos:example xml:lang="en">pressure</skos:example>
+    <skos:scopeNote xml:lang="en">A factor is imposed on a process or observation from outside. A
+        duration, elapsed time, delay or age is not a condition: it is a
+        property of the process, entity or observation it belongs to. The one
+        temporal factor is an instrument setting -- see obs:time.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#PhysicalPhenomenon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Physical phenomenon</rdfs:label>
+    <rdfs:comment xml:lang="en">Physically-anchored specialization of obs:Phenomenon, for phenomena
+        that are physical rather than informational.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Use obs:Phenomenon when the occurrence need not be physical, as with
+        time-dependent effects in lifecycle. Subclasses are semantically
+        heterogeneous (disposition, quality, process) and should be anchored
+        individually in BFO rather than anchoring this superclass.</skos:scopeNote>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#Phenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#conditionFactor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has condition factor</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a reified condition to the factor it sets, such as temperature or atmosphere.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Condition"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#ConditionFactor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#QuantitativeObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Quantitative observation</rdfs:label>
+    <rdfs:comment xml:lang="en">An observation whose result is a numeric quantity with a unit, such
+        as a measured temperature, wavelength or lifetime.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#Observation"/>
+    <rdfs:subClassOf rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b1"/>
+    <rdfs:subClassOf rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b2"/>
+    <owl:disjointWith rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeObservation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#QuantitativeConditionValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Quantitative condition value</rdfs:label>
+    <rdfs:comment xml:lang="en">A quantitative value used in a condition.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#ConditionValue"/>
+    <rdfs:subClassOf rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#ReportedObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Reported observation</rdfs:label>
+    <rdfs:comment xml:lang="en">An observation whose result is cited from prior literature or
+        another external source rather than measured in the work the document
+        describes. Type literature values as this class so they never blend
+        with this-work measurements.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#Observation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#hasInstrumentConfiguration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has instrument configuration</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a concrete process to the configuration of one instrument used in it.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentConfiguration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">observation</rdfs:label>
+    <dcterms:creator>growgraph.dev</dcterms:creator>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:comment xml:lang="en">Domain-independent scaffolding for processes, observations,
+        phenomena and conditions, grounded in SOSA and BFO. Quantitative
+        results are qudt:QuantityValue.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Extraction convention: a result not extracted from source is expressed
+        by omitting the hasQuantityResult / hasQualitativeResult triple, never
+        by asserting a placeholder value.
+
+        Provenance: link an observation to its source document via
+        dcterms:source. Full-PROV consumers may additionally use
+        prov:wasDerivedFrom.
+
+        Extension contract: obs:Process and obs:Phenomenon are the primary
+        extension points. obs:ConditionFactor and obs:QualitativeConditionValue
+        are open vocabularies. hasInputEntity, hasOutputEntity, hasObservation,
+        producedByProcess, hasQuantityResult and hasQualitativeResult are meant
+        to be subpropertied by domain ontologies wanting a narrower name.</skos:scopeNote>
+    <owl:versionIRI rdf:resource="https://growgraph.dev/ontologies/observation/5.5.0"/>
+    <owl:imports rdf:resource="https://www.w3.org/ns/sosa/sosa.ttl"/>
+    <owl:imports rdf:resource="http://qudt.org/3.1.4/schema/facade/qudt"/>
+    <owl:imports rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+    <owl:versionInfo>5.5.0</owl:versionInfo>
+    <rdfs:seeAlso rdf:resource="http://www.w3.org/ns/prov#wasDerivedFrom"/>
+    <rdfs:seeAlso rdf:resource="http://purl.org/dc/terms/source"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#usesMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">uses method</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a concrete process to the procedure type it follows.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/sosa/usedProcedure"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/Procedure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#producedByProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">produced by process</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a concrete feature of interest to the process that produced it; inverse of obs:hasOutputEntity.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/FeatureOfInterest"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <owl:inverseOf rdf:resource="https://growgraph.dev/ontologies/observation#hasOutputEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#QualitativeResult">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Qualitative result</rdfs:label>
+    <rdfs:comment xml:lang="en">Superclass for categorical observation results.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Result"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#atmosphere">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#ConditionFactor"/>
+    <rdfs:label xml:lang="en">atmosphere</rdfs:label>
+    <rdfs:comment xml:lang="en">The gas environment surrounding a sample or process; its value is categorical, minted by the domain ontology.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#temperature">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#ConditionFactor"/>
+    <rdfs:label xml:lang="en">temperature</rdfs:label>
+    <rdfs:comment xml:lang="en">The temperature imposed on a process or observation, such as a reaction, annealing, storage or measurement temperature.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#conditionValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has condition value</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a reified condition to the value its factor takes, quantitative or categorical.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Condition"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#ConditionValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#QualitativeObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Qualitative observation</rdfs:label>
+    <rdfs:comment xml:lang="en">An observation whose result is a categorical value from a controlled
+        vocabulary, such as a shape, phase or state, rather than a number.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#Observation"/>
+    <rdfs:subClassOf rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b3"/>
+    <rdfs:subClassOf rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#QualitativeConditionValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Qualitative condition value</rdfs:label>
+    <rdfs:comment xml:lang="en">A non-numeric categorical value used in a condition.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#ConditionValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#Observation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observation</rdfs:label>
+    <rdfs:comment xml:lang="en">A generic observation in the SOSA sense.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/hasResult"/>
+    <owl:allValuesFrom rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/hasResult"/>
+    <owl:someValuesFrom rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#hasObservationCondition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has observation condition</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an observation to a reified condition instance.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Observation"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Condition"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#InstrumentConfiguration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Instrument configuration</rdfs:label>
+    <rdfs:comment xml:lang="en">Reified configuration of one piece of equipment as used in a
+        specific process: the bundle of instrument-setting conditions stated
+        for it (each an obs:Condition whose factor is an
+        obs:InstrumentSettingFactor).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#configuredEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">configured equipment</rdfs:label>
+    <rdfs:comment xml:lang="en">The equipment this configuration applies to (an ssn:System,
+        sosa:Platform, or domain equipment individual). Range is left open;
+        domain layers narrow it.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentConfiguration"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#reportedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">reported in</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a reported observation to the bibliographic entity it is
+        taken from (e.g. a schema.org ScholarlyArticle citation node minted
+        from the reference list). Range is left open to avoid importing
+        bibliographic vocabularies here.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#ReportedObservation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/observation#conditionValue"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://growgraph.dev/ontologies/observation#ConditionValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/observation#conditionFactor"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://growgraph.dev/ontologies/observation#ConditionFactor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#ConditionValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Condition value</rdfs:label>
+    <rdfs:comment xml:lang="en">Superclass for values used in conditions, including quantitative and qualitative values.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/observation#Phenomenon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Phenomenon</rdfs:label>
+    <rdfs:comment xml:lang="en">Any observable occurrence, state, or effect exhibited by a feature of
+        interest, physical or otherwise.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Subclasses may be disposition-, quality- or process-typed, and this
+        class is not disjoint with obs:Process. See obs:PhysicalPhenomenon for
+        the physically-anchored specialization.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n0dd5a3479e6b4e5ca08f7b787a05a0a7b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/sosa/hasResult"/>
+    <owl:someValuesFrom rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+  </rdf:Description>
+</rdf:RDF>

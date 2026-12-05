@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:qudt="http://qudt.org/schema/qudt/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci-units#milliwattPerSquareCentimetre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdfs:label xml:lang="en">milliwatt per square centimetre</rdfs:label>
+    <qudt:symbol>mW/cm²</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mW.cm-2</qudt:ucumCode>
+    <skos:notation>mW/cm²</skos:notation>
+    <skos:notation>mW/cm2</skos:notation>
+    <skos:notation>mW·cm⁻²</skos:notation>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/W-PER-CentiM2"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10.0</qudt:conversionMultiplier>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/PowerPerArea"/>
+    <qudt:unitForQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/PowerPerArea"/>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-3D0"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <rdfs:comment xml:lang="en">One milliwatt per square centimetre, a unit of areal power density (irradiance).</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Used for illumination intensity in photovoltaic characterization;
+        AM1.5G one-sun illumination is 100 mW/cm². QUDT defines W/cm² but no
+        milli-prefixed form.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci-units#millijoulePerSquareCentimetre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdfs:label xml:lang="en">millijoule per square centimetre</rdfs:label>
+    <qudt:symbol>mJ/cm²</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mJ.cm-2</qudt:ucumCode>
+    <skos:notation>mJ/cm²</skos:notation>
+    <skos:notation>mJ/cm2</skos:notation>
+    <skos:notation>mJ·cm⁻²</skos:notation>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/J-PER-CentiM2"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10.0</qudt:conversionMultiplier>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/EnergyPerArea"/>
+    <qudt:unitForQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/EnergyPerArea"/>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-2D0"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <rdfs:comment xml:lang="en">One millijoule per square centimetre, a unit of areal energy density (fluence).</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Used for excitation fluence at the higher end of the pulsed-laser
+        range. QUDT defines J/cm² but no milli-prefixed form.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci-units#milliamperePerSquareCentimetre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdfs:label xml:lang="en">milliampere per square centimetre</rdfs:label>
+    <qudt:symbol>mA/cm²</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">mA.cm-2</qudt:ucumCode>
+    <skos:notation>mA/cm²</skos:notation>
+    <skos:notation>mA/cm2</skos:notation>
+    <skos:notation>mA·cm⁻²</skos:notation>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/A-PER-CentiM2"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10.0</qudt:conversionMultiplier>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricCurrentDensity"/>
+    <qudt:unitForQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ElectricCurrentDensity"/>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E1L-2I0M0H0T0D0"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <rdfs:comment xml:lang="en">One milliampere per square centimetre, a unit of areal current density.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">The unit of short-circuit current density (Jsc) in photovoltaic
+        device reporting. QUDT defines A/cm² but no milli-prefixed form.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci-units#unity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">unity</rdfs:label>
+    <qudt:symbol>1</qudt:symbol>
+    <skos:notation>dimensionless</skos:notation>
+    <skos:notation>unitless</skos:notation>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/DimensionlessRatio"/>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"/>
+    <rdfs:seeAlso rdf:resource="http://qudt.org/vocab/unit/UNITLESS"/>
+    <rdfs:comment xml:lang="en">Dimensionless absolute ratio or fraction when the source states no
+        unit token (occupancy 0.85, a decimal efficiency). Carries conversion
+        multiplier 1.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">For bare dimensionless ratios and fractions. Not for normalized
+        intensities (use matsciunits:arbitraryUnit) or explicit percentages
+        (use unit:PERCENT). rdfs:seeAlso unit:UNITLESS rather than owl:sameAs:
+        the terms coincide in meaning but not in surface form — QUDT's
+        unit:UNITLESS carries the CJK ideograph U+4E00 as its symbol.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci-units#millielectronvolt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdfs:label xml:lang="en">millielectronvolt</rdfs:label>
+    <qudt:symbol>meV</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">meV</qudt:ucumCode>
+    <skos:notation>meV</skos:notation>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Milli"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/EV"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0000000000000000000001602176634</qudt:conversionMultiplier>
+    <qudt:conversionMultiplierSN rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1.602176634e-22</qudt:conversionMultiplierSN>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Energy"/>
+    <qudt:unitForQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Energy"/>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L2I0M1H0T-2D0"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <rdfs:comment xml:lang="en">One thousandth of an electronvolt, a unit of energy.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">The working unit for exciton binding energies, Urbach energies and
+        band offsets. QUDT defines EV and its upward multiples only.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci-units#arbitraryUnit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdfs:label xml:lang="en">arbitrary unit</rdfs:label>
+    <qudt:symbol>a.u.</qudt:symbol>
+    <skos:notation>a.u.</skos:notation>
+    <skos:notation>arb. unit</skos:notation>
+    <skos:notation>arb. units</skos:notation>
+    <skos:altLabel xml:lang="en">arbitrary units</skos:altLabel>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/DimensionlessRatio"/>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M0H0T0D1"/>
+    <rdfs:comment xml:lang="en">Normalized intensity with no absolute scale, as spectra are routinely
+        plotted. Carries no conversion to SI.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Not interconvertible with any other unit: two a.u. values are
+        comparable only within the same figure or measurement. QUDT's
+        unit:UNITLESS is not a substitute -- it means dimensionless-but-absolute
+        and its symbol is the CJK ideograph U+4E00. Bare ratios and fractions
+        with no unit token in the source use matsciunits:unity instead.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci-units">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">matsci-units (QUDT gap-fillers)</rdfs:label>
+    <owl:versionIRI rdf:resource="https://growgraph.dev/ontologies/matsci-units/3.2.0"/>
+    <owl:versionInfo>3.2.0</owl:versionInfo>
+    <dcterms:creator>growgraph.dev</dcterms:creator>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:imports rdf:resource="https://growgraph.dev/ontologies/matsci-qudt-units"/>
+    <rdfs:comment xml:lang="en">Units this collection's corpus reports that QUDT does not define. QUDT
+        stays canonical: units it already covers are used under their own QUDT
+        IRIs, with no local alias and no owl:sameAs bridge.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Each term here mirrors how QUDT mints the same family -- asserting
+        qudt:prefix or qudt:scalingOf, a conversion multiplier and a dimension
+        vector -- so it can be proposed upstream and retired if accepted. QUDT
+        mints prefixed units as individuals rather than deriving them
+        compositionally, which is why the milli/micro forms of its compound
+        units are absent and have to be held here.
+
+        The QUDT units this corpus does use are vendored in
+        matsci-qudt-units.ttl. That file is the dependency to load, not QUDT
+        itself: tooling that does not dereference owl:imports gets nothing from
+        the import above, which declares intent only.
+
+        Scoped to this collection deliberately. Which units are missing is a property of
+        what a corpus reports, so a sibling project covering different
+        measurements mints its own module rather than growing this one.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci-units#microjoulePerSquareCentimetre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdfs:label xml:lang="en">microjoule per square centimetre</rdfs:label>
+    <qudt:symbol>µJ/cm²</qudt:symbol>
+    <qudt:ucumCode rdf:datatype="http://qudt.org/schema/qudt/UCUMcs">uJ.cm-2</qudt:ucumCode>
+    <skos:notation>µJ/cm²</skos:notation>
+    <skos:notation>μJ/cm²</skos:notation>
+    <skos:notation>uJ/cm2</skos:notation>
+    <skos:notation>µJ·cm⁻²</skos:notation>
+    <qudt:prefix rdf:resource="http://qudt.org/vocab/prefix/Micro"/>
+    <qudt:scalingOf rdf:resource="http://qudt.org/vocab/unit/J-PER-CentiM2"/>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.01</qudt:conversionMultiplier>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/EnergyPerArea"/>
+    <qudt:unitForQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/EnergyPerArea"/>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-2D0"/>
+    <qudt:applicableSystem rdf:resource="http://qudt.org/vocab/sou/SI"/>
+    <rdfs:comment xml:lang="en">One microjoule per square centimetre, a unit of areal energy density (fluence).</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Used for excitation fluence in transient-absorption and
+        superfluorescence measurements. QUDT defines J/cm² but no
+        micro-prefixed form.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci-units#sun">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+    <rdf:type rdf:resource="http://qudt.org/schema/qudt/DerivedUnit"/>
+    <rdfs:label xml:lang="en">sun</rdfs:label>
+    <qudt:symbol>sun</qudt:symbol>
+    <skos:notation>sun</skos:notation>
+    <skos:notation>suns</skos:notation>
+    <skos:altLabel xml:lang="en">one-sun equivalent</skos:altLabel>
+    <qudt:conversionMultiplier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1000.0</qudt:conversionMultiplier>
+    <qudt:hasQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/PowerPerArea"/>
+    <qudt:unitForQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/PowerPerArea"/>
+    <qudt:hasDimensionVector rdf:resource="http://qudt.org/vocab/dimensionvector/A0E0L0I0M1H0T-3D0"/>
+    <rdfs:comment xml:lang="en">A unit of irradiance equal to the AM1.5G one-sun reference
+        intensity: 1 sun = 100 mW/cm² = 1000 W/m².</rdfs:comment>
+    <skos:scopeNote xml:lang="en">A reporting convention rather than an SI unit: it presumes the AM1.5G
+        reference spectrum. Record the spectrum on the observation when the
+        source states one. Absent from QUDT.</skos:scopeNote>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,4897 @@
+[
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalMorphologyState",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The morphology of a nanocrystal sample: its shape, size, exposed facets and dimensionality."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Nanocrystal morphology state"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MorphologyState"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasLuminescentImpurity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a nanocrystal superlattice sample to a luminescent impurity it contains."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalSuperlatticeSample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has luminescent impurity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#LuminescentImpurity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#hasImpurity"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#ShapeValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A categorical value naming the geometric shape of a particle, such as plate, rod or wire."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Shape value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QualitativeResult"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hcpSuperlattice",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A superlattice of hexagonal close-packed layers of nanocrystals stacked ABAB."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hexagonal close-packed"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "hcp"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#LARP",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#SynthesisMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Room-temperature synthesis in which a precursor solution is injected into a poor solvent containing ligands, so that nanocrystals precipitate."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "ligand-assisted reprecipitation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "LARP"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#polarizationAnisotropyProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The degree to which emitted or absorbed light is polarized along a preferred direction."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "polarization anisotropy"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#ProcessingEquipment",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Equipment used to make or treat a sample, as opposed to measuring it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Processing equipment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Equipment"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#MorphologyState",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An intrinsic quality of a sample describing its morphological\n        characteristics.  Inheres in the sample bearer.\n        Grounded in BFO Quality (obo:BFO_0000019)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Morphology state"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://purl.obolibrary.org/obo/BFO_0000019"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#urbachEnergyProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The energy width of the exponential absorption tail below the band edge, a measure of disorder."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Urbach energy"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "Urbach tail energy"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#usedLigand",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a synthesis process to the material playing the ligand role in that process."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SynthesisProcess"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "used ligand"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#usesSelfAssemblyTechnique",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links an assembly process to the self-assembly technique it follows."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#AssemblyProcess"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "uses self-assembly technique"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SelfAssemblyTechnique"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#BulkSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Concrete bulk material sample."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Bulk sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#AnionExchange",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ChemicalTransformationType"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A post-synthetic transformation that replaces the anions of a crystal, such as halide exchange in a perovskite nanocrystal, while keeping its framework."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "anion exchange"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#rod",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ShapeValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An elongated particle of moderate aspect ratio, as a nanorod."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "rod"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#thicknessProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The smallest dimension of a plate-like particle or film; the observable property behind the matsci:hasThickness shortcut."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "thickness"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#nitrogenAtmosphere",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#QualitativeConditionValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Dry nitrogen gas as an inert surrounding atmosphere, as in a glovebox."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "nitrogen atmosphere"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#wire",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ShapeValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A strongly elongated particle, as a nanowire."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "wire"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#PhotonPropagationEffect",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A physical phenomenon in how light travels through a sample, such as waveguiding or scattering."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Photon propagation effect"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Impurity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A material present unintentionally, or in small amounts, alongside the main material of a sample."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Impurity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#derivedFromObservation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links an interpreted state description to the observation supporting it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "derived from observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Observation"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#SolarCell",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OptoelectronicApplication"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A photovoltaic device that converts sunlight into electrical power."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "solar cell"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#oleylamine",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "oleylamine"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "OLA"
+      },
+      {
+        "@value": "OAm"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalSuperlatticeSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A structured arrangement of nanocrystal samples that exhibits collective properties."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Nanocrystal superlattice sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SuperlatticeSample"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#LED",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OptoelectronicApplication"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A light-emitting diode: a device that emits light when an electric current flows through it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "light-emitting diode"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasSuperlatticeMorphology",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a superlattice sample to its superlattice morphology state."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SuperlatticeSample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has superlattice morphology"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SuperlatticeMorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#hasMorphology"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasPurity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Stated purity of the portion (e.g. 99.9 %) as a qudt:QuantityValue."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MaterialPortion"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has purity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#energyTransferTimeProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The time for excitation energy to transfer from a donor to an acceptor, as in Förster resonance energy transfer."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "energy transfer time"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "FRET time"
+      },
+      {
+        "@language": "en",
+        "@value": "FRET lifetime"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasInputPortion",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a process to a quantified material portion it consumes. Complements matsci:hasInputMaterial (abstract kind) with recipe-level amounts."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has input portion"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MaterialPortion"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#hasInputEntity"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#acetone",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "acetone"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "propanone"
+      },
+      {
+        "@language": "en",
+        "@value": "2-propanone"
+      },
+      {
+        "@language": "en",
+        "@value": "dimethyl ketone"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#toluene",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "toluene"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "PhCH3"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#stimulatedEmissionCrossSectionProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The cross-section for stimulated emission, relating optical gain to the density of excited carriers."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "stimulated emission cross-section"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#plPeakWavelengthProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The wavelength at which a photoluminescence spectrum peaks."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "PL peak wavelength"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "emission peak wavelength"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#solvothermal",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#SynthesisMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Synthesis in a sealed vessel in which the solvent is heated above its boiling point."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "solvothermal synthesis"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#dimensionalityProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "How many dimensions of a sample's morphology are extended rather than confined to the nanoscale, as in 0D dots or 2D platelets; distinct from a perovskite's framework dimensionality."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "morphological dimensionality"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "dimensionality"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#temporalResolution",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The shortest time interval the instrument can resolve."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "temporal resolution"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "time resolution"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broader": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#time"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasApplication",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a material to an application it is used or proposed for."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has application"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Application"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#describesMaterial",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a concrete sample to the material concept it instantiates."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "describes material"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#derivedFromSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a sample to an earlier sample it was physically derived from --\n        an aliquot, aged specimen, or post-treatment product of the same\n        experimental material."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "derived from sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Use this to connect observations at different time points or\n        processing stages to a shared physical specimen, rather than minting\n        unrelated sample instances."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#facet111",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#FacetExposureValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The {111} family of crystal planes, as a facet exposed at a particle surface."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "{111} facet"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "{111}"
+      },
+      {
+        "@value": "(111)"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#oscillatorStrengthProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A dimensionless measure of how strongly an optical transition couples to light."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "oscillator strength"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasSupplierName",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#DatatypeProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Vendor or brand the portion was sourced from, transcribed as stated (e.g. \"Sigma-Aldrich\")."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MaterialPortion"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has supplier name"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/2001/XMLSchema#string"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#carrierCoolingTimeProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The time hot charge carriers take to relax to the band edge after excitation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "carrier cooling time"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#air",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#QualitativeConditionValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Ambient air as the surrounding atmosphere."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "air"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An observable property of a sample's morphology, such as shape, edge length, thickness or packing."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Observable morphology property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/ObservableProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#acceleratingVoltage",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Electron-beam accelerating voltage of a microscope (e.g. 200 kV)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "accelerating voltage"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasEdgeLength",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a nanocrystal morphology state to a quantity value for edge length.  The value may be a qqval:QualifiedQuantityValue when the measurement carries an epistemic qualifier."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalMorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has edge length"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#isCompatibleWithSolvent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a nanocrystal superlattice sample to a material that acts as a compatible solvent.  Range is matsci:Material following the role-based redesign."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalSuperlatticeSample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "is compatible with solvent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#bandgapProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The bandgap of a material, as an observable property of an observation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "bandgap"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "band gap"
+      },
+      {
+        "@language": "en",
+        "@value": "optical bandgap"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "Eg"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#MaterialRole",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A functional role that a material plays within a specific process\n        context.  Inheres in the material bearer and is realized during the\n        process in which that material is used.\n        Grounded in BFO Role (obo:BFO_0000023)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Material role"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://purl.obolibrary.org/obo/BFO_0000023"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#SelfAssemblyTechnique",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A procedure type used to organize nanocrystals into superlattices."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Self-assembly technique"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#AssemblyMethod"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#oneDimensional",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#DimensionalityValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Extended in one dimension and confined in two, as a nanorod or nanowire."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "one-dimensional"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "1D"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#AgingInfluenceOnSuperradiance",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A time-dependent effect in which sample aging affects superradiance-related observable properties, such as intensity, lifetime, emission rate, or cooperative emission behavior."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Aging influence on superradiance"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/lifecycle#AgingEffect"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasConstituentNanocrystalSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a superlattice sample to a nanocrystal sample it is built from."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SuperlatticeSample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has constituent nanocrystal sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalSample"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasOutputMaterial",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a process to the abstract material kind it targets as output.  For the concrete produced sample use matsci:hasOutputSample."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has output material"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasInputSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Sample-flavored convenience subproperty of obs:hasInputEntity, narrowed to sosa:Sample.  Use this at the matsci layer instead of obs:hasInputEntity directly."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has input sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#hasInputEntity"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Equipment",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Generic scientific equipment used in synthesis, sampling, processing, or characterization workflows."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Equipment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/ssn/System"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#PackingMotifValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A categorical value for how nanocrystals are arranged relative to their neighbours in an assembly."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Packing motif value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QualitativeResult"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Open vocabulary with no fixed members: name the motif the source\n        states, as an individual of this class."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#RedShift",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A shift of a spectral feature to longer wavelength, that is to lower energy."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Red shift"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#radiativeDurationProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The duration of a radiative emission event, such as the width of a collective emission burst."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "radiative duration"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "radiative time"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An observable property of a material, such as bandgap, quantum yield or refractive index, measured by an observation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Observable material property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/ObservableProperty"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#exhibitsPhenomenon",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a sample to a physical phenomenon it exhibits."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "exhibits phenomenon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#isopropanol",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "isopropanol"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "IPA"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#TA",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Transient absorption: pump-probe spectroscopy measuring the change in absorption after an excitation pulse as a function of delay."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "transient absorption"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "pump-probe spectroscopy"
+      },
+      {
+        "@language": "en",
+        "@value": "pump-probe"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "TA"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#usedAntisolvent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a synthesis process to the material playing the antisolvent role in that process."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SynthesisProcess"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "used antisolvent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#vacuumAgedEntityState",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/lifecycle#EntityLifecycleState"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The state of an entity after aging under vacuum."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "vacuum-aged"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#relaxationTimeProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The time constant with which an excited system returns towards equilibrium."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "relaxation time"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#CationExchange",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ChemicalTransformationType"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A post-synthetic transformation that replaces the cations of a crystal while keeping its anion framework."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "cation exchange"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#excitonBindingEnergyProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The energy needed to separate an exciton into a free electron and hole."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "exciton binding energy"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#usedSolvent",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a synthesis process to the material playing the solvent role in that process."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SynthesisProcess"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "used solvent"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#generatedObservation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a characterization process to an observation it produced."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationProcess"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "generated observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Observation"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#coherenceTimeProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The time over which an optical excitation keeps a fixed phase relationship."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "coherence time"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "temporal coherence time"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Absorption",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "UV-vis absorption spectroscopy: measuring how much ultraviolet and visible light a sample absorbs across wavelengths, giving the band edge and excitonic features."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "UV-vis absorption"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "absorption"
+      },
+      {
+        "@language": "en",
+        "@value": "UV-visible absorption spectroscopy"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "UV-vis"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasInputMaterial",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a process to the abstract material kind it consumes, for recipe or provenance tracking.  For concrete sample-level traceability use matsci:hasInputSample."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has input material"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#octadecene",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "octadecene"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasMorphology",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a sample to the morphology state that describes its shape and structure."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has morphology"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MorphologyState"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#superfluorescenceLifetimeProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty",
+      "https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The decay time of a superfluorescent burst."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "superfluorescence lifetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "SF lifetime"
+      }
+    ],
+    "https://growgraph.dev/ontologies/matsci#associatedWithPhenomenon": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Superfluorescence"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasPackingMotifValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a morphology state to the packing motif of its nanocrystals."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has packing motif value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#PackingMotifValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hexylamine",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hexylamine"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#stokesShiftProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The energy or wavelength difference between the absorption maximum and the emission maximum."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Stokes shift"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "Stokes-shifted emission"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#airAgedEntityState",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/lifecycle#EntityLifecycleState"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The state of an entity after aging in ambient air."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "air-aged"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#pulseDuration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Temporal width of an excitation, pump, or probe pulse, as configured on the source."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "pulse duration"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "pulse width"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#broader": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#time"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#CollectiveEmissionPhenomenon",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A physical phenomenon involving collective light emission from an ensemble of emitters, such as superfluorescence or superradiance."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Collective emission phenomenon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#MaterialPortion",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A concrete quantified portion of a material used or produced in a\n        process, as stated in a recipe or methods section (e.g. \"2 mL of oleic\n        acid, 90%, Sigma-Aldrich\")."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Material portion"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/FeatureOfInterest"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Carries amount, purity and supplier via matsci:hasAmount /\n        matsci:hasPurity / matsci:hasSupplierName; the material kind is linked\n        via matsci:isPortionOfMaterial."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasShapeValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a morphology state to the shape of its particles."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has shape value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#ShapeValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Doping",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ChemicalTransformationType"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A transformation that introduces a small amount of a foreign element into a host crystal to change its properties."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "doping"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#LuminescentImpurity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An impurity that emits light, and so can contribute to a measured emission spectrum."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Luminescent impurity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Impurity"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#lifetimeProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty",
+      "https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The characteristic time over which photoluminescence decays after pulsed excitation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "photoluminescence lifetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "PL lifetime"
+      },
+      {
+        "@language": "en",
+        "@value": "lifetime"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#AssemblyStructure",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The structure that results from assembling nanocrystals, such as an ordered superlattice or a disordered aggregate."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Assembly structure"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SuperlatticeMorphologyState"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationProcess",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A concrete execution of a characterization method that generates one or more observations."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Characterization process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#StructuralCharacterizationMethod",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A characterization method that probes crystal or atomic structure, such as X-ray diffraction."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Structural characterization method"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationMethod"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Memristor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Application"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A resistive memory device whose resistance depends on the history of the voltage applied to it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "memristor"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#threeDimensional",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#DimensionalityValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Not confined in any dimension at the nanoscale, as a bulk crystal or large grain."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "three-dimensional"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "3D"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#refractiveIndexProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The ratio of the speed of light in vacuum to its speed in the material."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "refractive index"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#biexcitonBindingEnergyProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The energy by which a bound pair of excitons lies below two free excitons."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "biexciton binding energy"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#octylamine",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "octylamine"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "1-aminooctane"
+      },
+      {
+        "@language": "en",
+        "@value": "octan-1-amine"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationSensor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Characterization equipment that senses a signal from a sample, such as a spectrometer, detector or diffractometer."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Characterization sensor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationEquipment"
+      },
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sensor"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hexane",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hexane"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "n-hexane"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#ChemicalTransformationType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A transformation procedure type, such as anion exchange, cation exchange, doping, or ligand exchange."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Chemical transformation type"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Procedure"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#ChemicalTransformation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A concrete transformation step occurring during a synthesis or post-synthetic process."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Chemical transformation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#transformsSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a chemical transformation step to the concrete sample it operates on."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#ChemicalTransformation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "transforms sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasImpurity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a superlattice sample to a material that occurs as an impurity in that context."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalSuperlatticeSample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has impurity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Impurity"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#ActuatingEquipment",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Processing equipment that acts on a sample or process, such as a hotplate, spin coater, furnace or syringe pump."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Actuating equipment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#ProcessingEquipment"
+      },
+      {
+        "@id": "http://www.w3.org/ns/sosa/Actuator"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#oleylammoniumBromide",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "oleylammonium bromide"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "C18H38BrN"
+      },
+      {
+        "@value": "OABr"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Application",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An intended use of a material, such as in a solar cell, light-emitting diode or memory device."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Application"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationEquipment",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Scientific equipment used in a characterization process."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Characterization equipment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Equipment"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#superradianceLifetimeProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty",
+      "https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The decay time of superradiant emission, shorter than that of independent emitters."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "superradiance lifetime"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "SR lifetime"
+      }
+    ],
+    "https://growgraph.dev/ontologies/matsci#associatedWithPhenomenon": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Superradiance"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Laser",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OptoelectronicApplication"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A device that emits coherent light by stimulated emission, with the material as gain medium."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "laser"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasDimensionalityValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a morphology state to its morphological dimensionality."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has dimensionality value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#DimensionalityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#associatedWithPhenomenon",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links an observation, time-dependent effect, or observable property to the physical phenomenon it characterizes or affects."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "associated with phenomenon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hotInjection",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#SynthesisMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Synthesis in which precursors are injected rapidly into a hot solution of the other precursors and ligands, separating nucleation from growth."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "hot-injection synthesis"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "hot injection"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#isPortionOfMaterial",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The material kind this portion is a quantified amount of."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MaterialPortion"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "is portion of material"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#PLE",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Photoluminescence excitation: recording emission at a fixed wavelength while scanning the excitation wavelength."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "photoluminescence excitation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "PLE"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Reflectance",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An optical method measuring the fraction of incident light a sample reflects across wavelengths."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "reflectance"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#AssemblyProcess",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A concrete execution of an assembly method."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Assembly process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#quantumYieldProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The fraction of absorbed photons that are re-emitted as photoluminescence."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "quantum yield"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "photoluminescence quantum yield"
+      },
+      {
+        "@language": "en",
+        "@value": "PL quantum yield"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "PLQY"
+      },
+      {
+        "@value": "QY"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasNanocrystalMorphology",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a nanocrystal sample to its nanocrystal morphology state."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalSample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has nanocrystal morphology"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalMorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#hasMorphology"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#plate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ShapeValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A flat particle much wider than it is thick, as a nanoplatelet."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "plate"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Superradiance",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A collective emission phenomenon characterized by enhanced radiative emission caused by coherent or cooperative coupling between emitters."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Superradiance"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#CollectiveEmissionPhenomenon"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "superradiant emission"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "SR"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#XRD",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#StructuralCharacterizationMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "X-ray diffraction: measuring diffracted X-ray intensity against angle to identify crystal structure and phase."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "X-ray diffraction"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "XRD"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#facetExposureProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Which crystal facets are exposed at a particle surface."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "facet exposure"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasFacetExposureValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a morphology state to a crystal facet exposed at the particle surface."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has facet exposure value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#FacetExposureValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasTransformationType",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a concrete chemical transformation to the transformation procedure type it instantiates."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#ChemicalTransformation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has transformation type"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#ChemicalTransformationType"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#zeroDimensional",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#DimensionalityValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Confined in all three dimensions, as a quantum dot or small cube-shaped nanocrystal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "zero-dimensional"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "0D"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#shapeProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The geometric shape of a particle, such as plate, rod or wire."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "shape"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#numericalAperture",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The numerical aperture of the objective, which sets light collection and spatial resolution."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "numerical aperture"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "NA"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#superfluorescenceIntensityProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The peak intensity of a superfluorescent burst."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "superfluorescence intensity"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "SF intensity"
+      }
+    ],
+    "https://growgraph.dev/ontologies/matsci#associatedWithPhenomenon": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Superfluorescence"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#ElectronicCharacterizationMethod",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A characterization method that probes electronic or charge-transport properties, such as conductivity, mobility or work function."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Electronic characterization method"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationMethod"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#superradianceIntensityProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The intensity of superradiant emission."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "superradiance intensity"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "SR intensity"
+      }
+    ],
+    "https://growgraph.dev/ontologies/matsci#associatedWithPhenomenon": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Superradiance"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasAmount",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Quantified amount of the portion (mass, volume, or amount of substance) as a qudt:QuantityValue with verbatim source value and unit."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MaterialPortion"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has amount"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Concrete nanocrystal sample."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Nanocrystal sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "nanocrystal"
+      },
+      {
+        "@language": "en",
+        "@value": "quantum dot"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "NC"
+      },
+      {
+        "@value": "QD"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@value": "growgraph.dev"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "General materials-science vocabulary: materials, samples, synthesis,\n        characterization, morphology, and observable properties. Layers on\n        observation and lifecycle; quantitative results are bare\n        qudt:QuantityValue."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "matsci"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#imports": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation"
+      },
+      {
+        "@id": "https://growgraph.dev/ontologies/lifecycle"
+      },
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval"
+      },
+      {
+        "@id": "https://www.w3.org/ns/sosa/sosa.ttl"
+      },
+      {
+        "@id": "http://www.w3.org/ns/ssn/"
+      },
+      {
+        "@id": "http://qudt.org/3.1.4/schema/facade/qudt"
+      },
+      {
+        "@id": "http://purl.obolibrary.org/obo/bfo.owl"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionIRI": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci/7.0.0"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "7.0.0"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Domain extension layer for observation / lifecycle: subclasses\n        obs:Process, obs:PhysicalPhenomenon, life:LifecycleProcess and\n        life:ObservableTemporalProperty, and subproperties the generic\n        entity-of-interest properties. matsci:Material, matsci:MaterialRole and\n        the *Method / *Process / *Value controlled vocabularies are open for\n        extension."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#edgeLengthProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The length of a particle edge, as of a cubic or platelet nanocrystal; the observable property behind the matsci:hasEdgeLength shortcut."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "edge length"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationMethod",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A characterization procedure type."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Characterization method"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Procedure"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Photoluminescence",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Recording the light a sample emits after optical excitation, as a spectrum of emission intensity against wavelength."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "photoluminescence spectroscopy"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "photoluminescence"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "PL"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#FacetExposureValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A categorical value naming a crystal facet exposed at the surface of a particle, by its Miller indices."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Facet exposure value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QualitativeResult"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Material",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A material kind or material concept instantiated by concrete samples."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Material"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#packingMotifProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "How nanocrystals are arranged relative to their neighbours in an assembly."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "packing motif"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#gFactorProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "How strongly an exciton's energy levels split in a magnetic field."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "exciton g-factor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "Landé g-factor"
+      },
+      {
+        "@language": "en",
+        "@value": "g factor"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#SolventRole",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Role realized when a material dissolves or disperses another substance in a synthesis process."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Solvent role"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MaterialRole"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#spectralResolution",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The smallest wavelength or energy difference the instrument can resolve."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "spectral resolution"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasTransformationStep",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a concrete process to a concrete chemical transformation step."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has transformation step"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#ChemicalTransformation"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasOutputSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Sample-flavored convenience subproperty of obs:hasOutputEntity, narrowed to sosa:Sample.  Use this at the matsci layer instead of obs:hasOutputEntity directly."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has output sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#hasOutputEntity"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#fineStructureSplittingProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The energy splitting between the bright exciton sublevels of a nanocrystal."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "fine-structure splitting"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#QuantumConfinement",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A disposition of a nanocrystal whereby quantum mechanical boundary\n        conditions restrict charge-carrier wavefunctions.  Realised during\n        optical characterization.\n        Grounded in BFO Disposition (obo:BFO_0000016)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Quantum confinement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"
+      },
+      {
+        "@id": "http://purl.obolibrary.org/obo/BFO_0000016"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#SuperlatticeSample",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Concrete superlattice sample."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Superlattice sample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Sample"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "superlattice"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "SL"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#absorptionCoefficientProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "How strongly a material absorbs light per unit path length at a given wavelength."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "absorption coefficient"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "optical absorption coefficient"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#AssemblyMethod",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An assembly procedure type."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Assembly method"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Procedure"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#producesAssemblyStructure",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links an assembly process to the assembly structure it produces."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#AssemblyProcess"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "produces assembly structure"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#AssemblyStructure"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#PolarizationResolvedPL",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Photoluminescence recorded as a function of polarization, revealing emission anisotropy and dipole orientation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "polarization-resolved photoluminescence"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "polarization-resolved PL"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#twoDimensional",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#DimensionalityValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Extended in two dimensions and confined in one, as a nanoplatelet or nanosheet."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "two-dimensional"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "2D"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasRole",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Asserts that a material has a capacity to play a given functional\n        role.  For context-specific role assignments, prefer the process-level\n        shortcut properties (usedSolvent, usedAntisolvent, usedLigand)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Material"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has role"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MaterialRole"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#mechanochemical",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#SynthesisMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Synthesis driven by mechanical energy, such as grinding or ball milling, often without solvent."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "mechanochemical synthesis"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "ball-milling"
+      },
+      {
+        "@language": "en",
+        "@value": "ball milling"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#decayTimeProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The time constant of one decay component of a signal after excitation, such as emission or induced absorption."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "decay time"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "decay lifetime"
+      },
+      {
+        "@language": "en",
+        "@value": "decay component"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#bleachCrossSectionProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The cross-section of the ground-state bleach in transient absorption, relating bleach amplitude to the density of excited carriers."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "bleach cross-section"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#superlatticeSymmetryProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The lattice symmetry of a nanocrystal superlattice."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "superlattice symmetry"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasPhotonPropagationEffect",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a nanocrystal superlattice sample to a photon propagation effect it exhibits."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalSuperlatticeSample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has photon propagation effect"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#PhotonPropagationEffect"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#exhibitsPhenomenon"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#LigandRole",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Role realized when a material coordinates to a surface or metal centre in a synthesis process."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Ligand role"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MaterialRole"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#fwhmProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The width of a spectral peak at half its maximum height, the usual measure of emission linewidth."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "full width at half maximum"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "linewidth"
+      },
+      {
+        "@language": "en",
+        "@value": "emission linewidth"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "FWHM"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#SynthesisProcess",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A concrete execution of a synthesis method."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Synthesis process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#dmf",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "DMF"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "dimethylformamide"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "DMF"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#fccSuperlattice",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A superlattice with nanocrystals on the corners and face centres of a cube."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "face-centred cubic"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "face-centered cubic"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "fcc"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#usedProcessingEquipment",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a process to equipment used to make or treat a sample in it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "used processing equipment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#ProcessingEquipment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#usedEquipment"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#AntisolventRole",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Role realized when a material triggers precipitation by reducing solubility of a target species."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Antisolvent role"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MaterialRole"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An observable property used to characterize collective emission phenomena such as superfluorescence or superradiance."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Observable collective emission property"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Ellipsometry",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An optical method measuring the change in polarization of reflected light, from which thin-film thickness and refractive index are derived."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "ellipsometry"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "spectroscopic ellipsometry"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#dmso",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "DMSO"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "dimethyl sulfoxide"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "DMSO"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasSuperlatticeSymmetryValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a superlattice morphology state to its lattice symmetry."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SuperlatticeMorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has superlattice symmetry value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#facet110",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#FacetExposureValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The {110} family of crystal planes, as a facet exposed at a particle surface."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "{110} facet"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "{110}"
+      },
+      {
+        "@value": "(110)"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasThickness",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a nanocrystal morphology state to a quantity value for thickness.  The value may be a qqval:QualifiedQuantityValue when the measurement carries an epistemic qualifier."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalMorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has thickness"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#excitationFluence",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The excitation energy delivered per unit area in one pulse."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "excitation fluence"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "pump fluence"
+      },
+      {
+        "@language": "en",
+        "@value": "laser fluence"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A characterization method that probes a sample with light, such as absorption, photoluminescence or Raman spectroscopy."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Optical characterization method"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationMethod"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#repetitionRate",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The number of pulses a pulsed light source emits per second."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "repetition rate"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "laser repetition rate"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#vacuum",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#QualitativeConditionValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A reduced-pressure environment from which the surrounding gas has been removed."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "vacuum"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#usedEquipment",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a process to any piece of equipment used in it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "used equipment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Equipment"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#oleicAcid",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "oleic acid"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "OA"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#LigandExchange",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ChemicalTransformationType"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A transformation that replaces the surface ligands of a nanocrystal with other molecules."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "ligand exchange"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#acetonitrile",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#Material"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "acetonitrile"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "ACN"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#bccSuperlattice",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A superlattice with nanocrystals on the corners and the body centre of a cube."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "body-centred cubic"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "body-centered cubic"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "bcc"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#TRPL",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Time-resolved photoluminescence: recording emission intensity over time after a short excitation pulse, giving decay lifetimes."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "time-resolved photoluminescence"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "time-resolved PL"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "TRPL"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#DimensionalityValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A categorical value for the morphological dimensionality of a sample: how many dimensions are extended rather than confined to the nanoscale."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Dimensionality value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QualitativeResult"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#SynthesisMethod",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A synthesis procedure type."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Synthesis method"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Procedure"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Raman",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Measuring inelastically scattered light to probe the vibrational modes and phonons of a sample."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Raman spectroscopy"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "Raman scattering"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#usedCharacterizationEquipment",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a characterization process to the equipment used to measure in it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationProcess"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "used characterization equipment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#CharacterizationEquipment"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#usedEquipment"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#excitationWavelength",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The wavelength of the light used to excite the sample."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "excitation wavelength"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "pump wavelength"
+      },
+      {
+        "@language": "en",
+        "@value": "laser wavelength"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#simpleCubicSuperlattice",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A superlattice whose nanocrystals sit on the corners of a cube."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "simple cubic"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A categorical value naming the lattice symmetry of a nanocrystal superlattice."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Superlattice symmetry value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QualitativeResult"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#exhibitsQuantumConfinement",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a nanocrystal sample to the quantum confinement it exhibits."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#NanocrystalSample"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "exhibits quantum confinement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#QuantumConfinement"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#exhibitsPhenomenon"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#OptoelectronicApplication",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An application that converts between light and electricity, such as a solar cell, LED or laser."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Optoelectronic application"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Application"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#AgingInfluenceOnSuperfluorescence",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A time-dependent effect in which sample aging affects superfluorescence-related observable properties, such as intensity, delay time, lifetime, threshold, or emission dynamics."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Aging influence on superfluorescence"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/lifecycle#AgingEffect"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#facet100",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#FacetExposureValue"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The {100} family of crystal planes, as a facet exposed at a particle surface."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "{100} facet"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "{100}"
+      },
+      {
+        "@value": "(100)"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#hasValueRange",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a morphology state to a quantitative interval, represented as a\n        qqval:QuantityRange whose bounds are independent qudt:QuantityValue\n        nodes."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MorphologyState"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has value range"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/qqval#QuantityRange"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "For compact same-unit ranges prefer a qqval:QualifiedQuantityValue\n        result with numericLowerBound and numericUpperBound populated; reserve\n        QuantityRange for bounds carrying independent units or provenance."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#Superfluorescence",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A collective emission phenomenon characterized by delayed, correlated, burst-like emission from an ensemble of excited emitters."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Superfluorescence"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#CollectiveEmissionPhenomenon"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "superfluorescent emission"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "SF"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#SuperlatticeMorphologyState",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The morphology of a superlattice sample: its symmetry, packing and the arrangement of its constituent nanocrystals."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Superlattice morphology state"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#MorphologyState"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/matsci#superfluorescenceDelayTimeProperty",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty",
+      "https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The delay between excitation and the peak of a superfluorescent burst."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "superfluorescence delay time"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "SF delay time"
+      },
+      {
+        "@language": "en",
+        "@value": "burst delay time"
+      }
+    ],
+    "https://growgraph.dev/ontologies/matsci#associatedWithPhenomenon": [
+      {
+        "@id": "https://growgraph.dev/ontologies/matsci#Superfluorescence"
+      }
+    ]
+  }
+]

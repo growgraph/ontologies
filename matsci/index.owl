@@ -1,0 +1,1375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:matsci="https://growgraph.dev/ontologies/matsci#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#mechanochemical">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#SynthesisMethod"/>
+    <rdfs:label xml:lang="en">mechanochemical synthesis</rdfs:label>
+    <rdfs:comment xml:lang="en">Synthesis driven by mechanical energy, such as grinding or ball milling, often without solvent.</rdfs:comment>
+    <skos:altLabel xml:lang="en">ball-milling</skos:altLabel>
+    <skos:altLabel xml:lang="en">ball milling</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#dmso">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">DMSO</rdfs:label>
+    <skos:altLabel xml:lang="en">dimethyl sulfoxide</skos:altLabel>
+    <skos:notation>DMSO</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Application">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Application</rdfs:label>
+    <rdfs:comment xml:lang="en">An intended use of a material, such as in a solar cell, light-emitting diode or memory device.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#RedShift">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Red shift</rdfs:label>
+    <rdfs:comment xml:lang="en">A shift of a spectral feature to longer wavelength, that is to lower energy.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#DimensionalityValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Dimensionality value</rdfs:label>
+    <rdfs:comment xml:lang="en">A categorical value for the morphological dimensionality of a sample: how many dimensions are extended rather than confined to the nanoscale.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#usedAntisolvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">used antisolvent</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a synthesis process to the material playing the antisolvent role in that process.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#SynthesisProcess"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasTransformationType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has transformation type</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a concrete chemical transformation to the transformation procedure type it instantiates.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#ChemicalTransformation"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#ChemicalTransformationType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#AnionExchange">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ChemicalTransformationType"/>
+    <rdfs:label xml:lang="en">anion exchange</rdfs:label>
+    <rdfs:comment xml:lang="en">A post-synthetic transformation that replaces the anions of a crystal, such as halide exchange in a perovskite nanocrystal, while keeping its framework.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#AgingInfluenceOnSuperradiance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Aging influence on superradiance</rdfs:label>
+    <rdfs:comment xml:lang="en">A time-dependent effect in which sample aging affects superradiance-related observable properties, such as intensity, lifetime, emission rate, or cooperative emission behavior.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#AgingEffect"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#temporalResolution">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"/>
+    <rdfs:label xml:lang="en">temporal resolution</rdfs:label>
+    <rdfs:comment xml:lang="en">The shortest time interval the instrument can resolve.</rdfs:comment>
+    <skos:altLabel xml:lang="en">time resolution</skos:altLabel>
+    <skos:broader rdf:resource="https://growgraph.dev/ontologies/observation#time"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasLuminescentImpurity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has luminescent impurity</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a nanocrystal superlattice sample to a luminescent impurity it contains.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#NanocrystalSuperlatticeSample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#LuminescentImpurity"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/matsci#hasImpurity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#absorptionCoefficientProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">absorption coefficient</rdfs:label>
+    <rdfs:comment xml:lang="en">How strongly a material absorbs light per unit path length at a given wavelength.</rdfs:comment>
+    <skos:altLabel xml:lang="en">optical absorption coefficient</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#transformsSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">transforms sample</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a chemical transformation step to the concrete sample it operates on.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#ChemicalTransformation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#plPeakWavelengthProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">PL peak wavelength</rdfs:label>
+    <rdfs:comment xml:lang="en">The wavelength at which a photoluminescence spectrum peaks.</rdfs:comment>
+    <skos:altLabel xml:lang="en">emission peak wavelength</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#excitationWavelength">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"/>
+    <rdfs:label xml:lang="en">excitation wavelength</rdfs:label>
+    <rdfs:comment xml:lang="en">The wavelength of the light used to excite the sample.</rdfs:comment>
+    <skos:altLabel xml:lang="en">pump wavelength</skos:altLabel>
+    <skos:altLabel xml:lang="en">laser wavelength</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#twoDimensional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#DimensionalityValue"/>
+    <rdfs:label xml:lang="en">two-dimensional</rdfs:label>
+    <rdfs:comment xml:lang="en">Extended in two dimensions and confined in one, as a nanoplatelet or nanosheet.</rdfs:comment>
+    <skos:notation>2D</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasPurity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has purity</rdfs:label>
+    <rdfs:comment xml:lang="en">Stated purity of the portion (e.g. 99.9 %) as a qudt:QuantityValue.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#MaterialPortion"/>
+    <rdfs:range rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#LED">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OptoelectronicApplication"/>
+    <rdfs:label xml:lang="en">light-emitting diode</rdfs:label>
+    <rdfs:comment xml:lang="en">A light-emitting diode: a device that emits light when an electric current flows through it.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#SynthesisMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Synthesis method</rdfs:label>
+    <rdfs:comment xml:lang="en">A synthesis procedure type.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Procedure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#SelfAssemblyTechnique">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Self-assembly technique</rdfs:label>
+    <rdfs:comment xml:lang="en">A procedure type used to organize nanocrystals into superlattices.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#AssemblyMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasImpurity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has impurity</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a superlattice sample to a material that occurs as an impurity in that context.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#NanocrystalSuperlatticeSample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Impurity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#ActuatingEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Actuating equipment</rdfs:label>
+    <rdfs:comment xml:lang="en">Processing equipment that acts on a sample or process, such as a hotplate, spin coater, furnace or syringe pump.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#ProcessingEquipment"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Actuator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#NanocrystalSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Nanocrystal sample</rdfs:label>
+    <skos:altLabel xml:lang="en">nanocrystal</skos:altLabel>
+    <skos:altLabel xml:lang="en">quantum dot</skos:altLabel>
+    <skos:notation>NC</skos:notation>
+    <skos:notation>QD</skos:notation>
+    <rdfs:comment xml:lang="en">Concrete nanocrystal sample.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#AssemblyStructure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Assembly structure</rdfs:label>
+    <rdfs:comment xml:lang="en">The structure that results from assembling nanocrystals, such as an ordered superlattice or a disordered aggregate.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeMorphologyState"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#oleylammoniumBromide">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">oleylammonium bromide</rdfs:label>
+    <skos:notation>C18H38BrN</skos:notation>
+    <skos:notation>OABr</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#StructuralCharacterizationMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Structural characterization method</rdfs:label>
+    <rdfs:comment xml:lang="en">A characterization method that probes crystal or atomic structure, such as X-ray diffraction.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#CharacterizationMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#zeroDimensional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#DimensionalityValue"/>
+    <rdfs:label xml:lang="en">zero-dimensional</rdfs:label>
+    <rdfs:comment xml:lang="en">Confined in all three dimensions, as a quantum dot or small cube-shaped nanocrystal.</rdfs:comment>
+    <skos:notation>0D</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasInputSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has input sample</rdfs:label>
+    <rdfs:comment xml:lang="en">Sample-flavored convenience subproperty of obs:hasInputEntity, narrowed to sosa:Sample.  Use this at the matsci layer instead of obs:hasInputEntity directly.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/observation#hasInputEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasConstituentNanocrystalSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has constituent nanocrystal sample</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a superlattice sample to a nanocrystal sample it is built from.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeSample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#NanocrystalSample"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#SynthesisProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Synthesis process</rdfs:label>
+    <rdfs:comment xml:lang="en">A concrete execution of a synthesis method.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#producesAssemblyStructure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">produces assembly structure</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an assembly process to the assembly structure it produces.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#AssemblyProcess"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#AssemblyStructure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Raman">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"/>
+    <rdfs:label xml:lang="en">Raman spectroscopy</rdfs:label>
+    <rdfs:comment xml:lang="en">Measuring inelastically scattered light to probe the vibrational modes and phonons of a sample.</rdfs:comment>
+    <skos:altLabel xml:lang="en">Raman scattering</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#exhibitsPhenomenon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">exhibits phenomenon</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a sample to a physical phenomenon it exhibits.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#solvothermal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#SynthesisMethod"/>
+    <rdfs:label xml:lang="en">solvothermal synthesis</rdfs:label>
+    <rdfs:comment xml:lang="en">Synthesis in a sealed vessel in which the solvent is heated above its boiling point.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasSuperlatticeMorphology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has superlattice morphology</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a superlattice sample to its superlattice morphology state.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeSample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeMorphologyState"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/matsci#hasMorphology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#thicknessProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"/>
+    <rdfs:label xml:lang="en">thickness</rdfs:label>
+    <rdfs:comment xml:lang="en">The smallest dimension of a plate-like particle or film; the observable property behind the matsci:hasThickness shortcut.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#ProcessingEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Processing equipment</rdfs:label>
+    <rdfs:comment xml:lang="en">Equipment used to make or treat a sample, as opposed to measuring it.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#Equipment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasOutputMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has output material</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a process to the abstract material kind it targets as output.  For the concrete produced sample use matsci:hasOutputSample.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Doping">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ChemicalTransformationType"/>
+    <rdfs:label xml:lang="en">doping</rdfs:label>
+    <rdfs:comment xml:lang="en">A transformation that introduces a small amount of a foreign element into a host crystal to change its properties.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#oleicAcid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">oleic acid</rdfs:label>
+    <skos:notation>OA</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#coherenceTimeProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"/>
+    <rdfs:label xml:lang="en">coherence time</rdfs:label>
+    <rdfs:comment xml:lang="en">The time over which an optical excitation keeps a fixed phase relationship.</rdfs:comment>
+    <skos:altLabel xml:lang="en">temporal coherence time</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Absorption">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"/>
+    <rdfs:label xml:lang="en">UV-vis absorption</rdfs:label>
+    <rdfs:comment xml:lang="en">UV-vis absorption spectroscopy: measuring how much ultraviolet and visible light a sample absorbs across wavelengths, giving the band edge and excitonic features.</rdfs:comment>
+    <skos:altLabel xml:lang="en">absorption</skos:altLabel>
+    <skos:altLabel xml:lang="en">UV-visible absorption spectroscopy</skos:altLabel>
+    <skos:notation>UV-vis</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#octylamine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">octylamine</rdfs:label>
+    <skos:altLabel xml:lang="en">1-aminooctane</skos:altLabel>
+    <skos:altLabel xml:lang="en">octan-1-amine</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasEdgeLength">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has edge length</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a nanocrystal morphology state to a quantity value for edge length.  The value may be a qqval:QualifiedQuantityValue when the measurement carries an epistemic qualifier.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#NanocrystalMorphologyState"/>
+    <rdfs:range rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#bleachCrossSectionProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">bleach cross-section</rdfs:label>
+    <rdfs:comment xml:lang="en">The cross-section of the ground-state bleach in transient absorption, relating bleach amplitude to the density of excited carriers.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Reflectance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"/>
+    <rdfs:label xml:lang="en">reflectance</rdfs:label>
+    <rdfs:comment xml:lang="en">An optical method measuring the fraction of incident light a sample reflects across wavelengths.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#packingMotifProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"/>
+    <rdfs:label xml:lang="en">packing motif</rdfs:label>
+    <rdfs:comment xml:lang="en">How nanocrystals are arranged relative to their neighbours in an assembly.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#stokesShiftProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">Stokes shift</rdfs:label>
+    <rdfs:comment xml:lang="en">The energy or wavelength difference between the absorption maximum and the emission maximum.</rdfs:comment>
+    <skos:altLabel xml:lang="en">Stokes-shifted emission</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#usedCharacterizationEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">used characterization equipment</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a characterization process to the equipment used to measure in it.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#CharacterizationProcess"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#CharacterizationEquipment"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/matsci#usedEquipment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#fccSuperlattice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue"/>
+    <rdfs:label xml:lang="en">face-centred cubic</rdfs:label>
+    <skos:altLabel xml:lang="en">face-centered cubic</skos:altLabel>
+    <rdfs:comment xml:lang="en">A superlattice with nanocrystals on the corners and face centres of a cube.</rdfs:comment>
+    <skos:notation>fcc</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#FacetExposureValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Facet exposure value</rdfs:label>
+    <rdfs:comment xml:lang="en">A categorical value naming a crystal facet exposed at the surface of a particle, by its Miller indices.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observable collective emission property</rdfs:label>
+    <rdfs:comment xml:lang="en">An observable property used to characterize collective emission phenomena such as superfluorescence or superradiance.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#isCompatibleWithSolvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">is compatible with solvent</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a nanocrystal superlattice sample to a material that acts as a compatible solvent.  Range is matsci:Material following the role-based redesign.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#NanocrystalSuperlatticeSample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#superfluorescenceIntensityProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty"/>
+    <rdfs:label xml:lang="en">superfluorescence intensity</rdfs:label>
+    <rdfs:comment xml:lang="en">The peak intensity of a superfluorescent burst.</rdfs:comment>
+    <skos:altLabel xml:lang="en">SF intensity</skos:altLabel>
+    <matsci:associatedWithPhenomenon rdf:resource="https://growgraph.dev/ontologies/matsci#Superfluorescence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasInputMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has input material</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a process to the abstract material kind it consumes, for recipe or provenance tracking.  For concrete sample-level traceability use matsci:hasInputSample.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hcpSuperlattice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue"/>
+    <rdfs:label xml:lang="en">hexagonal close-packed</rdfs:label>
+    <rdfs:comment xml:lang="en">A superlattice of hexagonal close-packed layers of nanocrystals stacked ABAB.</rdfs:comment>
+    <skos:notation>hcp</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#vacuumAgedEntityState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#EntityLifecycleState"/>
+    <rdfs:label xml:lang="en">vacuum-aged</rdfs:label>
+    <rdfs:comment xml:lang="en">The state of an entity after aging under vacuum.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#AntisolventRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Antisolvent role</rdfs:label>
+    <rdfs:comment xml:lang="en">Role realized when a material triggers precipitation by reducing solubility of a target species.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#MaterialRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasAmount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has amount</rdfs:label>
+    <rdfs:comment xml:lang="en">Quantified amount of the portion (mass, volume, or amount of substance) as a qudt:QuantityValue with verbatim source value and unit.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#MaterialPortion"/>
+    <rdfs:range rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#excitationFluence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"/>
+    <rdfs:label xml:lang="en">excitation fluence</rdfs:label>
+    <rdfs:comment xml:lang="en">The excitation energy delivered per unit area in one pulse.</rdfs:comment>
+    <skos:altLabel xml:lang="en">pump fluence</skos:altLabel>
+    <skos:altLabel xml:lang="en">laser fluence</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#LuminescentImpurity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Luminescent impurity</rdfs:label>
+    <rdfs:comment xml:lang="en">An impurity that emits light, and so can contribute to a measured emission spectrum.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#Impurity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#MaterialPortion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Material portion</rdfs:label>
+    <rdfs:comment xml:lang="en">A concrete quantified portion of a material used or produced in a
+        process, as stated in a recipe or methods section (e.g. "2 mL of oleic
+        acid, 90%, Sigma-Aldrich").</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Carries amount, purity and supplier via matsci:hasAmount /
+        matsci:hasPurity / matsci:hasSupplierName; the material kind is linked
+        via matsci:isPortionOfMaterial.</skos:scopeNote>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/FeatureOfInterest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#nitrogenAtmosphere">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeConditionValue"/>
+    <rdfs:label xml:lang="en">nitrogen atmosphere</rdfs:label>
+    <rdfs:comment xml:lang="en">Dry nitrogen gas as an inert surrounding atmosphere, as in a glovebox.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#CharacterizationEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Characterization equipment</rdfs:label>
+    <rdfs:comment xml:lang="en">Scientific equipment used in a characterization process.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#Equipment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#energyTransferTimeProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"/>
+    <rdfs:label xml:lang="en">energy transfer time</rdfs:label>
+    <rdfs:comment xml:lang="en">The time for excitation energy to transfer from a donor to an acceptor, as in Förster resonance energy transfer.</rdfs:comment>
+    <skos:altLabel xml:lang="en">FRET time</skos:altLabel>
+    <skos:altLabel xml:lang="en">FRET lifetime</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#acceleratingVoltage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"/>
+    <rdfs:label xml:lang="en">accelerating voltage</rdfs:label>
+    <rdfs:comment xml:lang="en">Electron-beam accelerating voltage of a microscope (e.g. 200 kV).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#PhotonPropagationEffect">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Photon propagation effect</rdfs:label>
+    <rdfs:comment xml:lang="en">A physical phenomenon in how light travels through a sample, such as waveguiding or scattering.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasPhotonPropagationEffect">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has photon propagation effect</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a nanocrystal superlattice sample to a photon propagation effect it exhibits.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#NanocrystalSuperlatticeSample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#PhotonPropagationEffect"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/matsci#exhibitsPhenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#relaxationTimeProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"/>
+    <rdfs:label xml:lang="en">relaxation time</rdfs:label>
+    <rdfs:comment xml:lang="en">The time constant with which an excited system returns towards equilibrium.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#MorphologyState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Morphology state</rdfs:label>
+    <rdfs:comment xml:lang="en">An intrinsic quality of a sample describing its morphological
+        characteristics.  Inheres in the sample bearer.
+        Grounded in BFO Quality (obo:BFO_0000019).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#bccSuperlattice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue"/>
+    <rdfs:label xml:lang="en">body-centred cubic</rdfs:label>
+    <skos:altLabel xml:lang="en">body-centered cubic</skos:altLabel>
+    <rdfs:comment xml:lang="en">A superlattice with nanocrystals on the corners and the body centre of a cube.</rdfs:comment>
+    <skos:notation>bcc</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#XRD">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#StructuralCharacterizationMethod"/>
+    <rdfs:label xml:lang="en">X-ray diffraction</rdfs:label>
+    <rdfs:comment xml:lang="en">X-ray diffraction: measuring diffracted X-ray intensity against angle to identify crystal structure and phase.</rdfs:comment>
+    <skos:notation>XRD</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#gFactorProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">exciton g-factor</rdfs:label>
+    <rdfs:comment xml:lang="en">How strongly an exciton's energy levels split in a magnetic field.</rdfs:comment>
+    <skos:altLabel xml:lang="en">Landé g-factor</skos:altLabel>
+    <skos:altLabel xml:lang="en">g factor</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#usedEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">used equipment</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a process to any piece of equipment used in it.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Equipment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#PackingMotifValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Packing motif value</rdfs:label>
+    <rdfs:comment xml:lang="en">A categorical value for how nanocrystals are arranged relative to their neighbours in an assembly.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Open vocabulary with no fixed members: name the motif the source
+        states, as an individual of this class.</skos:scopeNote>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasShapeValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has shape value</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a morphology state to the shape of its particles.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#MorphologyState"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#ShapeValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasDimensionalityValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has dimensionality value</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a morphology state to its morphological dimensionality.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#MorphologyState"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#DimensionalityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#LigandRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Ligand role</rdfs:label>
+    <rdfs:comment xml:lang="en">Role realized when a material coordinates to a surface or metal centre in a synthesis process.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#MaterialRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#facet110">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#FacetExposureValue"/>
+    <rdfs:label xml:lang="en">{110} facet</rdfs:label>
+    <rdfs:comment xml:lang="en">The {110} family of crystal planes, as a facet exposed at a particle surface.</rdfs:comment>
+    <skos:notation>{110}</skos:notation>
+    <skos:notation>(110)</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#quantumYieldProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">quantum yield</rdfs:label>
+    <rdfs:comment xml:lang="en">The fraction of absorbed photons that are re-emitted as photoluminescence.</rdfs:comment>
+    <skos:altLabel xml:lang="en">photoluminescence quantum yield</skos:altLabel>
+    <skos:altLabel xml:lang="en">PL quantum yield</skos:altLabel>
+    <skos:notation>PLQY</skos:notation>
+    <skos:notation>QY</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#dimensionalityProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"/>
+    <rdfs:label xml:lang="en">morphological dimensionality</rdfs:label>
+    <skos:altLabel xml:lang="en">dimensionality</skos:altLabel>
+    <rdfs:comment xml:lang="en">How many dimensions of a sample's morphology are extended rather than confined to the nanoscale, as in 0D dots or 2D platelets; distinct from a perovskite's framework dimensionality.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#bandgapProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">bandgap</rdfs:label>
+    <skos:altLabel xml:lang="en">band gap</skos:altLabel>
+    <skos:altLabel xml:lang="en">optical bandgap</skos:altLabel>
+    <skos:notation>Eg</skos:notation>
+    <rdfs:comment xml:lang="en">The bandgap of a material, as an observable property of an observation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#superfluorescenceDelayTimeProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"/>
+    <rdfs:label xml:lang="en">superfluorescence delay time</rdfs:label>
+    <rdfs:comment xml:lang="en">The delay between excitation and the peak of a superfluorescent burst.</rdfs:comment>
+    <skos:altLabel xml:lang="en">SF delay time</skos:altLabel>
+    <skos:altLabel xml:lang="en">burst delay time</skos:altLabel>
+    <matsci:associatedWithPhenomenon rdf:resource="https://growgraph.dev/ontologies/matsci#Superfluorescence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#SuperlatticeSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Superlattice sample</rdfs:label>
+    <skos:altLabel xml:lang="en">superlattice</skos:altLabel>
+    <skos:notation>SL</skos:notation>
+    <rdfs:comment xml:lang="en">Concrete superlattice sample.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#LARP">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#SynthesisMethod"/>
+    <rdfs:label xml:lang="en">ligand-assisted reprecipitation</rdfs:label>
+    <rdfs:comment xml:lang="en">Room-temperature synthesis in which a precursor solution is injected into a poor solvent containing ligands, so that nanocrystals precipitate.</rdfs:comment>
+    <skos:notation>LARP</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#derivedFromObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">derived from observation</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an interpreted state description to the observation supporting it.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#MorphologyState"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Observation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">matsci</rdfs:label>
+    <dcterms:creator>growgraph.dev</dcterms:creator>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:comment xml:lang="en">General materials-science vocabulary: materials, samples, synthesis,
+        characterization, morphology, and observable properties. Layers on
+        observation and lifecycle; quantitative results are bare
+        qudt:QuantityValue.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Domain extension layer for observation / lifecycle: subclasses
+        obs:Process, obs:PhysicalPhenomenon, life:LifecycleProcess and
+        life:ObservableTemporalProperty, and subproperties the generic
+        entity-of-interest properties. matsci:Material, matsci:MaterialRole and
+        the *Method / *Process / *Value controlled vocabularies are open for
+        extension.</skos:scopeNote>
+    <owl:versionIRI rdf:resource="https://growgraph.dev/ontologies/matsci/7.0.0"/>
+    <owl:imports rdf:resource="https://growgraph.dev/ontologies/observation"/>
+    <owl:imports rdf:resource="https://growgraph.dev/ontologies/lifecycle"/>
+    <owl:imports rdf:resource="https://growgraph.dev/ontologies/qqval"/>
+    <owl:imports rdf:resource="https://www.w3.org/ns/sosa/sosa.ttl"/>
+    <owl:imports rdf:resource="http://www.w3.org/ns/ssn/"/>
+    <owl:imports rdf:resource="http://qudt.org/3.1.4/schema/facade/qudt"/>
+    <owl:imports rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+    <owl:versionInfo>7.0.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#exhibitsQuantumConfinement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">exhibits quantum confinement</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a nanocrystal sample to the quantum confinement it exhibits.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#NanocrystalSample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#QuantumConfinement"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/matsci#exhibitsPhenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#wire">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ShapeValue"/>
+    <rdfs:label xml:lang="en">wire</rdfs:label>
+    <rdfs:comment xml:lang="en">A strongly elongated particle, as a nanowire.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hotInjection">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#SynthesisMethod"/>
+    <rdfs:label xml:lang="en">hot-injection synthesis</rdfs:label>
+    <rdfs:comment xml:lang="en">Synthesis in which precursors are injected rapidly into a hot solution of the other precursors and ligands, separating nucleation from growth.</rdfs:comment>
+    <skos:altLabel xml:lang="en">hot injection</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasPackingMotifValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has packing motif value</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a morphology state to the packing motif of its nanocrystals.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#MorphologyState"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#PackingMotifValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Photoluminescence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"/>
+    <rdfs:label xml:lang="en">photoluminescence spectroscopy</rdfs:label>
+    <skos:altLabel xml:lang="en">photoluminescence</skos:altLabel>
+    <skos:notation>PL</skos:notation>
+    <rdfs:comment xml:lang="en">Recording the light a sample emits after optical excitation, as a spectrum of emission intensity against wavelength.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#repetitionRate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"/>
+    <rdfs:label xml:lang="en">repetition rate</rdfs:label>
+    <rdfs:comment xml:lang="en">The number of pulses a pulsed light source emits per second.</rdfs:comment>
+    <skos:altLabel xml:lang="en">laser repetition rate</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasApplication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has application</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a material to an application it is used or proposed for.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Application"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#oscillatorStrengthProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">oscillator strength</rdfs:label>
+    <rdfs:comment xml:lang="en">A dimensionless measure of how strongly an optical transition couples to light.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#superfluorescenceLifetimeProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"/>
+    <rdfs:label xml:lang="en">superfluorescence lifetime</rdfs:label>
+    <rdfs:comment xml:lang="en">The decay time of a superfluorescent burst.</rdfs:comment>
+    <skos:altLabel xml:lang="en">SF lifetime</skos:altLabel>
+    <matsci:associatedWithPhenomenon rdf:resource="https://growgraph.dev/ontologies/matsci#Superfluorescence"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#TA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"/>
+    <rdfs:label xml:lang="en">transient absorption</rdfs:label>
+    <rdfs:comment xml:lang="en">Transient absorption: pump-probe spectroscopy measuring the change in absorption after an excitation pulse as a function of delay.</rdfs:comment>
+    <skos:altLabel xml:lang="en">pump-probe spectroscopy</skos:altLabel>
+    <skos:altLabel xml:lang="en">pump-probe</skos:altLabel>
+    <skos:notation>TA</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#urbachEnergyProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">Urbach energy</rdfs:label>
+    <rdfs:comment xml:lang="en">The energy width of the exponential absorption tail below the band edge, a measure of disorder.</rdfs:comment>
+    <skos:altLabel xml:lang="en">Urbach tail energy</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#radiativeDurationProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"/>
+    <rdfs:label xml:lang="en">radiative duration</rdfs:label>
+    <rdfs:comment xml:lang="en">The duration of a radiative emission event, such as the width of a collective emission burst.</rdfs:comment>
+    <skos:altLabel xml:lang="en">radiative time</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#acetonitrile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">acetonitrile</rdfs:label>
+    <skos:notation>ACN</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#usedLigand">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">used ligand</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a synthesis process to the material playing the ligand role in that process.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#SynthesisProcess"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Memristor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Application"/>
+    <rdfs:label xml:lang="en">memristor</rdfs:label>
+    <rdfs:comment xml:lang="en">A resistive memory device whose resistance depends on the history of the voltage applied to it.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasInputPortion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has input portion</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a process to a quantified material portion it consumes. Complements matsci:hasInputMaterial (abstract kind) with recipe-level amounts.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#MaterialPortion"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/observation#hasInputEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#QuantumConfinement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Quantum confinement</rdfs:label>
+    <rdfs:comment xml:lang="en">A disposition of a nanocrystal whereby quantum mechanical boundary
+        conditions restrict charge-carrier wavefunctions.  Realised during
+        optical characterization.
+        Grounded in BFO Disposition (obo:BFO_0000016).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"/>
+    <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Optical characterization method</rdfs:label>
+    <rdfs:comment xml:lang="en">A characterization method that probes a sample with light, such as absorption, photoluminescence or Raman spectroscopy.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#CharacterizationMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#facet100">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#FacetExposureValue"/>
+    <rdfs:label xml:lang="en">{100} facet</rdfs:label>
+    <rdfs:comment xml:lang="en">The {100} family of crystal planes, as a facet exposed at a particle surface.</rdfs:comment>
+    <skos:notation>{100}</skos:notation>
+    <skos:notation>(100)</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasSuperlatticeSymmetryValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has superlattice symmetry value</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a superlattice morphology state to its lattice symmetry.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeMorphologyState"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#PLE">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"/>
+    <rdfs:label xml:lang="en">photoluminescence excitation</rdfs:label>
+    <rdfs:comment xml:lang="en">Photoluminescence excitation: recording emission at a fixed wavelength while scanning the excitation wavelength.</rdfs:comment>
+    <skos:notation>PLE</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#SolarCell">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OptoelectronicApplication"/>
+    <rdfs:label xml:lang="en">solar cell</rdfs:label>
+    <rdfs:comment xml:lang="en">A photovoltaic device that converts sunlight into electrical power.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasNanocrystalMorphology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has nanocrystal morphology</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a nanocrystal sample to its nanocrystal morphology state.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#NanocrystalSample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#NanocrystalMorphologyState"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/matsci#hasMorphology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#stimulatedEmissionCrossSectionProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">stimulated emission cross-section</rdfs:label>
+    <rdfs:comment xml:lang="en">The cross-section for stimulated emission, relating optical gain to the density of excited carriers.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#CharacterizationSensor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Characterization sensor</rdfs:label>
+    <rdfs:comment xml:lang="en">Characterization equipment that senses a signal from a sample, such as a spectrometer, detector or diffractometer.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#CharacterizationEquipment"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#associatedWithPhenomenon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">associated with phenomenon</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an observation, time-dependent effect, or observable property to the physical phenomenon it characterizes or affects.</rdfs:comment>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#usedSolvent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">used solvent</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a synthesis process to the material playing the solvent role in that process.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#SynthesisProcess"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#pulseDuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"/>
+    <rdfs:label xml:lang="en">pulse duration</rdfs:label>
+    <rdfs:comment xml:lang="en">Temporal width of an excitation, pump, or probe pulse, as configured on the source.</rdfs:comment>
+    <skos:altLabel xml:lang="en">pulse width</skos:altLabel>
+    <skos:broader rdf:resource="https://growgraph.dev/ontologies/observation#time"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observable morphology property</rdfs:label>
+    <rdfs:comment xml:lang="en">An observable property of a sample's morphology, such as shape, edge length, thickness or packing.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#oneDimensional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#DimensionalityValue"/>
+    <rdfs:label xml:lang="en">one-dimensional</rdfs:label>
+    <rdfs:comment xml:lang="en">Extended in one dimension and confined in two, as a nanorod or nanowire.</rdfs:comment>
+    <skos:notation>1D</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#decayTimeProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"/>
+    <rdfs:label xml:lang="en">decay time</rdfs:label>
+    <rdfs:comment xml:lang="en">The time constant of one decay component of a signal after excitation, such as emission or induced absorption.</rdfs:comment>
+    <skos:altLabel xml:lang="en">decay lifetime</skos:altLabel>
+    <skos:altLabel xml:lang="en">decay component</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#carrierCoolingTimeProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"/>
+    <rdfs:label xml:lang="en">carrier cooling time</rdfs:label>
+    <rdfs:comment xml:lang="en">The time hot charge carriers take to relax to the band edge after excitation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#shapeProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"/>
+    <rdfs:label xml:lang="en">shape</rdfs:label>
+    <rdfs:comment xml:lang="en">The geometric shape of a particle, such as plate, rod or wire.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#superradianceLifetimeProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"/>
+    <rdfs:label xml:lang="en">superradiance lifetime</rdfs:label>
+    <rdfs:comment xml:lang="en">The decay time of superradiant emission, shorter than that of independent emitters.</rdfs:comment>
+    <skos:altLabel xml:lang="en">SR lifetime</skos:altLabel>
+    <matsci:associatedWithPhenomenon rdf:resource="https://growgraph.dev/ontologies/matsci#Superradiance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#describesMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">describes material</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a concrete sample to the material concept it instantiates.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#ChemicalTransformationType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Chemical transformation type</rdfs:label>
+    <rdfs:comment xml:lang="en">A transformation procedure type, such as anion exchange, cation exchange, doping, or ligand exchange.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Procedure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasThickness">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has thickness</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a nanocrystal morphology state to a quantity value for thickness.  The value may be a qqval:QualifiedQuantityValue when the measurement carries an epistemic qualifier.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#NanocrystalMorphologyState"/>
+    <rdfs:range rdf:resource="http://qudt.org/schema/qudt/QuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#dmf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">DMF</rdfs:label>
+    <skos:altLabel xml:lang="en">dimethylformamide</skos:altLabel>
+    <skos:notation>DMF</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#OptoelectronicApplication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Optoelectronic application</rdfs:label>
+    <rdfs:comment xml:lang="en">An application that converts between light and electricity, such as a solar cell, LED or laser.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#Application"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#ShapeValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Shape value</rdfs:label>
+    <rdfs:comment xml:lang="en">A categorical value naming the geometric shape of a particle, such as plate, rod or wire.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#generatedObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">generated observation</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a characterization process to an observation it produced.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#CharacterizationProcess"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/observation#Observation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#lifetimeProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#ObservableTransientTemporalProperty"/>
+    <rdfs:label xml:lang="en">photoluminescence lifetime</rdfs:label>
+    <skos:altLabel xml:lang="en">PL lifetime</skos:altLabel>
+    <skos:altLabel xml:lang="en">lifetime</skos:altLabel>
+    <rdfs:comment xml:lang="en">The characteristic time over which photoluminescence decays after pulsed excitation.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#CharacterizationMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Characterization method</rdfs:label>
+    <rdfs:comment xml:lang="en">A characterization procedure type.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Procedure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#CationExchange">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ChemicalTransformationType"/>
+    <rdfs:label xml:lang="en">cation exchange</rdfs:label>
+    <rdfs:comment xml:lang="en">A post-synthetic transformation that replaces the cations of a crystal while keeping its anion framework.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#numericalAperture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"/>
+    <rdfs:label xml:lang="en">numerical aperture</rdfs:label>
+    <rdfs:comment xml:lang="en">The numerical aperture of the objective, which sets light collection and spatial resolution.</rdfs:comment>
+    <skos:notation>NA</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#PolarizationResolvedPL">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"/>
+    <rdfs:label xml:lang="en">polarization-resolved photoluminescence</rdfs:label>
+    <rdfs:comment xml:lang="en">Photoluminescence recorded as a function of polarization, revealing emission anisotropy and dipole orientation.</rdfs:comment>
+    <skos:altLabel xml:lang="en">polarization-resolved PL</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#oleylamine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">oleylamine</rdfs:label>
+    <skos:notation>OLA</skos:notation>
+    <skos:notation>OAm</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#usesSelfAssemblyTechnique">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">uses self-assembly technique</rdfs:label>
+    <rdfs:comment xml:lang="en">Links an assembly process to the self-assembly technique it follows.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#AssemblyProcess"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#SelfAssemblyTechnique"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Equipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Equipment</rdfs:label>
+    <rdfs:comment xml:lang="en">Generic scientific equipment used in synthesis, sampling, processing, or characterization workflows.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/ssn/System"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Observable material property</rdfs:label>
+    <rdfs:comment xml:lang="en">An observable property of a material, such as bandgap, quantum yield or refractive index, measured by an observation.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+    <owl:disjointWith rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#ChemicalTransformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Chemical transformation</rdfs:label>
+    <rdfs:comment xml:lang="en">A concrete transformation step occurring during a synthesis or post-synthetic process.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Superfluorescence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Superfluorescence</rdfs:label>
+    <skos:altLabel xml:lang="en">superfluorescent emission</skos:altLabel>
+    <skos:notation>SF</skos:notation>
+    <rdfs:comment xml:lang="en">A collective emission phenomenon characterized by delayed, correlated, burst-like emission from an ensemble of excited emitters.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#CollectiveEmissionPhenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#derivedFromSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">derived from sample</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a sample to an earlier sample it was physically derived from --
+        an aliquot, aged specimen, or post-treatment product of the same
+        experimental material.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Use this to connect observations at different time points or
+        processing stages to a shared physical specimen, rather than minting
+        unrelated sample instances.</skos:scopeNote>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#AssemblyMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Assembly method</rdfs:label>
+    <rdfs:comment xml:lang="en">An assembly procedure type.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Procedure"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#TRPL">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"/>
+    <rdfs:label xml:lang="en">time-resolved photoluminescence</rdfs:label>
+    <rdfs:comment xml:lang="en">Time-resolved photoluminescence: recording emission intensity over time after a short excitation pulse, giving decay lifetimes.</rdfs:comment>
+    <skos:altLabel xml:lang="en">time-resolved PL</skos:altLabel>
+    <skos:notation>TRPL</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#SolventRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Solvent role</rdfs:label>
+    <rdfs:comment xml:lang="en">Role realized when a material dissolves or disperses another substance in a synthesis process.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#MaterialRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#BulkSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Bulk sample</rdfs:label>
+    <rdfs:comment xml:lang="en">Concrete bulk material sample.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#AgingInfluenceOnSuperfluorescence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Aging influence on superfluorescence</rdfs:label>
+    <rdfs:comment xml:lang="en">A time-dependent effect in which sample aging affects superfluorescence-related observable properties, such as intensity, delay time, lifetime, threshold, or emission dynamics.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/lifecycle#AgingEffect"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#plate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ShapeValue"/>
+    <rdfs:label xml:lang="en">plate</rdfs:label>
+    <rdfs:comment xml:lang="en">A flat particle much wider than it is thick, as a nanoplatelet.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#spectralResolution">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"/>
+    <rdfs:label xml:lang="en">spectral resolution</rdfs:label>
+    <rdfs:comment xml:lang="en">The smallest wavelength or energy difference the instrument can resolve.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#fwhmProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">full width at half maximum</rdfs:label>
+    <rdfs:comment xml:lang="en">The width of a spectral peak at half its maximum height, the usual measure of emission linewidth.</rdfs:comment>
+    <skos:altLabel xml:lang="en">linewidth</skos:altLabel>
+    <skos:altLabel xml:lang="en">emission linewidth</skos:altLabel>
+    <skos:notation>FWHM</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#refractiveIndexProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">refractive index</rdfs:label>
+    <rdfs:comment xml:lang="en">The ratio of the speed of light in vacuum to its speed in the material.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#isPortionOfMaterial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">is portion of material</rdfs:label>
+    <rdfs:comment xml:lang="en">The material kind this portion is a quantified amount of.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#MaterialPortion"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#vacuum">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeConditionValue"/>
+    <rdfs:label xml:lang="en">vacuum</rdfs:label>
+    <rdfs:comment xml:lang="en">A reduced-pressure environment from which the surrounding gas has been removed.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#threeDimensional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#DimensionalityValue"/>
+    <rdfs:label xml:lang="en">three-dimensional</rdfs:label>
+    <rdfs:comment xml:lang="en">Not confined in any dimension at the nanoscale, as a bulk crystal or large grain.</rdfs:comment>
+    <skos:notation>3D</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#SuperlatticeMorphologyState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Superlattice morphology state</rdfs:label>
+    <rdfs:comment xml:lang="en">The morphology of a superlattice sample: its symmetry, packing and the arrangement of its constituent nanocrystals.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#MorphologyState"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasTransformationStep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has transformation step</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a concrete process to a concrete chemical transformation step.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#ChemicalTransformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#ElectronicCharacterizationMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Electronic characterization method</rdfs:label>
+    <rdfs:comment xml:lang="en">A characterization method that probes electronic or charge-transport properties, such as conductivity, mobility or work function.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#CharacterizationMethod"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#octadecene">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">octadecene</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#usedProcessingEquipment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">used processing equipment</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a process to equipment used to make or treat a sample in it.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#ProcessingEquipment"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/matsci#usedEquipment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasFacetExposureValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has facet exposure value</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a morphology state to a crystal facet exposed at the particle surface.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#MorphologyState"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#FacetExposureValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#simpleCubicSuperlattice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue"/>
+    <rdfs:label xml:lang="en">simple cubic</rdfs:label>
+    <rdfs:comment xml:lang="en">A superlattice whose nanocrystals sit on the corners of a cube.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#AssemblyProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Assembly process</rdfs:label>
+    <rdfs:comment xml:lang="en">A concrete execution of an assembly method.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#biexcitonBindingEnergyProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">biexciton binding energy</rdfs:label>
+    <rdfs:comment xml:lang="en">The energy by which a bound pair of excitons lies below two free excitons.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#superlatticeSymmetryProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"/>
+    <rdfs:label xml:lang="en">superlattice symmetry</rdfs:label>
+    <rdfs:comment xml:lang="en">The lattice symmetry of a nanocrystal superlattice.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#acetone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">acetone</rdfs:label>
+    <skos:altLabel xml:lang="en">propanone</skos:altLabel>
+    <skos:altLabel xml:lang="en">2-propanone</skos:altLabel>
+    <skos:altLabel xml:lang="en">dimethyl ketone</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Laser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OptoelectronicApplication"/>
+    <rdfs:label xml:lang="en">laser</rdfs:label>
+    <rdfs:comment xml:lang="en">A device that emits coherent light by stimulated emission, with the material as gain medium.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasValueRange">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has value range</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a morphology state to a quantitative interval, represented as a
+        qqval:QuantityRange whose bounds are independent qudt:QuantityValue
+        nodes.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">For compact same-unit ranges prefer a qqval:QualifiedQuantityValue
+        result with numericLowerBound and numericUpperBound populated; reserve
+        QuantityRange for bounds carrying independent units or provenance.</skos:scopeNote>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#MorphologyState"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/qqval#QuantityRange"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#facet111">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#FacetExposureValue"/>
+    <rdfs:label xml:lang="en">{111} facet</rdfs:label>
+    <rdfs:comment xml:lang="en">The {111} family of crystal planes, as a facet exposed at a particle surface.</rdfs:comment>
+    <skos:notation>{111}</skos:notation>
+    <skos:notation>(111)</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#NanocrystalMorphologyState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Nanocrystal morphology state</rdfs:label>
+    <rdfs:comment xml:lang="en">The morphology of a nanocrystal sample: its shape, size, exposed facets and dimensionality.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#MorphologyState"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hexane">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">hexane</rdfs:label>
+    <skos:altLabel xml:lang="en">n-hexane</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#LigandExchange">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ChemicalTransformationType"/>
+    <rdfs:label xml:lang="en">ligand exchange</rdfs:label>
+    <rdfs:comment xml:lang="en">A transformation that replaces the surface ligands of a nanocrystal with other molecules.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasOutputSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has output sample</rdfs:label>
+    <rdfs:comment xml:lang="en">Sample-flavored convenience subproperty of obs:hasOutputEntity, narrowed to sosa:Sample.  Use this at the matsci layer instead of obs:hasOutputEntity directly.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+    <rdfs:subPropertyOf rdf:resource="https://growgraph.dev/ontologies/observation#hasOutputEntity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#CollectiveEmissionPhenomenon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Collective emission phenomenon</rdfs:label>
+    <rdfs:comment xml:lang="en">A physical phenomenon involving collective light emission from an ensemble of emitters, such as superfluorescence or superradiance.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#PhysicalPhenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#facetExposureProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"/>
+    <rdfs:label xml:lang="en">facet exposure</rdfs:label>
+    <rdfs:comment xml:lang="en">Which crystal facets are exposed at a particle surface.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#isopropanol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">isopropanol</rdfs:label>
+    <skos:notation>IPA</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasMorphology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has morphology</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a sample to the morphology state that describes its shape and structure.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#MorphologyState"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#CharacterizationProcess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Characterization process</rdfs:label>
+    <rdfs:comment xml:lang="en">A concrete execution of a characterization method that generates one or more observations.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#Process"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#MaterialRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Material role</rdfs:label>
+    <rdfs:comment xml:lang="en">A functional role that a material plays within a specific process
+        context.  Inheres in the material bearer and is realized during the
+        process in which that material is used.
+        Grounded in BFO Role (obo:BFO_0000023).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#edgeLengthProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMorphologyProperty"/>
+    <rdfs:label xml:lang="en">edge length</rdfs:label>
+    <rdfs:comment xml:lang="en">The length of a particle edge, as of a cubic or platelet nanocrystal; the observable property behind the matsci:hasEdgeLength shortcut.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hexylamine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">hexylamine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#SuperlatticeSymmetryValue">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Superlattice symmetry value</rdfs:label>
+    <rdfs:comment xml:lang="en">A categorical value naming the lattice symmetry of a nanocrystal superlattice.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#airAgedEntityState">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/lifecycle#EntityLifecycleState"/>
+    <rdfs:label xml:lang="en">air-aged</rdfs:label>
+    <rdfs:comment xml:lang="en">The state of an entity after aging in ambient air.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Impurity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Impurity</rdfs:label>
+    <rdfs:comment xml:lang="en">A material present unintentionally, or in small amounts, alongside the main material of a sample.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasSupplierName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">has supplier name</rdfs:label>
+    <rdfs:comment xml:lang="en">Vendor or brand the portion was sourced from, transcribed as stated (e.g. "Sigma-Aldrich").</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#MaterialPortion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#fineStructureSplittingProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">fine-structure splitting</rdfs:label>
+    <rdfs:comment xml:lang="en">The energy splitting between the bright exciton sublevels of a nanocrystal.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#NanocrystalSuperlatticeSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Nanocrystal superlattice sample</rdfs:label>
+    <rdfs:comment xml:lang="en">A structured arrangement of nanocrystal samples that exhibits collective properties.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#SuperlatticeSample"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Superradiance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Superradiance</rdfs:label>
+    <skos:altLabel xml:lang="en">superradiant emission</skos:altLabel>
+    <skos:notation>SR</skos:notation>
+    <rdfs:comment xml:lang="en">A collective emission phenomenon characterized by enhanced radiative emission caused by coherent or cooperative coupling between emitters.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#CollectiveEmissionPhenomenon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#hasRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has role</rdfs:label>
+    <rdfs:comment xml:lang="en">Asserts that a material has a capacity to play a given functional
+        role.  For context-specific role assignments, prefer the process-level
+        shortcut properties (usedSolvent, usedAntisolvent, usedLigand).</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#MaterialRole"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#rod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ShapeValue"/>
+    <rdfs:label xml:lang="en">rod</rdfs:label>
+    <rdfs:comment xml:lang="en">An elongated particle of moderate aspect ratio, as a nanorod.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#polarizationAnisotropyProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">polarization anisotropy</rdfs:label>
+    <rdfs:comment xml:lang="en">The degree to which emitted or absorbed light is polarized along a preferred direction.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#air">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/observation#QualitativeConditionValue"/>
+    <rdfs:label xml:lang="en">air</rdfs:label>
+    <rdfs:comment xml:lang="en">Ambient air as the surrounding atmosphere.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#superradianceIntensityProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableCollectiveEmissionProperty"/>
+    <rdfs:label xml:lang="en">superradiance intensity</rdfs:label>
+    <rdfs:comment xml:lang="en">The intensity of superradiant emission.</rdfs:comment>
+    <skos:altLabel xml:lang="en">SR intensity</skos:altLabel>
+    <matsci:associatedWithPhenomenon rdf:resource="https://growgraph.dev/ontologies/matsci#Superradiance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#excitonBindingEnergyProperty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#ObservableMaterialProperty"/>
+    <rdfs:label xml:lang="en">exciton binding energy</rdfs:label>
+    <rdfs:comment xml:lang="en">The energy needed to separate an exciton into a free electron and hole.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Material">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Material</rdfs:label>
+    <rdfs:comment xml:lang="en">A material kind or material concept instantiated by concrete samples.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#Ellipsometry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#OpticalCharacterizationMethod"/>
+    <rdfs:label xml:lang="en">ellipsometry</rdfs:label>
+    <rdfs:comment xml:lang="en">An optical method measuring the change in polarization of reflected light, from which thin-film thickness and refractive index are derived.</rdfs:comment>
+    <skos:altLabel xml:lang="en">spectroscopic ellipsometry</skos:altLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/matsci#toluene">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+    <rdfs:label xml:lang="en">toluene</rdfs:label>
+    <skos:notation>PhCH3</skos:notation>
+  </rdf:Description>
+</rdf:RDF>

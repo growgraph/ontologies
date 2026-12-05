@@ -1,0 +1,1107 @@
+[
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#configuredEquipment",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The equipment this configuration applies to (an ssn:System,\n        sosa:Platform, or domain equipment individual). Range is left open;\n        domain layers narrow it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#InstrumentConfiguration"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "configured equipment"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#hasInstrumentConfiguration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a concrete process to the configuration of one instrument used in it."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has instrument configuration"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#InstrumentConfiguration"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#humidity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#ConditionFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The water-vapour content of the surrounding gas, usually stated as relative humidity in percent."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "humidity"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#hasInputEntity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a process to a concrete feature of interest (sosa:FeatureOfInterest)\n        used as input. Domain-specific ontologies may declare rdfs:subPropertyOf\n        descendants with a narrower range and/or a parallel property for the\n        abstract kind consumed."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has input entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/FeatureOfInterest"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#producedByProcess",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a concrete feature of interest to the process that produced it; inverse of obs:hasOutputEntity."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/FeatureOfInterest"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "produced by process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#hasOutputEntity"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#QuantitativeConditionValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A quantitative value used in a condition."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Quantitative condition value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#ConditionValue"
+      },
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#temperature",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#ConditionFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The temperature imposed on a process or observation, such as a reaction, annealing, storage or measurement temperature."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "temperature"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#ConditionValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Superclass for values used in conditions, including quantitative and qualitative values."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Condition value"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#Observation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A generic observation in the SOSA sense."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Observation"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#hasObservation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a feature of interest to an observation about it.  Use sosa:hasFeatureOfInterest in the opposite direction."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/FeatureOfInterest"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/isFeatureOfInterestOf"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#inverseOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/hasFeatureOfInterest"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#hasProcessCondition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a concrete process to a reified condition instance."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has process condition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Condition"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#hasObservationCondition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links an observation to a reified condition instance."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has observation condition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Condition"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#QualitativeObservation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An observation whose result is a categorical value from a controlled\n        vocabulary, such as a shape, phase or state, rather than a number."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Qualitative observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Observation"
+      },
+      {
+        "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b3"
+      },
+      {
+        "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b4"
+      }
+    ]
+  },
+  {
+    "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b3",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/hasResult"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#someValuesFrom": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QualitativeResult"
+      }
+    ]
+  },
+  {
+    "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b4",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#allValuesFrom": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QualitativeResult"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/hasResult"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#QualitativeConditionValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A non-numeric categorical value used in a condition."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Qualitative condition value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#ConditionValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#ConditionFactor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A dimension or aspect of a process's or observation's context being specified. Open vocabulary: domain ontologies mint further individuals as siblings; use skos:broader to relate a narrower factor to a broader one."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Condition factor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@language": "en",
+        "@value": "atmosphere"
+      },
+      {
+        "@language": "en",
+        "@value": "humidity"
+      },
+      {
+        "@language": "en",
+        "@value": "temperature"
+      },
+      {
+        "@language": "en",
+        "@value": "pressure"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "A factor is imposed on a process or observation from outside. A\n        duration, elapsed time, delay or age is not a condition: it is a\n        property of the process, entity or observation it belongs to. The one\n        temporal factor is an instrument setting -- see obs:time."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#QuantitativeObservation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An observation whose result is a numeric quantity with a unit, such\n        as a measured temperature, wavelength or lifetime."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Quantitative observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Observation"
+      },
+      {
+        "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b1"
+      },
+      {
+        "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b2"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#disjointWith": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QualitativeObservation"
+      }
+    ]
+  },
+  {
+    "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b1",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/hasResult"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#someValuesFrom": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ]
+  },
+  {
+    "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b2",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#allValuesFrom": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/hasResult"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#conditionValue",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a reified condition to the value its factor takes, quantitative or categorical."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Condition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has condition value"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#ConditionValue"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#InstrumentSettingFactor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A configurable parameter of the equipment used in a process or\n        observation, as opposed to an ambient condition of the sample or\n        environment. Open vocabulary: domain ontologies mint individuals."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Instrument setting factor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#ConditionFactor"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#example": [
+      {
+        "@language": "en",
+        "@value": "excitation wavelength"
+      },
+      {
+        "@language": "en",
+        "@value": "repetition rate"
+      },
+      {
+        "@language": "en",
+        "@value": "numerical aperture"
+      },
+      {
+        "@language": "en",
+        "@value": "spectral resolution"
+      },
+      {
+        "@language": "en",
+        "@value": "accelerating voltage"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#Process",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A concrete process carried out in time (BFO process/occurrent).\n        Not disjoint with obs:Phenomenon: an individual may be both when\n        a phenomenon is itself process-like in BFO terms."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://purl.obolibrary.org/obo/BFO_0000015"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#PhysicalPhenomenon",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Physically-anchored specialization of obs:Phenomenon, for phenomena\n        that are physical rather than informational."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Physical phenomenon"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Phenomenon"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Use obs:Phenomenon when the occurrence need not be physical, as with\n        time-dependent effects in lifecycle. Subclasses are semantically\n        heterogeneous (disposition, quality, process) and should be anchored\n        individually in BFO rather than anchoring this superclass."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#time",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#InstrumentSettingFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "A temporal setting of an instrument, such as pulse width or temporal resolution; the broader factor for every temporal instrument setting."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "temporal instrument setting"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "en",
+        "@value": "time setting"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Reached via obs:InstrumentConfiguration and obs:hasSetting. A\n        duration, elapsed time, delay or age is never a condition.\n        obs:NoTemporalProcessConditionConstraint rejects a condition on\n        obs:hasProcessCondition or obs:hasObservationCondition whose factor is\n        skos:broader* obs:time; narrower factors inherit that restriction."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#hasQuantityResult",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a quantitative observation to its numeric result, a\n        qudt:QuantityValue carrying a value and a unit."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QuantitativeObservation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has quantity result"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://qudt.org/schema/qudt/QuantityValue"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/hasResult"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Ontology"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@value": "growgraph.dev"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Domain-independent scaffolding for processes, observations,\n        phenomena and conditions, grounded in SOSA and BFO. Quantitative\n        results are qudt:QuantityValue."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#seeAlso": [
+      {
+        "@id": "http://www.w3.org/ns/prov#wasDerivedFrom"
+      },
+      {
+        "@id": "http://purl.org/dc/terms/source"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#imports": [
+      {
+        "@id": "https://www.w3.org/ns/sosa/sosa.ttl"
+      },
+      {
+        "@id": "http://qudt.org/3.1.4/schema/facade/qudt"
+      },
+      {
+        "@id": "http://purl.obolibrary.org/obo/bfo.owl"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionIRI": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation/5.5.0"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "5.5.0"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Extraction convention: a result not extracted from source is expressed\n        by omitting the hasQuantityResult / hasQualitativeResult triple, never\n        by asserting a placeholder value.\n\n        Provenance: link an observation to its source document via\n        dcterms:source. Full-PROV consumers may additionally use\n        prov:wasDerivedFrom.\n\n        Extension contract: obs:Process and obs:Phenomenon are the primary\n        extension points. obs:ConditionFactor and obs:QualitativeConditionValue\n        are open vocabularies. hasInputEntity, hasOutputEntity, hasObservation,\n        producedByProcess, hasQuantityResult and hasQualitativeResult are meant\n        to be subpropertied by domain ontologies wanting a narrower name."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#conditionFactor",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a reified condition to the factor it sets, such as temperature or atmosphere."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Condition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has condition factor"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#ConditionFactor"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#hasOutputEntity",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a process to the concrete feature of interest (sosa:FeatureOfInterest)\n        it produced. Domain-specific ontologies may declare rdfs:subPropertyOf\n        descendants with a narrower range and/or a parallel property for the\n        abstract kind targeted."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has output entity"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/FeatureOfInterest"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#QualitativeResult",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Superclass for categorical observation results."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Qualitative result"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Result"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#hasSetting",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "One setting of the configuration: a reified condition whose factor is an instrument-setting factor."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#InstrumentConfiguration"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has setting"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Condition"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#reportedIn",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a reported observation to the bibliographic entity it is\n        taken from (e.g. a schema.org ScholarlyArticle citation node minted\n        from the reference list). Range is left open to avoid importing\n        bibliographic vocabularies here."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#ReportedObservation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "reported in"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#Phenomenon",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Any observable occurrence, state, or effect exhibited by a feature of\n        interest, physical or otherwise."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Phenomenon"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "en",
+        "@value": "Subclasses may be disposition-, quality- or process-typed, and this\n        class is not disjoint with obs:Process. See obs:PhysicalPhenomenon for\n        the physically-anchored specialization."
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#Condition",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Reified condition linking a condition factor to a value."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Condition"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b5"
+      },
+      {
+        "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b6"
+      }
+    ]
+  },
+  {
+    "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b5",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onClass": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#ConditionFactor"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#conditionFactor"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#qualifiedCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "1"
+      }
+    ]
+  },
+  {
+    "@id": "_:n0dd5a3479e6b4e5ca08f7b787a05a0a7b6",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Restriction"
+    ],
+    "http://www.w3.org/2002/07/owl#onClass": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#ConditionValue"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#onProperty": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#conditionValue"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#qualifiedCardinality": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#nonNegativeInteger",
+        "@value": "1"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#usesMethod",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links a concrete process to the procedure type it follows."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Process"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "uses method"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/Procedure"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/usedProcedure"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#hasQualitativeResult",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Links an observation to a qualitative categorical result."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QualitativeObservation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "has qualitative result"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#QualitativeResult"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://www.w3.org/ns/sosa/hasResult"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#atmosphere",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#NamedIndividual",
+      "https://growgraph.dev/ontologies/observation#ConditionFactor"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "The gas environment surrounding a sample or process; its value is categorical, minted by the domain ontology."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "atmosphere"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#ReportedObservation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "An observation whose result is cited from prior literature or\n        another external source rather than measured in the work the document\n        describes. Type literature values as this class so they never blend\n        with this-work measurements."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Reported observation"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subClassOf": [
+      {
+        "@id": "https://growgraph.dev/ontologies/observation#Observation"
+      }
+    ]
+  },
+  {
+    "@id": "https://growgraph.dev/ontologies/observation#InstrumentConfiguration",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@language": "en",
+        "@value": "Reified configuration of one piece of equipment as used in a\n        specific process: the bundle of instrument-setting conditions stated\n        for it (each an obs:Condition whose factor is an\n        obs:InstrumentSettingFactor)."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Instrument configuration"
+      }
+    ]
+  }
+]

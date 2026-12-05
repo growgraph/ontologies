@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:perovmat="https://growgraph.dev/ontologies/perovskitemat#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#BSiteComponent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">B-site component</rdfs:label>
+    <rdfs:comment xml:lang="en">Material component occupying the B-site in a perovskite-related composition model.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">perovskitemat</rdfs:label>
+    <dcterms:creator>growgraph.dev</dcterms:creator>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <rdfs:comment xml:lang="en">Perovskite-specific ontology: composition sites, halide
+        perovskites, named compounds.</rdfs:comment>
+    <owl:versionIRI rdf:resource="https://growgraph.dev/ontologies/perovskitemat/2.0.0"/>
+    <owl:imports rdf:resource="https://growgraph.dev/ontologies/matsci"/>
+    <owl:imports rdf:resource="https://growgraph.dev/ontologies/qqval"/>
+    <owl:imports rdf:resource="https://www.w3.org/ns/sosa/sosa.ttl"/>
+    <owl:versionInfo>2.0.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b33">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"/>
+    <owl:hasValue rdf:resource="https://growgraph.dev/ontologies/perovskitemat#MA"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#CsPbBr3">
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#AllInorganicPerovskite"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#CesiumPerovskite"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#LeadHalidePerovskite"/>
+    <rdfs:label xml:lang="en">CsPbBr3</rdfs:label>
+    <skos:altLabel xml:lang="en">cesium lead bromide</skos:altLabel>
+    <skos:notation>CsPbBr3</skos:notation>
+    <rdfs:comment xml:lang="en">Caesium lead bromide, an all-inorganic lead halide perovskite.</rdfs:comment>
+    <perovmat:hasASiteComponent rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Cs"/>
+    <perovmat:hasBSiteComponent rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Pb"/>
+    <perovmat:hasXSiteComponent rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Br"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Perovskite phase</rdfs:label>
+    <rdfs:comment xml:lang="en">A crystallographic phase of a perovskite-forming compound, named by
+        a Greek letter. Which structure a letter denotes depends on the
+        compound, so a phase is read together with its material.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b36">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b38"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#XSiteComponent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">X-site component</rdfs:label>
+    <rdfs:comment xml:lang="en">Material component occupying the X-site in a perovskite-related composition model.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b12">
+    <rdf:first rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b10"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#BetaPhase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase"/>
+    <rdfs:label xml:lang="en">beta phase</rdfs:label>
+    <skos:altLabel xml:lang="en">β-phase</skos:altLabel>
+    <skos:altLabel xml:lang="en">β phase</skos:altLabel>
+    <rdfs:comment xml:lang="en">A lower-symmetry perovskite phase, typically tetragonal, reached from the alpha phase on cooling.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b22">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b23"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b34">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b35"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#DeltaPhase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase"/>
+    <rdfs:label xml:lang="en">delta phase</rdfs:label>
+    <skos:altLabel xml:lang="en">δ-phase</skos:altLabel>
+    <skos:altLabel xml:lang="en">δ phase</skos:altLabel>
+    <skos:altLabel xml:lang="en">yellow phase</skos:altLabel>
+    <rdfs:comment xml:lang="en">A non-perovskite polymorph of a perovskite-forming compound, such as yellow hexagonal FAPbI3 or orthorhombic CsPbI3; it is not photoactive.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b11"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#OrganicASiteComponent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Organic A-site component</rdfs:label>
+    <rdfs:comment xml:lang="en">Organic component that occupies the A-site in a perovskite.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/perovskitemat#ASiteComponent"/>
+    <owl:disjointWith rdf:resource="https://growgraph.dev/ontologies/perovskitemat#InorganicASiteComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#hasSiteOccupancy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has site occupancy</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a perovskite material to a reified site-occupancy assignment.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/perovskitemat#SiteOccupancy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#MAPbCl3">
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#HybridOrganicInorganicPerovskite"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#MethylammoniumPerovskite"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#LeadHalidePerovskite"/>
+    <rdfs:label xml:lang="en">MAPbCl3</rdfs:label>
+    <skos:altLabel xml:lang="en">methylammonium lead chloride</skos:altLabel>
+    <skos:notation>MAPbCl3</skos:notation>
+    <rdfs:comment xml:lang="en">Methylammonium lead chloride, a hybrid organic-inorganic lead halide perovskite.</rdfs:comment>
+    <perovmat:hasASiteComponent rdf:resource="https://growgraph.dev/ontologies/perovskitemat#MA"/>
+    <perovmat:hasBSiteComponent rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Pb"/>
+    <perovmat:hasXSiteComponent rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Cl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#MA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#OrganicASiteComponent"/>
+    <rdfs:label xml:lang="en">methylammonium</rdfs:label>
+    <skos:altLabel xml:lang="en">methylammonium cation</skos:altLabel>
+    <rdfs:comment xml:lang="en">The methylammonium cation, CH3NH3+, as an organic A-site component.</rdfs:comment>
+    <skos:notation>MA</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b38">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b39"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b11">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b12"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"/>
+    <owl:someValuesFrom rdf:resource="https://growgraph.dev/ontologies/perovskitemat#InorganicASiteComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#Pb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#BSiteComponent"/>
+    <rdfs:label xml:lang="en">lead</rdfs:label>
+    <skos:altLabel xml:lang="en">lead(II)</skos:altLabel>
+    <rdfs:comment xml:lang="en">Divalent lead as a B-site component.</rdfs:comment>
+    <skos:notation>Pb</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#ZeroDimensionalPerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Zero-dimensional perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite-related material of isolated BX6 octahedra, as in Cs4PbBr6. Framework dimensionality, independent of particle morphology.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#I">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#HalideComponent"/>
+    <rdfs:label xml:lang="en">iodide</rdfs:label>
+    <skos:altLabel xml:lang="en">iodine</skos:altLabel>
+    <rdfs:comment xml:lang="en">The iodide anion as an X-site halide component.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#HalideComponent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Halide component</rdfs:label>
+    <rdfs:comment xml:lang="en">Halide component occupying the X-site in a halide perovskite.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/perovskitemat#XSiteComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#Cl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#HalideComponent"/>
+    <rdfs:label xml:lang="en">chloride</rdfs:label>
+    <skos:altLabel xml:lang="en">chlorine</skos:altLabel>
+    <rdfs:comment xml:lang="en">The chloride anion as an X-site halide component.</rdfs:comment>
+    <skos:notation>Cl</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#hasBSiteComponent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has B-site component</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a perovskite material to a B-site component.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/perovskitemat#BSiteComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b42">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#TwoDimensionalPerovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b43"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b22"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#PerovskiteSample">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Perovskite sample</rdfs:label>
+    <rdfs:comment xml:lang="en">A concrete sample describing a perovskite material.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/Sample"/>
+    <rdfs:subClassOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b1"/>
+    <rdfs:subClassOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#SiteOccupancy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Site occupancy</rdfs:label>
+    <rdfs:comment xml:lang="en">Reified assignment of a fractional occupancy to a perovskite site
+        component.</rdfs:comment>
+    <skos:altLabel xml:lang="en">site substitution</skos:altLabel>
+    <skos:altLabel xml:lang="en">stoichiometric occupancy</skos:altLabel>
+    <skos:scopeNote xml:lang="en">Use for mixed-halide compositions, partial A/B/X-site substitution,
+        and other stoichiometry series where the fraction is reported as an
+        exact value, a range, or an approximate quantity.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#ASiteComponent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">A-site component</rdfs:label>
+    <rdfs:comment xml:lang="en">Material component occupying the A-site in a perovskite-related composition model.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b18">
+    <rdf:first rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b15"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"/>
+    <owl:allValuesFrom rdf:resource="https://growgraph.dev/ontologies/perovskitemat#InorganicASiteComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#MethylammoniumPerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Methylammonium perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite with methylammonium as an A-site component.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b32"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#MixedHalidePerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Mixed-halide perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite containing two or more halide X-site components.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b24"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#Sn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#BSiteComponent"/>
+    <rdfs:label xml:lang="en">tin</rdfs:label>
+    <skos:altLabel xml:lang="en">tin(II)</skos:altLabel>
+    <rdfs:comment xml:lang="en">Divalent tin as a B-site component, the usual replacement for lead.</rdfs:comment>
+    <skos:notation>Sn</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b37">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"/>
+    <owl:hasValue rdf:resource="https://growgraph.dev/ontologies/perovskitemat#FA"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#Cs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#InorganicASiteComponent"/>
+    <rdfs:label xml:lang="en">caesium</rdfs:label>
+    <skos:altLabel xml:lang="en">cesium</skos:altLabel>
+    <skos:altLabel xml:lang="en">caesium cation</skos:altLabel>
+    <rdfs:comment xml:lang="en">The caesium cation as an inorganic A-site component.</rdfs:comment>
+    <skos:notation>Cs</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#FA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#OrganicASiteComponent"/>
+    <rdfs:label xml:lang="en">formamidinium</rdfs:label>
+    <skos:altLabel xml:lang="en">formamidinium cation</skos:altLabel>
+    <rdfs:comment xml:lang="en">The formamidinium cation, CH(NH2)2+, as an organic A-site component.</rdfs:comment>
+    <skos:notation>FA</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#Perovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">A material with the ABX3 perovskite structure -- corner-sharing BX6
+        octahedra with A cations in the cavities -- or a lower-dimensional
+        framework derived from it.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b8">
+    <rdf:first rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b5"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#GammaPhase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase"/>
+    <rdfs:label xml:lang="en">gamma phase</rdfs:label>
+    <skos:altLabel xml:lang="en">γ-phase</skos:altLabel>
+    <skos:altLabel xml:lang="en">γ phase</skos:altLabel>
+    <rdfs:comment xml:lang="en">A lower-symmetry perovskite phase, typically orthorhombic, reached from the beta phase on cooling.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#TwoDimensionalPerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Two-dimensional perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite whose octahedra form layers separated by large organic cations, as in Ruddlesden-Popper phases. Framework dimensionality, independent of particle morphology.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#occupancyFraction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">occupancy fraction</rdfs:label>
+    <rdfs:comment xml:lang="en">The fraction of a site occupied by its component, a dimensionless
+        value in [0, 1].</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Express the fraction with qqval:QualifiedQuantityValue, qualified
+        qqval:Exact or qqval:Approximate as the source states. Ranges and
+        approximations are carried by that value, not by this property.</skos:scopeNote>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/perovskitemat#SiteOccupancy"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/qqval#QualifiedQuantityValue"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:complementOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b21"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b46">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Br"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b47"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/perovskitemat#hasXSiteComponent"/>
+    <owl:someValuesFrom rdf:resource="https://growgraph.dev/ontologies/perovskitemat#HalideComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b32">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b34"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#AllInorganicPerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">All-inorganic perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite whose A-site is occupied exclusively by an inorganic component.</rdfs:comment>
+    <skos:scopeNote xml:lang="en">Defined by an all-values restriction, so under the open-world
+        assumption a reasoner never infers membership from component
+        assertions: state it. A mixed organic/inorganic A-site is hybrid.</skos:scopeNote>
+    <owl:equivalentClass rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b3"/>
+    <owl:disjointWith rdf:resource="https://growgraph.dev/ontologies/perovskitemat#HybridOrganicInorganicPerovskite"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b26"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b41"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#AlphaPhase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase"/>
+    <rdfs:label xml:lang="en">alpha phase</rdfs:label>
+    <skos:altLabel xml:lang="en">α-phase</skos:altLabel>
+    <skos:altLabel xml:lang="en">α phase</skos:altLabel>
+    <rdfs:comment xml:lang="en">The high-temperature phase of a perovskite compound, typically cubic; for FAPbI3 and CsPbI3 the black, photoactive phase.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#ThreeDimensionalPerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Three-dimensional perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite whose corner-sharing BX6 octahedra extend in three dimensions. Framework dimensionality, independent of particle morphology.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#OneDimensionalPerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">One-dimensional perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite whose octahedra form chains. Framework dimensionality, independent of particle morphology.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"/>
+    <owl:hasValue rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Cs"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b30">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b31"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b14">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/perovskitemat#hasBSiteComponent"/>
+    <owl:hasValue rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Pb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#Br">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#HalideComponent"/>
+    <rdfs:label xml:lang="en">bromide</rdfs:label>
+    <skos:altLabel xml:lang="en">bromine</skos:altLabel>
+    <rdfs:comment xml:lang="en">The bromide anion as an X-site halide component.</rdfs:comment>
+    <skos:notation>Br</skos:notation>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b25">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/perovskitemat#hasXSiteComponent"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://growgraph.dev/ontologies/perovskitemat#HalideComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/matsci#describesMaterial"/>
+    <owl:someValuesFrom rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#hasXSiteComponent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has X-site component</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a perovskite material to an X-site component.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/perovskitemat#XSiteComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/matsci#describesMaterial"/>
+    <owl:allValuesFrom rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b39">
+    <rdf:first rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b37"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#FAPbI3">
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#HybridOrganicInorganicPerovskite"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#FormamidiniumPerovskite"/>
+    <rdf:type rdf:resource="https://growgraph.dev/ontologies/perovskitemat#LeadHalidePerovskite"/>
+    <rdfs:label xml:lang="en">FAPbI3</rdfs:label>
+    <skos:altLabel xml:lang="en">formamidinium lead iodide</skos:altLabel>
+    <skos:notation>FAPbI3</skos:notation>
+    <rdfs:comment xml:lang="en">Formamidinium lead iodide, a hybrid organic-inorganic lead halide perovskite.</rdfs:comment>
+    <perovmat:hasASiteComponent rdf:resource="https://growgraph.dev/ontologies/perovskitemat#FA"/>
+    <perovmat:hasBSiteComponent rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Pb"/>
+    <perovmat:hasXSiteComponent rdf:resource="https://growgraph.dev/ontologies/perovskitemat#I"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b44">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#ZeroDimensionalPerovskite"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b6">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b21">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/perovskitemat#hasBSiteComponent"/>
+    <owl:hasValue rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Pb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#CesiumPerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Cesium perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite with Cs as an A-site component.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b28"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b23">
+    <rdf:first rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b20"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#hasPhase">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has phase</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a perovskite material to a perovskite phase.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/perovskitemat#PerovskitePhase"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b45">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b46"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b7">
+    <rdf:first rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b4"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#LeadHalidePerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Lead halide perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite with Pb at the B-site and a halide at the X-site.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b13"/>
+    <owl:disjointWith rdf:resource="https://growgraph.dev/ontologies/perovskitemat#LeadFreePerovskite"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b47">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#I"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b48"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b26">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b27"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b27">
+    <rdf:first rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b25"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent"/>
+    <owl:someValuesFrom rdf:resource="https://growgraph.dev/ontologies/perovskitemat#OrganicASiteComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#HybridOrganicInorganicPerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Hybrid organic-inorganic perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite containing an organic A-site component together with inorganic framework components.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#InorganicASiteComponent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Inorganic A-site component</rdfs:label>
+    <rdfs:comment xml:lang="en">Inorganic component that occupies the A-site in a perovskite.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://growgraph.dev/ontologies/perovskitemat#ASiteComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b35">
+    <rdf:first rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b33"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#hasASiteComponent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">has A-site component</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a perovskite material to an A-site component.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/perovskitemat#ASiteComponent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b48">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Cl"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b41">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#ThreeDimensionalPerovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b42"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b31">
+    <rdf:first rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b29"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b43">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#OneDimensionalPerovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b44"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#occupancyComponent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">occupancy component</rdfs:label>
+    <rdfs:comment xml:lang="en">Links a site occupancy to the occupied site component.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://growgraph.dev/ontologies/perovskitemat#SiteOccupancy"/>
+    <rdfs:range rdf:resource="https://growgraph.dev/ontologies/matsci#Material"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#LeadFreePerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Lead-free perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite that does not use lead as a B-site component.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b19"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b28">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b30"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://growgraph.dev/ontologies/perovskitemat#FormamidiniumPerovskite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Formamidinium perovskite</rdfs:label>
+    <rdfs:comment xml:lang="en">Perovskite with formamidinium as an A-site component.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b36"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b16">
+    <rdf:first rdf:resource="https://growgraph.dev/ontologies/perovskitemat#Perovskite"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b17"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b17">
+    <rdf:first rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b14"/>
+    <rdf:rest rdf:nodeID="n15cb8bde5a564c4098ef5b25d7312419b18"/>
+  </rdf:Description>
+</rdf:RDF>
