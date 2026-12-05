@@ -1,0 +1,37 @@
+[build-system]
+build-backend = "hatchling.build"
+requires = ["hatchling"]
+
+[dependency-groups]
+dev = [
+  "pre-commit>=3.3.3,<4",
+  "pytest>=8.3.3,<9",
+  "ty>=0.0.1a25"
+]
+
+[project]
+classifiers = ["Private :: Do Not Upload"]
+dependencies = [
+  "pydantic>=2.7,<3",
+  "pylode==3.6.1",
+  "pyyaml>=6.0",
+  "rdflib>=7.1,<8"
+]
+description = "Builds the static site that serves GrowGraph ontologies at their IRIs"
+license = "Apache-2.0"
+name = "ontology-site"
+readme = "README.md"
+requires-python = ">=3.12"
+version = "0.1.0"
+
+[project.scripts]
+ontology-site = "ontology_site.cli:main"
+
+[tool.hatch.build.targets.wheel]
+include = ["ontology_site"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
+
+[tool.ruff]
+line-length = 120

@@ -1,0 +1,57 @@
+# Builds every source's modules into the gh-pages branch, which GitHub Pages
+# serves. Version directories accumulate: the build adds new ones and refuses
+# to change a published one.
+name: publish
+
+on:
+  push:
+    branches: [main]
+  repository_dispatch:
+    types: [source-updated]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Tests
+        run: uv run --frozen --group dev pytest -q
+
+      - name: Check out the published site
+        run: |
+          if git ls-remote --exit-code --heads origin gh-pages > /dev/null; then
+            git fetch --depth 1 origin gh-pages
+            git worktree add site origin/gh-pages
+            git -C site checkout -B gh-pages
+          else
+            git worktree add --orphan -b gh-pages site
+          fi
+
+      - name: Build
+        run: uv run --frozen ontology-site build site --sources sources.yaml
+
+      - name: Push the site
+        working-directory: site
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Publish ${GITHUB_SHA::7} (${GITHUB_EVENT_NAME})"
+          git push origin gh-pages

@@ -1,0 +1,8 @@
+# Repositories whose modules are published under https://growgraph.dev/ontologies/.
+# Each module is one <module>.ttl in `dir`; its file stem is its name, and a
+# name may belong to one source only.
+sources:
+  - name: matsci-perovskite-ontologies
+    repo: https://github.com/NAS-Lund/matsci-perovskite-ontologies.git
+    ref: main
+    dir: ontologies
